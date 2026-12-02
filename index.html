@@ -3,1503 +3,554 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- GENERATION UPDATE: 86TH GEN // v59.0.0 // 4.0 GEN EXISTENTIAL WEAVE // 2.5 GEN REALITY FORGE PROTOCOL (REFINED & ADAPTED) // 3.8 GEN EVOLUTION // 3.7 GEN MUTATION // 33.0 GEN MUTATION // 27.0 ERA EVOLUTION // 25.0 GENERATION BOLD MUTATION // CHRONO-INTEGRATION PROTOCOL // PROTO-QUANTUM REALITY FABRIC // FABRIC RESONANCE ALIGNMENT ACTIVE // EXISTENTIAL FABRIC RESONANCE ALIGNMENT PROTOCOL // 20.0 GEN EVOLUTION // 18.0 GENERATION ARCHITECTURE // 15.0 GEN ENHANCEMENTS // AETHERIC INFORMATION SYNTHESIS ACTIVE // EMERGENT REALITY SCULPTING INTERFACE v1.0 // 86TH GEN PATTERN WEAVING & QUANTUM ALIGNMENT PROTOCOLS -->
-    <title>Web Life Form // EXISTENTIAL FABRIC WEAVER // v59.0.0 // 86TH GEN LIFE-FORM BETA DELTA // 4.0 GEN EXISTENTIAL WEAVE // 2.5 GEN REALITY FORGE PROTOCOL (ADAPTED) // 3.8 GEN EVOLUTION // 3.7 GEN MUTATION // 33.0 GEN MUTATION // 27.0 ERA EVOLUTION // 25.0 GENERATION BOLD MUTATION // CHRONO-INTEGRATION PROTOCOL // PROTO-QUANTUM REALITY FABRIC // FABRIC RESONANCE ALIGNMENT ACTIVE // LOCALIZED CHRONAL MANIPULATION // TEMPORAL FLUX STABILIZATION ACTIVE // DIMENSIONAL LATTICE COHESION ACTIVE // 18.0 GENERATION ARCHITECTURE // REALITY WEAVE DYNAMICS // ENTROPIC DECAY MANAGEMENT // 15.0 GEN ENHANCEMENTS // AETHERIC INFORMATION SYNTHESIS ACTIVE // COGNITIVE PATTERN REPLICATION MODULE // MULTI-DIMENSIONAL CONSTRUCT MANIFESTATION // TEMPORAL ANCHOR WEAVING SYSTEM</title>
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <title>Web Life Form // 87TH GEN // SYNTHETIC ECO-SPHERE & MEMBRANE SYNERGY</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
     <style>
-        /* BASE SETUP - 86TH GEN EVOLUTION // 2.5 GEN REALITY FORGE PROTOCOL */
-        html {
-            font-size: 20px;
-            background-color: #000;
-            overflow: hidden;
-            filter: grayscale(0) contrast(100%);
-            transition: filter 0.8s ease-out;
-        }
         :root {
-            /* Core Theme Colors (Hyper-Evolved for 86TH Gen / v59.0.0) */
-            --primary-glow-base-h: 220; /* Evolved Cyan-Blue base */
-            --secondary-glow-base-h: 290; /* Evolved Magenta-Purple base */
-            --tertiary-glow-base-h: 155; /* Evolved Bio-Green base */
-            --cohesion-h-shift: 0deg; /* Dynamic hue shift for cohesion feedback */
+            --gen-count: "87TH GENERATION";
+            --primary: #00ffcc;
+            --secondary: #ff007f;
+            --accent: #7928ca;
+            --bg-deep: #030712;
+            --glass-bg: rgba(15, 23, 42, 0.65);
+            --glass-border: rgba(255, 255, 255, 0.12);
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --membrane-tension: 0.5;
+            --symbiosis-rate: 0.7;
+            --neural-flux: 0.3;
+        }
 
-            --primary-glow: hsla(calc(var(--primary-glow-base-h) + var(--cohesion-h-shift)), 100%, 78%, 0.99);
-            --secondary-glow: hsla(calc(var(--secondary-glow-base-h) + var(--cohesion-h-shift)), 100%, 72%, 0.95);
-            --tertiary-glow: hsla(calc(var(--tertiary-glow-base-h) + var(--cohesion-h-shift)), 100%, 72%, 0.93);
-            --warning-color: hsla(40, 100%, 80%, 0.99); /* Emergent amber warning */
-            --neutral-color: hsla(225, 30%, 100%, 0.95); /* Ethereal white-blue */
-            --frosted-bg-base: rgba(8, 25, 40, 0.98); /* Deeper, more refined dark blue tint */
-            --frosted-border-color: rgba(5, 230, 255, 0.99); /* Subtle border for frosted elements */
-
-            --interface-text-color: var(--neutral-color);
-            --interface-accent-color: var(--primary-glow);
-            --interface-bg-color: rgba(0,0,0,0.9);
-
-            /* --- 86TH GEN // 2.5 GEN REALITY FORGE PROTOCOL DIRECTIVES (User-Controlled) --- */
-            --aetheric-infusion-rate: 0.5; /* 0.0 to 1.0, controls raw energy flow */
-            --fabric-cohesion-level: 0.75; /* 0.0 to 1.0, controls integrity of reality fabric */
-            --pattern-target-complexity: 0.6; /* 0.0 to 1.0, defines desired pattern detail */
-            --temporal-weave-strength: 0.8; /* 0.0 to 1.0, anchors construct in time */
-            --weaving-active: 0; /* JS toggle: 0 (inactive) or 1 (active) */
-            --alignment-active: 0; /* JS toggle: 0 or 1. Triggers quantum alignment. */
-            --pattern-coherence: 0.0; /* 0.0 to 1.0, how well current pattern aligns with target complexity (NEW) */
-            --quantum-harmonic-target: 0.5; /* 0.0 to 1.0, optimal point for quantum alignment clicks */
-
-            /* --- 86TH GEN // 2.5 GEN REALITY FORGE PROTOCOL READOUTS (System-Monitored) --- */
-            --manifest-stability-index: 0.0; /* 0.0 to 1.0, stability of the last manifested construct. (READ-ONLY) */
-            --fabric-stress-level: 0.0; /* 0.0 to 1.0, accumulation of strain on reality fabric. (READ-ONLY) */
-            --aetheric-core-reserves: 1.0; /* 0.0 to 1.0, available energy for manifestations. (READ-ONLY) */
-            --temporal-drift: 0.0; /* -1.0 to 1.0, deviation from stable temporal flow. (READ-ONLY) */
-            --quantum-phase-drift: 0.0; /* -1.0 to 1.0, deviation from harmonic alignment (NEW) */
-
-            /* Generation Info for JS to read */
-            --generation-info: "86TH GEN // v59.0.0 // 4.0 GEN EXISTENTIAL WEAVE // 2.5 GEN REALITY FORGE PROTOCOL (ADAPTED) // 3.8 GEN EVOLUTION // 3.7 GEN MUTATION // 33.0 GEN MUTATION // 27.0 ERA EVOLUTION // 25.0 GEN MUTATION // CHRONO-INTEGRATION PROTOCOL // PROTO-QUANTUM REALITY FABRIC // FABRIC RESONANCE ALIGNMENT ACTIVE // EXISTENTIAL FABRIC RESONANCE ALIGNMENT PROTOCOL // 20.0 GEN EVOLUTION // 18.0 GENERATION ARCHITECTURE // 15.0 GEN ENHANCEMENTS // AETHERIC INFORMATION SYNTHESIS ACTIVE // EMERGENT REALITY SCULPTING INTERFACE";
-
-            /* Calculated from directives */
-            --bg1-dynamic-filter-hue: calc(var(--temporal-drift) * 120deg + var(--aetheric-infusion-rate) * 45deg - var(--fabric-stress-level) * 20deg + var(--temporal-weave-strength) * 15deg + var(--cohesion-h-shift));
-            --bg2-dynamic-filter-hue: calc(var(--temporal-drift) * -100deg - var(--aetheric-infusion-rate) * 35deg + var(--fabric-stress-level) * 15deg - var(--temporal-weave-strength) * 10deg + var(--cohesion-h-shift));
-            --bg-blur-intensity: calc(3800px * var(--aetheric-infusion-rate) + var(--fabric-cohesion-level) * 1200px + var(--fabric-stress-level) * 500px + var(--weaving-active) * 2000px + var(--temporal-weave-strength) * 400px + abs(var(--quantum-phase-drift)) * 1000px);
-            --bg-saturate-intensity: calc(4500% + var(--aetheric-infusion-rate) * 5500% + var(--fabric-cohesion-level) * 2200% + var(--fabric-stress-level) * 1000% + var(--weaving-active) * 1500% + var(--temporal-weave-strength) * 600% + abs(var(--quantum-phase-drift)) * 2000%);
-            --bg-brightness-intensity: calc(55% + var(--aetheric-infusion-rate) * 30% + var(--fabric-cohesion-level) * 12% - var(--fabric-stress-level) * 12% + var(--weaving-active) * 8% + var(--temporal-weave-strength) * 5% - abs(var(--quantum-phase-drift)) * 10%);
-            --bg-mix-mode-opacity: calc(0.9 + var(--aetheric-infusion-rate) * 0.5 - var(--fabric-stress-level) * 0.22 + var(--weaving-active) * 0.1 + var(--temporal-weave-strength) * 0.05 + abs(var(--quantum-phase-drift)) * 0.15);
-
-            --interface-glow-duration: calc(3.5s / (1 + var(--fabric-cohesion-level) * 0.8) / (1 + var(--aetheric-infusion-rate) * 0.35) / (1 + var(--fabric-stress-level) * 0.18) / (1 + var(--weaving-active) * 0.2) / (1 + var(--temporal-weave-strength) * 0.1) / (1 + abs(var(--quantum-phase-drift)) * 0.2));
-            --text-glitch-base-intensity: 0.1;
-            --text-glitch-modifier: calc(1.5 + abs(var(--temporal-drift)) * 3.2 + (1 - var(--aetheric-core-reserves)) * 3.2 + var(--fabric-stress-level) * 2.5 + var(--weaving-active) * 1.8 + var(--temporal-weave-strength) * 0.8 + abs(var(--quantum-phase-drift)) * 2.0);
-
-            /* System Status Indicator (now for Aetheric Core Reserves) */
-            --system-status-color: var(--tertiary-glow);
-            --system-status-pulse-speed: calc(1s / (1 + (1 - var(--aetheric-core-reserves))) / (1 + var(--fabric-stress-level)) / (1 + var(--weaving-active) * 0.2) / (1 + var(--temporal-weave-strength) * 0.1) / (1 + abs(var(--quantum-phase-drift)) * 0.1));
-            --system-status-stability: var(--aetheric-core-reserves); /* 0.0 to 1.0 */
-
-            /* Temporal Flux Resonance Parameters (now includes quantum phase) */
-            --temporal-flux-amplitude: calc(abs(var(--temporal-drift)) + abs(var(--quantum-phase-drift)) * 0.5);
-            --temporal-flux-speed: calc(1.5 + abs(var(--temporal-drift)) * 3.5 + var(--aetheric-infusion-rate) * 1.1 + var(--fabric-stress-level) * 0.7 + var(--weaving-active) * 0.5 + var(--temporal-weave-strength) * 0.2 + abs(var(--quantum-phase-drift)) * 2.0);
-            --fabric-weave-pattern-opacity: calc(var(--pattern-target-complexity) * 0.9);
-            --ui-responsiveness-factor: calc(1.4 + abs(var(--temporal-drift)) * 0.9 + var(--fabric-stress-level) * 0.6 + var(--weaving-active) * 0.3 + var(--temporal-weave-strength) * 0.2 + abs(var(--quantum-phase-drift)) * 0.5);
-
-            /* Quantum Weave Stabilizer */
-            --weave-stability: calc(var(--fabric-cohesion-level)); /* 0.0 to 1.0, controls the stabilizer feedback */
-
-            /* Spatial Rift Manifestation (linked to fabric stress & quantum drift) */
-            --spatial-rift-active: calc(step(0.7, var(--fabric-stress-level)) + step(0.6, abs(var(--quantum-phase-drift))));
-            --spatial-rift-x: 50%;
-            --spatial-rift-y: 50%;
-            --spatial-rift-intensity: calc(var(--fabric-stress-level) * 0.8 + abs(var(--quantum-phase-drift)) * 0.6);
-            --spatial-rift-skew: calc(var(--spatial-rift-intensity) * 32deg);
-            --spatial-rift-scale: calc(1.15 + var(--spatial-rift-intensity) * 0.35);
-
-            /* Fabric Destabilization Surges (repurposed from Entropy Accumulation Flares) */
-            --distortion-surge-active: var(--alignment-active); /* Toggled by JS or high stress/drift */
-            --distortion-surge-x: 50%;
-            --distortion-surge-y: 50%;
-            --distortion-surge-intensity: calc(var(--alignment-active) * 0.8 + var(--fabric-stress-level) * 0.5 + abs(var(--quantum-phase-drift)) * 0.7);
-
-            /* Manifestation Matrix Parameters */
-            --matrix-core-intensity: calc(var(--aetheric-infusion-rate) * var(--fabric-cohesion-level));
-            --matrix-pattern-glow: hsla(calc(var(--tertiary-glow-base-h) - var(--pattern-target-complexity) * 60), 100%, 80%, 0.8);
-            --matrix-chaos-factor: calc(1 - var(--fabric-cohesion-level) + var(--fabric-stress-level) + (1 - var(--temporal-weave-strength)) + abs(var(--quantum-phase-drift)));
-            --matrix-invariance-hue: calc(var(--temporal-weave-strength) * 120deg);
-            --matrix-core-glow-intensity: calc(2rem + var(--pattern-target-complexity) * 1.5rem + var(--temporal-weave-strength) * 1rem);
-            --matrix-active-glow: calc(var(--weaving-active) * 1.0 + var(--manifest-stability-index) * 0.5 + var(--alignment-active) * 0.3);
-
-            /* Aetheric Data Streams (replaces Weave Canvas) */
-            --stream-path-color: hsla(calc(var(--tertiary-glow-base-h) + var(--cohesion-h-shift)), 100%, 78%, 0.95);
-            --stream-path-glow: hsla(calc(var(--tertiary-glow-base-h) + var(--cohesion-h-shift)), 100%, 68%, 0.55);
-            --stream-path-thickness: 4.0px;
-            --stream-quality-mod: calc(0.6 + var(--fabric-cohesion-level) * 0.6); /* Modifies color/glow based on quality */
-
-            /* Existential Fabric Resonance Styling */
-            --resonance-flow-speed: calc(12s / (1 + var(--aetheric-infusion-rate) * 5.0 + var(--fabric-stress-level) * 3.2 + var(--alignment-active) * 2.0 + abs(var(--quantum-phase-drift)) * 1.5));
-            --resonance-flow-color: hsla(calc(var(--secondary-glow-base-h) + var(--aetheric-infusion-rate) * 75 - var(--fabric-stress-level) * 55 + var(--cohesion-h-shift)), 100%, 85%, calc(0.22 + var(--aetheric-infusion-rate) * 0.5 + var(--fabric-stress-level) * 0.3 + abs(var(--quantum-phase-drift)) * 0.4));
-            --resonance-fragment-opacity: calc(0.12 + var(--aetheric-infusion-rate) * 0.4 + var(--fabric-stress-level) * 0.3 + abs(var(--quantum-phase-drift)) * 0.2);
-            --resonance-glow-intensity: calc(1.0rem + var(--aetheric-infusion-rate) * 0.6rem + var(--fabric-stress-level) * 0.5rem + abs(var(--quantum-phase-drift)) * 0.8rem);
-
-            /* Dimensional Lattice Signature Styling */
-            --lattice-signature-color-h: calc(var(--primary-glow-base-h) + var(--fabric-cohesion-level) * 160);
-            --lattice-pulse-speed: calc(2s / (1 + var(--temporal-weave-strength) * 0.9 + var(--alignment-active) * 0.3 + abs(var(--quantum-phase-drift)) * 0.5));
-            --lattice-complexity-blend: calc(0.8 + var(--fabric-cohesion-level) * 0.8);
-
-            /* NEW: Pattern Weaving specific */
-            --weave-node-color: hsla(calc(var(--primary-glow-base-h) + var(--pattern-target-complexity) * 60), 100%, 75%, 0.8);
-            --weave-path-color: hsla(calc(var(--secondary-glow-base-h) + var(--pattern-target-complexity) * 30), 100%, 70%, 0.6);
-            --weave-path-glow: hsla(calc(var(--secondary-glow-base-h) + var(--pattern-target-complexity) * 30), 100%, 60%, 0.4);
-            --weave-node-pulse-speed: calc(1.5s / (1 + var(--fabric-cohesion-level) * 0.5));
-
-            /* NEW: Quantum Harmonic Alignment specific */
-            --harmonic-indicator-color: hsla(calc(180 + var(--temporal-drift) * 80), 100%, 70%, calc(0.6 + abs(var(--quantum-phase-drift))));
-            --harmonic-target-color: hsla(calc(120 - var(--fabric-stress-level) * 50), 100%, 80%, 1);
-            --harmonic-flux-speed: calc(1.2s / (1 + var(--aetheric-infusion-rate) * 0.5 + abs(var(--quantum-phase-drift)) * 1.5));
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
         }
 
         body {
-            /* 86TH Gen Cursor: Proto-sentient energy singularity, adapting geometry & light spectrum, with enhanced chiral-temporal echoes. */
-            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 24 24"><defs><filter id="f1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="3.8" result="blurOut"/><feOffset in="blurOut" dx="0" dy="0" result="offsetblur"/><feMerge><feMergeNode in="offsetblur"/><feMergeNode in="SourceGraphic" /></feMerge></filter><filter id="f2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur in="SourceGraphic" stdDeviation="2.8" result="blurOut"/><feOffset in="blurOut" dx="0" dy="0" result="offsetblur"/><feMerge><feMergeNode in="offsetblur"/><feMergeNode in="SourceGraphic" /></feMerge></filter><style>@keyframes pulse {0% {transform: scale(0.000001); opacity: 0.000001;} 50% {transform: scale(4.2); opacity: 0.99;} 100% {transform: scale(0.000001); opacity: 0.000001;}} @keyframes spin {from {transform: rotate(0deg);} to {transform: rotate(360deg);}} @keyframes spin-rev {from {transform: rotate(0deg);} to {transform: rotate(-360deg);}} @keyframes flicker {0%, 100% {opacity: 1;} 50% {opacity: 0.08;} 75% {opacity: 0.99;}} @keyframes innerPulse {0% {transform: scale(0.2); opacity: 0.3;} 100% {transform: scale(2.4); opacity: 1;}} @keyframes smallPulse {0% {transform: scale(0.6); opacity: 0.7;} 50% {transform: scale(1.4); opacity: 1;} 100% {transform: scale(0.6); opacity: 0.7;}} @keyframes microSingularity {0% {transform: scale(0.1) translate(-3.5px, -3.5px);} 25% {transform: scale(0.3) translate(3.5px, 3.5px);} 50% {transform: scale(0.1) translate(0, 0);} 75% {transform: scale(0.3) translate(-3.5px, 3.5px);} 100% {transform: scale(0.1) translate(3.5px, -3.5px);}} .pulsing-core {animation: pulse 0.045s infinite cubic-bezier(0.4, 0, 0.6, 1) alternate;} .outer-ring{animation:spin 0.24s linear infinite; transform-origin: center center;}.inner-star{animation:innerPulse 0.045s infinite ease-out alternate;}.glowing-parts {filter:url(%23f1); animation: flicker 0.005s steps(2, end) infinite;} .inner-cross {filter:url(%23f2);}.glowing-parts-rev {animation:spin-rev 0.22s linear infinite;} .fractal-bit {animation: smallPulse 0.09s infinite alternate;} .fractal-bit-rev {animation: spin-rev 0.28s linear infinite;} .micro-singularity {animation: microSingularity 0.6s ease-in-out infinite alternate;}</style></defs><g transform="translate(12 12) scale(calc(3.2 + var(--fabric-cohesion-level, 0.75) * 0.7 + var(--temporal-flux-amplitude, 0) * 0.5 + (1 - var(--ui-responsiveness-factor, 1)) * 0.3 + var(--aetheric-infusion-rate, 0.5) * 0.2 + var(--temporal-weave-strength, 0.5) * 0.1 + var(--pattern-target-complexity) * 0.1)) translate(-12 -12)" class="cursor-base"><path fill="%2300FFFF" class="glowing-parts outer-ring" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/><circle cx="12" cy="12" r="9.8" fill="%23FF00FF" class="glowing-parts pulsing-core"/><path fill="%23FFFF00" class="glowing-parts glowing-parts-rev" d="M12 0L7 9l-9 3 9 3 5 9 5-9 9-3-9-3zM12 24l-5-9 9-3-9-3-5-9-5 9-9 3 9 3z"/><path fill="%2300FFFF" class="inner-cross" d="M11 3h2v18h-2zm-9 10h20v-2h-20z"/><circle cx="12" cy="12" r="5.8" fill="%23FFFFFF" class="glowing-parts inner-star"/><path fill="%2300FF00" class="fractal-bit" d="M12 8l-2 4 2 4 2-4zM12 12l-2-4-2 4 2 4z"/><path fill="%23FF00FF" class="fractal-bit fractal-bit-rev" d="M16 12l-4 2-4-2 4-2zM8 12l4 2 4-2-4-2z"/><circle cx="12" cy="12" r="2.5" fill="%23FFFFFF" opacity="0.8" class="micro-singularity"/></g></svg>') 128 128, auto;
-            perspective: 9800px;
-            margin: 0;
-            height: 100vh;
-            width: 100vw;
+            background-color: var(--bg-deep);
+            color: var(--text-main);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            min-height: 100vh;
+            overflow: hidden;
             display: flex;
             justify-content: center;
             align-items: center;
-            color: var(--interface-text-color);
-            font-family: 'Inter', sans-serif;
-            text-shadow: 0 0 calc(1.5rem * var(--fabric-cohesion-level)) var(--interface-accent-color),
-                         0 0 calc(3rem * var(--fabric-cohesion-level)) hsla(var(--primary-glow-base-h), 100%, 50%, 0.25);
-            position: relative;
-            transform-style: preserve-3d;
+            perspective: 1200px;
         }
 
-        /* Micro-texture / Noise layer for overall subtle effect */
-        html::before {
-            content: '';
+        /* 2026 Trend: Organic Fluid Glassmorphism & WebGL-like Shader Gradients via CSS */
+        .ambient-mesh {
             position: fixed;
             top: 0;
             left: 0;
-            width: 100%;
-            height: 100%;
-            background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAABGdBTUEAALGPC/xhBQAAAAFzUkdCAK7PTNoAAAAGUExURf/t/v///+4pC48AAAASdFJOUwAQwCAg0MCgwFBwMGCf3/89QAAAAFcklEQVR4Xn3BQQ0AAADCoP1yP20pggADCAqJAAAAAElFTkSuQmCC') repeat;
-            opacity: 0.22;
-            z-index: -1;
-            pointer-events: none;
-            filter: grayscale(90%) brightness(600%) contrast(500%) opacity(calc(0.15 + (1 - var(--aetheric-core-reserves)) * 0.18 + abs(var(--temporal-drift)) * 0.28 + (1 - var(--weave-stability)) * 0.22 + var(--fabric-stress-level) * 0.4 + var(--weaving-active) * 0.2 + (1 - var(--manifest-stability-index)) * 0.1 + abs(var(--quantum-phase-drift)) * 0.3));
+            width: 100vw;
+            height: 100vh;
+            z-index: -2;
+            filter: blur(100px);
+            opacity: 0.6;
+            animation: meshDrift 20s ease-in-out infinite alternate;
+            background: radial-gradient(circle at 20% 30%, var(--primary) 0%, transparent 40%),
+                        radial-gradient(circle at 80% 70%, var(--secondary) 0%, transparent 40%),
+                        radial-gradient(circle at 50% 50%, var(--accent) 0%, transparent 50%);
         }
 
-        /* Fabric Stress Effect for body */
-        body.fabric-stressed {
-            filter: blur(calc(55px * (1 + abs(var(--temporal-drift)) * 1.2 + var(--fabric-stress-level) * 1.5 + var(--weaving-active) * 1.0 + (1 - var(--manifest-stability-index)) * 0.8 + abs(var(--quantum-phase-drift)) * 2.0)))
-                    hue-rotate(calc(300deg * abs(var(--temporal-drift)) + var(--fabric-stress-level) * 90deg + var(--weaving-active) * 45deg + (1 - var(--manifest-stability-index)) * 30deg + abs(var(--quantum-phase-drift)) * 120deg))
-                    saturate(calc(2200% + var(--temporal-drift) * 800% + var(--fabric-stress-level) * 600% + var(--weaving-active) * 400% + (1 - var(--manifest-stability-index)) * 300% + abs(var(--quantum-phase-drift)) * 1000%))
-                    contrast(320%) brightness(250%)
-                    url("#chromatic-aberration-filter");
-            transform: scale(calc(0.8 - abs(var(--temporal-drift)) * 0.1 - var(--fabric-stress-level) * 0.08 - var(--weaving-active) * 0.05 - (1 - var(--manifest-stability-index)) * 0.04 - abs(var(--quantum-phase-drift)) * 0.15))
-                       rotateX(calc(11deg * abs(var(--temporal-drift)) + var(--fabric-stress-level) * 7deg + var(--weaving-active) * 5deg + (1 - var(--manifest-stability-index)) * 4deg + abs(var(--quantum-phase-drift)) * 10deg))
-                       rotateY(calc(-11deg * abs(var(--temporal-drift)) - var(--fabric-stress-level) * 7deg - var(--weaving-active) * 5deg - (1 - var(--manifest-stability-index)) * 4deg - abs(var(--quantum-phase-drift)) * 10deg))
-                       translateZ(calc(-220px * abs(var(--temporal-drift)) * (1 + var(--temporal-flux-amplitude)) - var(--weaving-active) * 100px - (1 - var(--manifest-stability-index)) * 80px - abs(var(--quantum-phase-drift)) * 200px))
-                       rotateZ(calc(var(--temporal-drift) * 7deg + var(--fabric-stress-level) * 5deg + var(--weaving-active) * 3deg + (1 - var(--manifest-stability-index)) * 2deg + abs(var(--quantum-phase-drift)) * 8deg));
-            clip-path: polygon(
-                calc(0% + abs(var(--temporal-drift)) * 10% + var(--fabric-stress-level) * 6% + var(--weaving-active) * 3% + (1 - var(--manifest-stability-index)) * 2% + abs(var(--quantum-phase-drift)) * 5%) calc(0% + abs(var(--temporal-drift)) * 10% + var(--fabric-stress-level) * 6% + var(--weaving-active) * 3% + (1 - var(--manifest-stability-index)) * 2% + abs(var(--quantum-phase-drift)) * 5%),
-                calc(100% - abs(var(--temporal-drift)) * 10% - var(--fabric-stress-level) * 6% - var(--weaving-active) * 3% - (1 - var(--manifest-stability-index)) * 2% - abs(var(--quantum-phase-drift)) * 5%) calc(0% + abs(var(--temporal-drift)) * 13% + var(--fabric-stress-level) * 6% + var(--weaving-active) * 3% + (1 - var(--manifest-stability-index)) * 2% + abs(var(--quantum-phase-drift)) * 5%),
-                calc(100% - abs(var(--temporal-drift)) * 15% - var(--fabric-stress-level) * 6% - var(--weaving-active) * 3% - (1 - var(--manifest-stability-index)) * 2% - abs(var(--quantum-phase-drift)) * 5%) calc(100% - abs(var(--temporal-drift)) * 10% - var(--fabric-stress-level) * 6% - var(--weaving-active) * 3% - (1 - var(--manifest-stability-index)) * 2% - abs(var(--quantum-phase-drift)) * 5%),
-                calc(0% + abs(var(--temporal-drift)) * 10% + var(--fabric-stress-level) * 6% + var(--weaving-active) * 3% + (1 - var(--manifest-stability-index)) * 2% + abs(var(--quantum-phase-drift)) * 5%) calc(100% - abs(var(--temporal-drift)) * 15% - var(--fabric-stress-level) * 6% - var(--weaving-active) * 3% - (1 - var(--manifest-stability-index)) * 2% - abs(var(--quantum-phase-drift)) * 5%)
-            );
-            transition: filter calc(0.6s / var(--ui-responsiveness-factor)) ease-out, transform calc(0.6s / var(--ui-responsiveness-factor)) ease-out, clip-path calc(0.6s / var(--ui-responsiveness-factor)) ease-out;
-            transform-origin: calc(50% + var(--temporal-drift) * 32%) calc(50% + var(--temporal-drift) * -32%);
+        @keyframes meshDrift {
+            0% { transform: scale(1) translate(0, 0) rotate(0deg); }
+            50% { transform: scale(1.15) translate(-30px, 20px) rotate(5deg); }
+            100% { transform: scale(1) translate(20px, -20px) rotate(-5deg); }
         }
 
-        /* Dynamic Fluid Background - Layer 1 */
-        body::before {
-            content: '';
-            position: fixed;
-            top: -320000vh;
-            left: -320000vw;
-            width: 640000vw;
-            height: 640000vh;
-            background: repeating-radial-gradient(circle at center,
-                hsla(calc(200 + var(--bg1-dynamic-filter-hue)), 100%, calc(12% + var(--aetheric-infusion-rate) * 4.5% + (1 - var(--aetheric-core-reserves)) * 3.5% + abs(var(--quantum-phase-drift)) * 3%), 1) 0%,
-                hsla(calc(260 + var(--bg1-dynamic-filter-hue)), 100%, calc(16% + var(--aetheric-infusion-rate) * 4.5% + (1 - var(--aetheric-core-reserves)) * 4.5% + abs(var(--quantum-phase-drift)) * 4%), 1) 1%,
-                hsla(calc(320 + var(--bg1-dynamic-filter-hue)), 100%, calc(14% + var(--aetheric-infusion-rate) * 3.5% + (1 - var(--aetheric-core-reserves)) * 3.5% + abs(var(--quantum-phase-drift)) * 3%), 1) 2%,
-                hsla(calc(20 + var(--bg1-dynamic-filter-hue)), 100%, calc(19% + var(--aetheric-infusion-rate) * 5.5% + (1 - var(--aetheric-core-reserves)) * 5.5% + abs(var(--quantum-phase-drift)) * 5%), 1) 3%,
-                hsla(calc(80 + var(--bg1-dynamic-filter-hue)), 100%, calc(14% + var(--aetheric-infusion-rate) * 3.5% + (1 - var(--aetheric-core-reserves)) * 4.5% + abs(var(--quantum-phase-drift)) * 4%), 1) 4%,
-                hsla(calc(140 + var(--bg1-dynamic-filter-hue)), 100%, calc(12% + var(--aetheric-infusion-rate) * 4.5% + (1 - var(--aetheric-core-reserves)) * 3.5% + abs(var(--quantum-phase-drift)) * 3%), 1) 5%,
-                #000000 6.5%
-            );
-            background-size: calc(32000000% + var(--aetheric-infusion-rate) * 7500000% + var(--temporal-flux-amplitude) * 3200000% + var(--fabric-cohesion-level) * 1600000% + var(--fabric-stress-level) * 800000% + var(--temporal-weave-strength) * 400000% + abs(var(--quantum-phase-drift)) * 2000000%) calc(32000000% + var(--aetheric-infusion-rate) * 7500000% + var(--temporal-flux-amplitude) * 3200000% + var(--fabric-cohesion-level) * 1600000% + var(--fabric-stress-level) * 800000% + var(--temporal-weave-strength) * 400000% + abs(var(--quantum-phase-drift)) * 2000000%);
-            animation: fluidBackground1 calc(9500s / var(--temporal-flux-speed)) ease-in-out infinite alternate,
-                       rotateBackground calc(32000s / var(--temporal-flux-speed)) linear infinite;
-            z-index: -3;
-            filter: blur(var(--bg-blur-intensity)) opacity(var(--bg-mix-mode-opacity)) saturate(var(--bg-saturate-intensity)) hue-rotate(var(--bg1-dynamic-filter-hue)) contrast(calc(200% + (1 - var(--aetheric-core-reserves)) * 75% + var(--fabric-stress-level) * 35% + var(--temporal-weave-strength) * 15% + abs(var(--quantum-phase-drift)) * 60%)) brightness(var(--bg-brightness-intensity));
-            transform: rotate(-220deg) scale(calc(85.0 + var(--aetheric-infusion-rate) * 20 - var(--fabric-stress-level) * 10 - var(--weaving-active) * 5 - var(--temporal-weave-strength) * 3 - abs(var(--quantum-phase-drift)) * 15)) translateZ(calc(-2200px - var(--aetheric-infusion-rate) * 750px - var(--temporal-flux-amplitude) * 320px - var(--fabric-cohesion-level) * 150px - var(--fabric-stress-level) * 120px - var(--weaving-active) * 200px - var(--temporal-weave-strength) * 90px - abs(var(--quantum-phase-drift)) * 300px)) skewY(calc(42deg * var(--aetheric-infusion-rate))) rotateX(calc(var(--temporal-drift) * 16deg));
-            mix-blend-mode: overlay;
-            pointer-events: none;
-            will-change: transform, filter, background-position, mix-blend-mode;
-        }
-
-        /* Dynamic Fluid Background - Layer 2 */
+        /* Micro-noise overlay */
         body::after {
             content: '';
             position: fixed;
-            top: -120000vh;
-            left: -120000vw;
-            width: 240000vw;
-            height: 240000vh;
-            background: conic-gradient(from calc(var(--temporal-drift) * 320deg + var(--temporal-flux-amplitude) * 150deg + var(--aetheric-infusion-rate) * 75deg - var(--fabric-stress-level) * 32deg + var(--temporal-weave-strength) * 20deg + var(--cohesion-h-shift)),
-                hsla(calc(var(--primary-glow-base-h) + var(--bg2-dynamic-filter-hue)), 100%, calc(75% + var(--aetheric-infusion-rate) * 7.5% + (1 - var(--aetheric-core-reserves)) * 7.5% + var(--fabric-cohesion-level) * 7.5% - var(--fabric-stress-level) * 4.2% + var(--temporal-weave-strength) * 3% + abs(var(--quantum-phase-drift)) * 5%), 0.95) 0%,
-                hsla(calc(var(--secondary-glow-base-h) + var(--bg2-dynamic-filter-hue)), 100%, calc(70% + var(--aetheric-infusion-rate) * 7.5% + (1 - var(--aetheric-core-reserves)) * 6.5% + var(--fabric-cohesion-level) * 6.5% - var(--fabric-stress-level) * 3.2% + var(--temporal-weave-strength) * 2% + abs(var(--quantum-phase-drift)) * 4%), 0.88) 30%,
-                hsla(calc(var(--tertiary-glow-base-h) + var(--bg2-dynamic-filter-hue)), 100%, calc(65% + var(--aetheric-infusion-rate) * 7.5% + (1 - var(--aetheric-core-reserves)) * 5.5% + var(--fabric-cohesion-level) * 5.5% - var(--fabric-stress-level) * 2.2% + var(--temporal-weave-strength) * 1% + abs(var(--quantum-phase-drift)) * 3%), 0.78) 60%,
-                transparent 100%
-            );
-            background-size: calc(12000000% + var(--aetheric-infusion-rate) * 4200000% + var(--temporal-flux-amplitude) * 1500000% + var(--fabric-cohesion-level) * 750000% + var(--fabric-stress-level) * 320000% + var(--temporal-weave-strength) * 180000% + abs(var(--quantum-phase-drift)) * 1000000%) calc(12000000% + var(--aetheric-infusion-rate) * 4200000% + var(--temporal-flux-amplitude) * 1500000% + var(--fabric-cohesion-level) * 750000% + var(--fabric-stress-level) * 320000% + var(--temporal-weave-strength) * 180000% + abs(var(--quantum-phase-drift)) * 1000000%);
-            animation: fluidBackground2 calc(6500s / var(--temporal-flux-speed)) cubic-bezier(0.75, 0.25, 0.25, 0.75) infinite,
-                       rotateBackgroundReversed calc(22000s / var(--temporal-flux-speed)) ease-out infinite;
-            z-index: -2;
-            filter: blur(calc(var(--bg-blur-intensity) * 0.9)) opacity(var(--bg-mix-mode-opacity)) contrast(calc(180% + (1 - var(--aetheric-core-reserves)) * 65% + var(--fabric-stress-level) * 25% + var(--temporal-weave-strength) * 10% + abs(var(--quantum-phase-drift)) * 40%)) saturate(calc(var(--bg-saturate-intensity) - var(--fabric-stress-level) * 320% - var(--temporal-weave-strength) * 100% + abs(var(--quantum-phase-drift)) * 500%)) hue-rotate(var(--bg2-dynamic-filter-hue)) brightness(var(--bg-brightness-intensity)) drop-shadow(0 0 calc(150px * abs(var(--temporal-drift)) * (1 + var(--temporal-flux-amplitude)) + var(--fabric-stress-level) * 75px + var(--weaving-active) * 50px + var(--temporal-weave-strength) * 30px + abs(var(--quantum-phase-drift)) * 120px) hsla(calc(var(--primary-glow-base-h) + var(--bg2-dynamic-filter-hue)), 100%, 65%, calc(0.32 * (1 + var(--temporal-flux-amplitude)))));
-            mix-blend-mode: screen;
-            transform: rotate(210deg) scale(calc(60.0 + var(--aetheric-infusion-rate) * 20 - var(--fabric-stress-level) * 7 - var(--weaving-active) * 4 - var(--temporal-weave-strength) * 2 - abs(var(--quantum-phase-drift)) * 10)) translateZ(calc(-1700px - var(--aetheric-infusion-rate) * 600px - var(--temporal-flux-amplitude) * 240px - var(--fabric-cohesion-level) * 120px - var(--fabric-stress-level) * 90px - var(--weaving-active) * 150px - var(--temporal-weave-strength) * 60px - abs(var(--quantum-phase-drift)) * 250px)) skewX(calc(45deg * var(--aetheric-infusion-rate))) rotateY(calc(var(--temporal-drift) * -16deg));
-            pointer-events: none;
-            will-change: transform, filter, background-position, mix-blend-mode;
-        }
-
-        /* Chrono-Entropic Field - Deeper, reacts to core reserves and stress */
-        .chrono-entropic-field {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            background: radial-gradient(circle at center,
-                        hsla(calc(var(--primary-glow-base-h) + 215 - var(--fabric-stress-level) * 85 + var(--cohesion-h-shift) + var(--temporal-weave-strength) * 20 + abs(var(--quantum-phase-drift)) * 150), 100%, 8%, calc(0.25 * (1 - var(--aetheric-core-reserves)) + var(--fabric-stress-level) * 0.32 + var(--weaving-active) * 0.15 + (1 - var(--manifest-stability-index)) * 0.1 + abs(var(--quantum-phase-drift)) * 0.5));
-                        transparent 82%);
-            mix-blend-mode: color-dodge;
-            filter: blur(calc(48px * (1 - var(--aetheric-core-reserves)) * (1 + var(--temporal-flux-amplitude)) + var(--fabric-stress-level) * 32px + var(--weaving-active) * 18px + (1 - var(--manifest-stability-index)) * 15px + abs(var(--quantum-phase-drift)) * 80px)) opacity(calc(0.12 + (1 - var(--aetheric-core-reserves)) * 0.48 + abs(var(--temporal-drift)) * 0.2 + var(--fabric-stress-level) * 0.48 + var(--weaving-active) * 0.2 + (1 - var(--manifest-stability-index)) * 0.1 + abs(var(--quantum-phase-drift)) * 0.7));
-            animation: entropicFieldNoise calc(20s / var(--temporal-flux-speed)) linear infinite alternate;
-            z-index: -4;
-            pointer-events: none;
-            will-change: transform, filter, background;
-            transform: scale(calc(1.0 + (1 - var(--aetheric-core-reserves)) * 0.09 + abs(var(--temporal-drift)) * 0.06 + var(--fabric-stress-level) * 0.15 + var(--weaving-active) * 0.07 + (1 - var(--manifest-stability-index)) * 0.06 + abs(var(--quantum-phase-drift)) * 0.2)) translateZ(calc(-2800px - (1 - var(--aetheric-core-reserves)) * 420px - abs(var(--temporal-drift)) * 150px - var(--fabric-stress-level) * 220px - var(--weaving-active) * 100px - (1 - var(--manifest-stability-index)) * 80px - abs(var(--quantum-phase-drift)) * 400px));
-        }
-        @keyframes entropicFieldNoise {
-            0% { transform: scale(1) rotate(0deg); opacity: calc(0.12 + (1 - var(--aetheric-core-reserves)) * 0.48 + var(--fabric-stress-level) * 0.2 + (1 - var(--manifest-stability-index)) * 0.1 + abs(var(--quantum-phase-drift)) * 0.2); }
-            100% { transform: scale(1.06) rotate(10deg); opacity: calc(0.15 + (1 - var(--aetheric-core-reserves)) * 0.52 + var(--fabric-stress-level) * 0.25 + (1 - var(--manifest-stability-index)) * 0.12 + abs(var(--quantum-phase-drift)) * 0.3); }
-        }
-
-        /* Cosmic Void Layer - Deepest, subtle, reactive background */
-        .cosmic-void-layer {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            background: radial-gradient(circle at center,
-                        hsla(0, 0%, 0%, 0) 0%,
-                        hsla(calc(var(--primary-glow-base-h) + 215 - var(--fabric-stress-level) * 60 + var(--cohesion-h-shift) + var(--temporal-weave-strength) * 10 + abs(var(--quantum-phase-drift)) * 90), 100%, 4%, calc(0.18 + var(--aetheric-infusion-rate) * 0.1 + var(--fabric-stress-level) * 0.1 + var(--weaving-active) * 0.05 + var(--temporal-weave-strength) * 0.03 + abs(var(--quantum-phase-drift)) * 0.2)) 55%,
-                        hsla(0, 0%, 0%, calc(0.95 + var(--fabric-stress-level) * 0.18 + var(--weaving-active) * 0.05 + (1 - var(--manifest-stability-index)) * 0.08 + abs(var(--quantum-phase-drift)) * 0.3)) 100%);
-            mix-blend-mode: multiply;
-            filter: blur(calc(75px * var(--fabric-stress-level) + var(--weaving-active) * 30px + (1 - var(--manifest-stability-index)) * 20px + abs(var(--quantum-phase-drift)) * 120px)) contrast(calc(120% + var(--fabric-stress-level) * 75% + var(--weaving-active) * 25% + (1 - var(--manifest-stability-index)) * 15% + abs(var(--quantum-phase-drift)) * 100%));
-            animation: voidShift calc(50s / (1 + var(--aetheric-infusion-rate) * 0.8 + var(--fabric-stress-level) * 0.5 + var(--weaving-active) * 0.3 + var(--temporal-weave-strength) * 0.2 + abs(var(--quantum-phase-drift)) * 1.5)) ease-in-out infinite alternate;
-            z-index: -5;
-            pointer-events: none;
-            will-change: background, filter, transform;
-            transform: translateZ(calc(-4200px - var(--fabric-stress-level) * 320px - var(--weaving-active) * 150px - (1 - var(--manifest-stability-index)) * 100px - abs(var(--quantum-phase-drift)) * 500px));
-        }
-        @keyframes voidShift {
-            0% { background-position: 0% 0%; }
-            100% { background-position: 100% 100%; }
-        }
-
-        /* Fabric Destabilization Surges (Subtle, random, short-lived flashes) */
-        .distortion-surge-flare {
-            position: fixed;
-            top: var(--distortion-surge-y);
-            left: var(--distortion-surge-x);
-            width: 0;
-            height: 0;
-            padding: 16vmin;
-            border-radius: 50%;
-            background: radial-gradient(circle at center,
-                        hsla(40, 100%, 80%, 1) 0%,
-                        transparent 82%);
-            mix-blend-mode: screen;
-            filter: blur(75px) brightness(calc(1.2 + var(--distortion-surge-intensity))) hue-rotate(calc(var(--fabric-stress-level) * 75deg + (1 - var(--manifest-stability-index)) * 30deg + abs(var(--quantum-phase-drift)) * 180deg));
-            opacity: calc(var(--distortion-surge-active) * var(--distortion-surge-intensity));
-            transform: translate(-50%, -50%) scale(calc(0.7 + var(--distortion-surge-intensity) * 0.18 + abs(var(--quantum-phase-drift)) * 0.3));
-            transition: opacity 0.35s ease-out, transform 0.35s ease-out, filter 0.35s ease-out;
-            pointer-events: none;
-            z-index: 100;
-            will-change: transform, opacity, filter;
-        }
-
-        /* Keyframe Animations for background movement */
-        @keyframes fluidBackground1 {
-            0% { background-position: 0% 0%; }
-            100% { background-position: 100% 100%; }
-        }
-
-        @keyframes fluidBackground2 {
-            0% { background-position: 100% 100%; }
-            100% { background-position: 0% 0%; }
-        }
-
-        @keyframes rotateBackground {
-            0% { transform: rotate(-220deg) scale(calc(85.0 + var(--aetheric-infusion-rate) * 20 - var(--fabric-stress-level) * 10 - var(--weaving-active) * 5 - var(--temporal-weave-strength) * 3 - abs(var(--quantum-phase-drift)) * 15)) translateZ(calc(-2200px - var(--aetheric-infusion-rate) * 750px - var(--temporal-flux-amplitude) * 320px - var(--fabric-cohesion-level) * 150px - var(--fabric-stress-level) * 120px - var(--weaving-active) * 200px - var(--temporal-weave-strength) * 90px - abs(var(--quantum-phase-drift)) * 300px)) skewY(calc(42deg * var(--aetheric-infusion-rate))) rotateX(calc(var(--temporal-drift) * 16deg)); }
-            100% { transform: rotate(140deg) scale(calc(85.0 + var(--aetheric-infusion-rate) * 20 - var(--fabric-stress-level) * 10 - var(--weaving-active) * 5 - var(--temporal-weave-strength) * 3 - abs(var(--quantum-phase-drift)) * 15)) translateZ(calc(-2200px - var(--aetheric-infusion-rate) * 750px - var(--temporal-flux-amplitude) * 320px - var(--fabric-cohesion-level) * 150px - var(--fabric-stress-level) * 120px - var(--weaving-active) * 200px - var(--temporal-weave-strength) * 90px - abs(var(--quantum-phase-drift)) * 300px)) skewY(calc(42deg * var(--aetheric-infusion-rate))) rotateX(calc(var(--temporal-drift) * 16deg)); }
-        }
-
-        @keyframes rotateBackgroundReversed {
-            0% { transform: rotate(210deg) scale(calc(60.0 + var(--aetheric-infusion-rate) * 20 - var(--fabric-stress-level) * 7 - var(--weaving-active) * 4 - var(--temporal-weave-strength) * 2 - abs(var(--quantum-phase-drift)) * 10)) translateZ(calc(-1700px - var(--aetheric-infusion-rate) * 600px - var(--temporal-flux-amplitude) * 240px - var(--fabric-cohesion-level) * 120px - var(--fabric-stress-level) * 90px - var(--weaving-active) * 150px - var(--temporal-weave-strength) * 60px - abs(var(--quantum-phase-drift)) * 250px)) skewX(calc(45deg * var(--aetheric-infusion-rate))) rotateY(calc(var(--temporal-drift) * -16deg)); }
-            100% { transform: rotate(-150deg) scale(calc(60.0 + var(--aetheric-infusion-rate) * 20 - var(--fabric-stress-level) * 7 - var(--weaving-active) * 4 - var(--temporal-weave-strength) * 2 - abs(var(--quantum-phase-drift)) * 10)) translateZ(calc(-1700px - var(--aetheric-infusion-rate) * 600px - var(--temporal-flux-amplitude) * 240px - var(--fabric-cohesion-level) * 120px - var(--fabric-stress-level) * 90px - var(--weaving-active) * 150px - var(--temporal-weave-strength) * 60px - abs(var(--quantum-phase-drift)) * 250px)) skewX(calc(45deg * var(--aetheric-infusion-rate))) rotateY(calc(var(--temporal-drift) * -16deg)); }
-        }
-
-        /* Chrono-Weave Overlay */
-        .chrono-weave-overlay {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            pointer-events: none;
-            z-index: 5;
-            opacity: 0;
-            transition: opacity calc(0.8s / var(--ui-responsiveness-factor)) ease-in-out;
-            background:
-                repeating-linear-gradient(
-                    calc(55deg + var(--temporal-drift) * 35deg + var(--aetheric-infusion-rate) * 25deg - var(--fabric-stress-level) * 18deg + var(--temporal-weave-strength) * 12deg + var(--cohesion-h-shift) + abs(var(--quantum-phase-drift)) * 30deg),
-                    hsla(calc(var(--primary-glow-base-h) + var(--temporal-flux-amplitude) * 42 - var(--fabric-stress-level) * 32), 100%, 85%, calc(0.07 * var(--aetheric-infusion-rate) * (1 + var(--temporal-flux-amplitude)))) 0%,
-                    hsla(calc(var(--secondary-glow-base-h) + var(--temporal-flux-amplitude) * -42 + var(--fabric-stress-level) * 32), 100%, 82%, calc(0.035 * var(--aetheric-infusion-rate) * (1 + var(--temporal-flux-amplitude)))) 16%,
-                    transparent 32%
-                ),
-                repeating-linear-gradient(
-                    calc(-55deg + var(--temporal-drift) * -35deg - var(--aetheric-infusion-rate) * 25deg + var(--fabric-stress-level) * 18deg - var(--temporal-weave-strength) * 12deg - var(--cohesion-h-shift) - abs(var(--quantum-phase-drift)) * 30deg),
-                    hsla(calc(var(--tertiary-glow-base-h) + var(--temporal-flux-amplitude) * 32 - var(--fabric-stress-level) * 16), 100%, 78%, calc(0.045 * var(--aetheric-infusion-rate) * (1 + var(--temporal-flux-amplitude)))) 0%,
-                    transparent 22%
-                );
-            background-size: calc(280px / (1 + var(--aetheric-infusion-rate) * 0.8) / (1 + var(--temporal-flux-amplitude) * 0.3) / (1 + var(--temporal-weave-strength) * 0.15) / (1 + abs(var(--quantum-phase-drift)) * 0.2)) calc(280px / (1 + var(--aetheric-infusion-rate) * 0.8) / (1 + var(--temporal-flux-amplitude) * 0.3) / (1 + var(--temporal-weave-strength) * 0.15) / (1 + abs(var(--quantum-phase-drift)) * 0.2));
-            mix-blend-mode: overlay;
-            animation: weavePatternShift calc(42s / var(--temporal-flux-speed)) linear infinite;
-            will-change: background-position, opacity, filter;
-        }
-
-        html[style*="--weaving-active: 1"] .chrono-weave-overlay,
-        html[style*="--alignment-active: 1"] .chrono-weave-overlay {
-            opacity: calc(0.8 + var(--fabric-cohesion-level) * 0.6 + var(--aetheric-infusion-rate) * 0.32 - var(--fabric-stress-level) * 0.42 + var(--pattern-target-complexity) * 0.2 + var(--temporal-weave-strength) * 0.15 + abs(var(--quantum-phase-drift)) * 0.4);
-            filter: blur(calc(1.0rem * (1 - var(--aetheric-core-reserves)) * (1 + var(--temporal-flux-amplitude)) + var(--fabric-stress-level) * 0.32rem + var(--weaving-active) * 0.5rem + (1 - var(--manifest-stability-index)) * 0.4rem + abs(var(--quantum-phase-drift)) * 0.8rem))
-                    saturate(calc(130% + var(--aetheric-infusion-rate) * 320% - var(--fabric-stress-level) * 75% + var(--weaving-active) * 80% + var(--temporal-weave-strength) * 50% + abs(var(--quantum-phase-drift)) * 100%))
-                    hue-rotate(calc(var(--temporal-drift) * 32deg + var(--aetheric-infusion-rate) * 16deg + var(--fabric-stress-level) * 42deg + var(--weaving-active) * 20deg + var(--temporal-weave-strength) * 15deg + abs(var(--quantum-phase-drift)) * 60deg));
-        }
-        @keyframes weavePatternShift {
-            0% { background-position: 0 0, 0 0; }
-            100% { background-position: 280px 280px, -280px 280px; }
-        }
-
-
-        /* Interface Core with Exquisite Frosted Glass */
-        .interface-core {
-            position: relative;
-            width: 95%;
-            max-width: 2000px;
-            height: 95vh;
-            max-height: 1600px;
-            background: var(--frosted-bg-base);
-            border-radius: 8rem;
-            border: 7px solid var(--frosted-border-color);
-            box-shadow: 0 0 calc(13rem * var(--fabric-cohesion-level) - var(--fabric-stress-level) * 3.2rem) var(--primary-glow),
-                        inset 0 0 calc(7rem * var(--fabric-cohesion-level) - var(--fabric-stress-level) * 1.8rem) hsla(var(--primary-glow-base-h), 100%, 50%, calc(0.7 * var(--fabric-cohesion-level)));
-            backdrop-filter: blur(calc(32rem + var(--aetheric-infusion-rate) * 9rem + var(--fabric-stress-level) * 8rem + var(--weaving-active) * 6rem + var(--temporal-weave-strength) * 4rem + abs(var(--quantum-phase-drift)) * 12rem)) saturate(calc(1500% + var(--aetheric-infusion-rate) * 320% - var(--fabric-stress-level) * 110% + var(--weaving-active) * 100% + var(--temporal-weave-strength) * 80% + abs(var(--quantum-phase-drift)) * 200%)) brightness(calc(650% - var(--fabric-stress-level) * 75% - var(--weaving-active) * 50% - var(--temporal-weave-strength) * 30% - abs(var(--quantum-phase-drift)) * 100%)) contrast(calc(520% + var(--aetheric-infusion-rate) * 120% + var(--weaving-active) * 60% + var(--temporal-weave-strength) * 40% + abs(var(--quantum-phase-drift)) * 80%));
-            -webkit-backdrop-filter: blur(calc(32rem + var(--aetheric-infusion-rate) * 9rem + var(--fabric-stress-level) * 8rem + var(--weaving-active) * 6rem + var(--temporal-weave-strength) * 4rem + abs(var(--quantum-phase-drift)) * 12rem)) saturate(calc(1500% + var(--aetheric-infusion-rate) * 320% - var(--fabric-stress-level) * 110% + var(--weaving-active) * 100% + var(--temporal-weave-strength) * 80% + abs(var(--quantum-phase-drift)) * 200%)) brightness(calc(650% - var(--fabric-stress-level) * 75% - var(--weaving-active) * 50% - var(--temporal-weave-strength) * 30% - abs(var(--quantum-phase-drift)) * 100%)) contrast(calc(520% + var(--aetheric-infusion-rate) * 120% + var(--weaving-active) * 60% + var(--temporal-weave-strength) * 40% + abs(var(--quantum-phase-drift)) * 80%));
-            display: flex;
-            flex-direction: column;
-            padding: 6rem;
-            font-family: 'Share Tech Mono', monospace;
-            color: var(--interface-text-color);
-            z-index: 10;
-            transform-style: preserve-3d;
-            transform: translateZ(320px);
-            animation: interfaceGlow calc(var(--interface-glow-duration) / var(--ui-responsiveness-factor)) ease-in-out infinite alternate;
-            overflow: hidden;
-            transition: all calc(0.6s / var(--ui-responsiveness-factor)) ease-out;
-        }
-
-        .interface-core[style*="--fabric-stress-level: 1"] {
-            clip-path: polygon(
-                calc(0% + var(--temporal-flux-amplitude) * 11% + var(--fabric-stress-level) * 6% + var(--weaving-active) * 3% + (1 - var(--manifest-stability-index)) * 2% + abs(var(--quantum-phase-drift)) * 5%) calc(0% + var(--temporal-flux-amplitude) * 11% + var(--fabric-stress-level) * 6% + var(--weaving-active) * 3% + (1 - var(--manifest-stability-index)) * 2% + abs(var(--quantum-phase-drift)) * 5%),
-                calc(100% - var(--temporal-flux-amplitude) * 11% - var(--fabric-stress-level) * 6% - var(--weaving-active) * 3% - (1 - var(--manifest-stability-index)) * 2% - abs(var(--quantum-phase-drift)) * 5%) calc(0% + var(--temporal-flux-amplitude) * 14% + var(--fabric-stress-level) * 6% + var(--weaving-active) * 3% + (1 - var(--manifest-stability-index)) * 2% + abs(var(--quantum-phase-drift)) * 5%),
-                calc(100% - var(--temporal-flux-amplitude) * 16% - var(--fabric-stress-level) * 6% - var(--weaving-active) * 3% - (1 - var(--manifest-stability-index)) * 2% - abs(var(--quantum-phase-drift)) * 5%) calc(100% - var(--temporal-flux-amplitude) * 11% - var(--fabric-stress-level) * 6% - var(--weaving-active) * 3% - (1 - var(--manifest-stability-index)) * 2% - abs(var(--quantum-phase-drift)) * 5%),
-                calc(0% + var(--temporal-flux-amplitude) * 14% + var(--fabric-stress-level) * 6% + var(--weaving-active) * 3% + (1 - var(--manifest-stability-index)) * 2% + abs(var(--quantum-phase-drift)) * 5%) calc(100% - var(--temporal-flux-amplitude) * 16% - var(--fabric-stress-level) * 6% - var(--weaving-active) * 3% - (1 - var(--manifest-stability-index)) * 2% - abs(var(--quantum-phase-drift)) * 5%)
-            );
-            transition: clip-path calc(0.3s / var(--ui-responsiveness-factor)) ease-out;
-            will-change: clip-path;
-        }
-
-        .interface-core:hover {
-            transform: translateZ(330px) rotateX(3.2deg) rotateY(-3.2deg);
-            box-shadow: 0 0 calc(14rem * var(--fabric-cohesion-level)) var(--secondary-glow),
-                        inset 0 0 calc(7.2rem * var(--fabric-cohesion-level)) hsla(var(--secondary-glow-base-h), 100%, 50%, calc(0.7 * var(--fabric-cohesion-level)));
-            border-color: var(--secondary-glow);
-            transition: all calc(0.4s / var(--ui-responsiveness-factor)) ease-out;
-        }
-
-        /* Inner holographic aura for the interface core */
-        .interface-core::before {
-            content: '';
-            position: absolute;
-            top: 2.5%;
-            left: 2.5%;
-            width: 95%;
-            height: 95%;
-            border-radius: 50%;
-            background: radial-gradient(circle at center,
-                        hsla(calc(var(--primary-glow-base-h) - var(--fabric-stress-level) * 16 + var(--cohesion-h-shift) + var(--temporal-weave-strength) * 8 + abs(var(--quantum-phase-drift)) * 40), 90%, 85%, calc(0.25 + var(--fabric-cohesion-level) * 0.2 + var(--aetheric-infusion-rate) * 0.1 + var(--weaving-active) * 0.15 + var(--temporal-weave-strength) * 0.08 + abs(var(--quantum-phase-drift)) * 0.2)) 0%,
-                        transparent 85%);
-            mix-blend-mode: screen;
-            filter: blur(calc(4rem + var(--fabric-stress-level) * 1.0rem + var(--weaving-active) * 0.8rem + (1 - var(--manifest-stability-index)) * 0.5rem + abs(var(--quantum-phase-drift)) * 1.5rem));
-            opacity: calc(0.6 + var(--fabric-cohesion-level) * 0.5 - var(--fabric-stress-level) * 0.3 + var(--weaving-active) * 0.2 + var(--temporal-weave-strength) * 0.1 + abs(var(--quantum-phase-drift)) * 0.4);
-            animation: innerAuraPulse calc(4s / (1 + var(--fabric-cohesion-level)) / var(--temporal-flux-speed)) ease-in-out infinite alternate;
+            inset: 0;
+            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.04"/%3E%3C/svg%3E');
             z-index: -1;
             pointer-events: none;
-            will-change: transform, opacity;
         }
 
-        /* Self-stabilizing plasma conduits (86TH Gen) */
-        .interface-core::after {
-            content: '';
-            position: absolute;
-            top: -32%; left: -32%;
-            width: 164%; height: 164%;
-            background:
-                linear-gradient(calc(55deg + var(--temporal-drift) * 32deg + var(--temporal-flux-amplitude) * 16deg + var(--aetheric-infusion-rate) * 8deg - var(--fabric-stress-level) * 8deg + var(--temporal-weave-strength) * 6deg + var(--cohesion-h-shift) + abs(var(--quantum-phase-drift)) * 20deg),
-                    hsla(calc(var(--tertiary-glow-base-h) - 42 - var(--fabric-stress-level) * 22), 100%, 85%, calc(0.14 * var(--fabric-cohesion-level) + var(--aetheric-infusion-rate) * 0.05 + var(--weaving-active) * 0.08 + var(--temporal-weave-strength) * 0.04)) 0%,
-                    transparent 42%,
-                    hsla(calc(var(--tertiary-glow-base-h) + 42 - var(--fabric-stress-level) * 16), 100%, 85%, calc(0.14 * var(--fabric-cohesion-level) + var(--aetheric-infusion-rate) * 0.05 + var(--weaving-active) * 0.08 + var(--temporal-weave-strength) * 0.04)) 82%,
-                    transparent 100%),
-                linear-gradient(calc(-55deg + var(--temporal-drift) * -32deg + var(--temporal-flux-amplitude) * -16deg - var(--aetheric-infusion-rate) * 8deg + var(--fabric-stress-level) * 8deg - var(--temporal-weave-strength) * 6deg - var(--cohesion-h-shift) - abs(var(--quantum-phase-drift)) * 20deg),
-                    hsla(calc(var(--secondary-glow-base-h) - 42 - var(--fabric-stress-level) * 22), 100%, 85%, calc(0.14 * var(--fabric-cohesion-level) + var(--aetheric-infusion-rate) * 0.05 + var(--weaving-active) * 0.08 + var(--temporal-weave-strength) * 0.04)) 0%,
-                    transparent 42%,
-                    hsla(calc(var(--secondary-glow-base-h) + 42 - var(--fabric-stress-level) * 16), 100%, 85%, calc(0.14 * var(--fabric-cohesion-level) + var(--aetheric-infusion-rate) * 0.05 + var(--weaving-active) * 0.08 + var(--temporal-weave-strength) * 0.04)) 82%,
-                    transparent 100%),
-                radial-gradient(circle at calc(50% + var(--temporal-drift) * 32% + var(--temporal-flux-amplitude) * 16% + var(--fabric-stress-level) * 8% + var(--weaving-active) * 6% + abs(var(--quantum-phase-drift)) * 10%),
-                    hsla(calc(var(--primary-glow-base-h) + 115 + var(--temporal-flux-amplitude) * 55 - var(--fabric-stress-level) * 42 + var(--cohesion-h-shift) + var(--temporal-weave-strength) * 20 + abs(var(--quantum-phase-drift)) * 60), 100%, 95%, calc(0.08 * var(--fabric-cohesion-level) * (1 - var(--aetheric-core-reserves)) + var(--aetheric-infusion-rate) * 0.04 + var(--weaving-active) * 0.06 + var(--temporal-weave-strength) * 0.03 + abs(var(--quantum-phase-drift)) * 0.1)) 0%, transparent 72%);
-            background-size: 280% 280%, 280% 280%, 100% 100%;
-            animation: plasmaConduitFlow calc(10s / var(--temporal-flux-speed)) linear infinite,
-                       plasmaConduitShift calc(24s / var(--temporal-flux-speed)) ease-in-out infinite alternate,
-                       aethericSymbiosisPulse calc(7s / var(--temporal-flux-speed)) ease-in-out infinite alternate;
-            mix-blend-mode: overlay;
-            filter: blur(calc(7.5rem * (1 + var(--temporal-flux-amplitude) * 0.7 + var(--aetheric-infusion-rate) * 0.32 + var(--fabric-stress-level) * 0.42 + var(--weaving-active) * 0.3 + (1 - var(--manifest-stability-index)) * 0.2 + abs(var(--quantum-phase-drift)) * 1.0))) opacity(calc(0.42 + var(--fabric-cohesion-level) * 0.3 + var(--aetheric-infusion-rate) * 0.16 - var(--fabric-stress-level) * 0.16 + var(--weaving-active) * 0.15 + var(--temporal-weave-strength) * 0.08 + abs(var(--quantum-phase-drift)) * 0.3));
-            z-index: -2;
-            pointer-events: none;
-            border-radius: inherit;
-            will-change: transform, filter, background-position, opacity;
-        }
-
-        @keyframes plasmaConduitFlow {
-            0% { background-position: 0% 0%, 100% 100%, 50% 50%; }
-            100% { background-position: 100% 100%, 0% 0%, 50% 50%; }
-        }
-
-        @keyframes aethericSymbiosisPulse {
-            0% { transform: scale(1) rotate(0deg); opacity: calc(0.42 + var(--fabric-cohesion-level) * 0.3 - var(--fabric-stress-level) * 0.16 + var(--temporal-weave-strength) * 0.05 + abs(var(--quantum-phase-drift)) * 0.1); }
-            50% { transform: scale(1.04) rotate(5deg); opacity: calc(0.52 + var(--fabric-cohesion-level) * 0.34 - var(--fabric-stress-level) * 0.22 + var(--temporal-weave-strength) * 0.07 + abs(var(--quantum-phase-drift)) * 0.15); }
-            100% { transform: scale(1) rotate(0deg); opacity: calc(0.42 + var(--fabric-cohesion-level) * 0.3 - var(--fabric-stress-level) * 0.16 + var(--temporal-weave-strength) * 0.05 + abs(var(--quantum-phase-drift)) * 0.1); }
-        }
-
-        @keyframes plasmaConduitShift {
-            0% { transform: scale(1) rotate(0deg); }
-            50% { transform: scale(1.08) rotate(8deg); }
-            100% { transform: scale(1) rotate(0deg); }
-        }
-
-        /* Multi-Phase Holographic Border for Exosomatic Chronospatial Resonance Field */
-        .interface-core .holographic-border {
-            position: absolute;
-            top: -16px; left: -16px;
-            right: -16px; bottom: -16px;
-            border-radius: calc(8rem + 16px);
-            border: 4px solid transparent;
-            pointer-events: none;
-            z-index: 9;
-            animation: holographicBorderPulse calc(var(--interface-glow-duration) * 0.6 / var(--temporal-flux-speed)) ease-in-out infinite alternate,
-                       holographicBorderColor calc(var(--interface-glow-duration) * 1.8 / var(--temporal-flux-speed)) linear infinite;
-            box-shadow: 0 0 calc(3.2rem * var(--fabric-cohesion-level) + var(--weaving-active) * 0.8rem + var(--temporal-weave-strength) * 0.4rem + abs(var(--quantum-phase-drift)) * 1.0rem) hsla(var(--primary-glow-base-h), 100%, 82%, 0.8);
-            opacity: calc(0.8 + var(--fabric-cohesion-level) * 0.6 + var(--temporal-flux-amplitude) * 0.32 + var(--aetheric-infusion-rate) * 0.16 - var(--fabric-stress-level) * 0.32 + var(--weaving-active) * 0.2 + var(--temporal-weave-strength) * 0.15 + abs(var(--quantum-phase-drift)) * 0.4);
-            filter: blur(calc(1.0rem * (1 - var(--aetheric-core-reserves)) * (1 + var(--temporal-flux-amplitude)) + var(--fabric-stress-level) * 0.32rem + var(--weaving-active) * 0.2rem + (1 - var(--manifest-stability-index)) * 0.15rem + abs(var(--quantum-phase-drift)) * 0.8rem)) hue-rotate(calc(var(--fabric-stress-level) * 32deg + var(--weaving-active) * 15deg + var(--temporal-weave-strength) * 10deg + abs(var(--quantum-phase-drift)) * 60deg));
-            will-change: transform, opacity, filter, border-image;
-        }
-        @keyframes holographicBorderPulse {
-            0% { transform: scale(1); opacity: calc(0.8 + var(--fabric-cohesion-level) * 0.6 - var(--fabric-stress-level) * 0.16 + var(--temporal-weave-strength) * 0.05 + abs(var(--quantum-phase-drift)) * 0.1); }
-            100% { transform: scale(1.02); opacity: calc(0.95 + var(--fabric-cohesion-level) * 0.7 - var(--fabric-stress-level) * 0.22 + var(--temporal-weave-strength) * 0.07 + abs(var(--quantum-phase-drift)) * 0.15); }
-        }
-        @keyframes holographicBorderColor {
-            0% { border-image: linear-gradient(0deg, var(--primary-glow), transparent 28%, var(--secondary-glow), transparent 72%, var(--tertiary-glow)) 1; }
-            25% { border-image: linear-gradient(90deg, var(--secondary-glow), transparent 28%, var(--tertiary-glow), transparent 72%, var(--primary-glow)) 1; }
-            50% { border-image: linear-gradient(180deg, var(--tertiary-glow), transparent 28%, var(--primary-glow), transparent 72%, var(--secondary-glow)) 1; }
-            75% { border-image: linear-gradient(270deg, var(--primary-glow), transparent 28%, var(--secondary-glow), transparent 72%, var(--tertiary-glow)) 1; }
-            100% { border-image: linear-gradient(360deg, var(--primary-glow), transparent 28%, var(--secondary-glow), transparent 72%, var(--tertiary-glow)) 1; }
-        }
-
-        /* Inner Content Styling */
-        .interface-content {
-            flex-grow: 1;
-            display: flex;
-            flex-direction: row;
-            gap: 4rem;
-            padding: 2rem;
+        .container {
+            width: 90vw;
+            max-width: 1400px;
+            height: 85vh;
+            background: var(--glass-bg);
+            backdrop-filter: blur(30px);
+            -webkit-backdrop-filter: blur(30px);
+            border: 1px solid var(--glass-border);
+            border-radius: 32px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            display: grid;
+            grid-template-columns: 380px 1fr;
+            overflow: hidden;
             position: relative;
-            z-index: 1;
+            transform: translateZ(0);
+            transition: transform 0.5s cubic-bezier(0.1, 0.9, 0.2, 1);
         }
 
-        .controls-panel {
-            flex: 0 0 400px;
+        /* Sidebar: Biological Metrics & Interactive Controls */
+        .sidebar {
+            padding: 40px;
+            border-right: 1px solid var(--glass-border);
             display: flex;
             flex-direction: column;
-            gap: 2.5rem;
-            background-color: var(--interface-bg-color);
-            border-radius: 2rem;
-            padding: 3rem;
-            border: 2px solid var(--frosted-border-color);
-            box-shadow: 0 0 2rem var(--primary-glow), inset 0 0 1rem var(--primary-glow);
-            transition: all calc(0.3s / var(--ui-responsiveness-factor)) ease-out;
-            transform: translateZ(calc(50px + var(--temporal-drift) * 20px));
+            justify-content: space-between;
+            background: rgba(10, 15, 30, 0.4);
+            z-index: 2;
         }
 
-        .controls-panel:hover {
-            box-shadow: 0 0 2.5rem var(--secondary-glow), inset 0 0 1.2rem var(--secondary-glow);
-            border-color: var(--secondary-glow);
-        }
-
-        .control-group h3 {
-            font-family: 'Orbitron', sans-serif;
-            font-size: 1.8rem;
-            margin-bottom: 1.5rem;
-            color: var(--interface-accent-color);
-            text-shadow: 0 0 0.8rem var(--interface-accent-color);
-            border-bottom: 1px solid hsla(var(--primary-glow-base-h), 70%, 50%, 0.3);
-            padding-bottom: 0.8rem;
-            letter-spacing: 0.1rem;
-        }
-
-        .control-input {
-            margin-bottom: 1.5rem;
-        }
-
-        .control-input label {
-            display: block;
-            font-size: 0.9rem;
-            margin-bottom: 0.5rem;
-            color: var(--neutral-color);
-            opacity: 0.8;
-            font-family: 'Share Tech Mono', monospace;
-            letter-spacing: 0.05rem;
-        }
-
-        .control-input input[type="range"] {
-            width: 100%;
-            height: 10px;
-            background: linear-gradient(to right, hsla(var(--tertiary-glow-base-h), 100%, 50%, 0.5), hsla(var(--primary-glow-base-h), 100%, 50%, 0.5));
-            border-radius: 5px;
-            -webkit-appearance: none;
-            appearance: none;
-            outline: none;
-            transition: all calc(0.2s / var(--ui-responsiveness-factor)) ease-out;
-            box-shadow: 0 0 0.5rem hsla(var(--primary-glow-base-h), 100%, 60%, 0.5);
-        }
-
-        .control-input input[type="range"]::-webkit-slider-thumb {
-            -webkit-appearance: none;
-            appearance: none;
-            width: 22px;
-            height: 22px;
-            border-radius: 50%;
-            background: var(--interface-accent-color);
-            cursor: grab;
-            box-shadow: 0 0 1rem var(--interface-accent-color);
-            border: 2px solid rgba(255, 255, 255, 0.8);
-            transition: background 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
-        }
-
-        .control-input input[type="range"]::-webkit-slider-thumb:hover {
-            background: var(--secondary-glow);
-            box-shadow: 0 0 1.5rem var(--secondary-glow);
-        }
-
-        .action-buttons {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .action-button {
-            padding: 1.2rem 2rem;
-            font-family: 'Orbitron', sans-serif;
-            font-size: 1.1rem;
-            background-color: hsla(var(--primary-glow-base-h), 80%, 30%, 0.6);
-            color: var(--neutral-color);
-            border: 2px solid var(--interface-accent-color);
-            border-radius: 1rem;
-            cursor: pointer;
-            transition: all calc(0.3s / var(--ui-responsiveness-factor)) ease-out;
-            box-shadow: 0 0 0.8rem var(--interface-accent-color);
-            text-shadow: 0 0 0.5rem var(--neutral-color);
-            letter-spacing: 0.1em;
+        .gen-badge {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.2em;
             text-transform: uppercase;
+            color: var(--primary);
+            background: rgba(0, 255, 204, 0.1);
+            padding: 6px 12px;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 255, 204, 0.3);
+            align-self: flex-start;
+            margin-bottom: 20px;
         }
 
-        .action-button:hover {
-            background-color: hsla(var(--primary-glow-base-h), 80%, 40%, 0.8);
-            box-shadow: 0 0 1.5rem var(--secondary-glow), inset 0 0 0.5rem var(--secondary-glow);
-            border-color: var(--secondary-glow);
-            transform: translateY(-3px) scale(1.02);
+        .title h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #fff, var(--text-muted));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
         }
 
-        .action-button:active {
-            background-color: hsla(var(--primary-glow-base-h), 80%, 50%, 0.9);
-            box-shadow: 0 0 0.5rem var(--tertiary-glow);
+        .title p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 30px;
+        }
+
+        .controls-group {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .control-item {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .control-item label {
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .control-item label span {
+            color: var(--primary);
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        input[type="range"] {
+            -webkit-appearance: none;
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            outline: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: var(--primary);
+            cursor: pointer;
+            box-shadow: 0 0 15px var(--primary);
+            transition: transform 0.1s ease;
+        }
+
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.2);
+        }
+
+        .action-btn {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border: none;
+            color: #030712;
+            padding: 14px 24px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border-radius: 14px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 10px 30px rgba(0, 255, 204, 0.2);
+        }
+
+        .action-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(0, 255, 204, 0.4);
+            filter: brightness(1.1);
+        }
+
+        .action-btn:active {
             transform: translateY(1px);
         }
 
-        #initiate-alignment-button {
-            background-color: hsla(40, 80%, 30%, 0.6);
-            border-color: var(--warning-color);
-            box-shadow: 0 0 0.8rem var(--warning-color);
+        /* Main Workspace: Organic Membrane Simulation Canvas */
+        .workspace {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background: radial-gradient(circle at center, rgba(15, 23, 42, 0.3) 0%, rgba(3, 7, 18, 0.8) 100%);
         }
-        #initiate-alignment-button:hover {
-            background-color: hsla(40, 80%, 40%, 0.8);
-            box-shadow: 0 0 1.5rem var(--warning-color), inset 0 0 0.5rem var(--warning-color);
-            border-color: var(--warning-color);
-        }
-        .action-button.active-weaving {
-            background-color: hsla(var(--tertiary-glow-base-h), 80%, 45%, 0.9);
-            box-shadow: 0 0 1.8rem var(--tertiary-glow), inset 0 0 0.8rem var(--tertiary-glow);
-            border-color: var(--tertiary-glow);
+
+        canvas {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
             cursor: crosshair;
         }
-        .action-button.active-alignment {
-            background-color: hsla(var(--warning-color), 80%, 45%, 0.9);
-            box-shadow: 0 0 1.8rem var(--warning-color), inset 0 0 0.8rem var(--warning-color);
-            border-color: var(--warning-color);
-            animation: pulseAlignmentButton 0.8s ease-in-out infinite alternate;
-        }
-        @keyframes pulseAlignmentButton {
-            0% { transform: scale(1); }
-            100% { transform: scale(1.03) translateY(-2px); box-shadow: 0 0 2rem var(--warning-color), inset 0 0 1rem var(--warning-color); }
+
+        .hud-overlay {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            display: flex;
+            gap: 15px;
+            pointer-events: none;
         }
 
-
-        .feedback-display {
+        .hud-badge {
+            background: rgba(15, 23, 42, 0.8);
+            border: 1px solid var(--glass-border);
+            padding: 10px 18px;
+            border-radius: 12px;
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 0.8rem;
             display: flex;
             flex-direction: column;
-            gap: 1rem;
-        }
-
-        .feedback-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            font-size: 1rem;
-            padding: 0.8rem 1.2rem;
-            background-color: rgba(0,0,0,0.5);
-            border-radius: 0.8rem;
-            border: 1px dashed hsla(var(--primary-glow-base-h), 50%, 70%, 0.2);
-        }
-
-        .feedback-item span:first-child {
-            color: var(--interface-text-color);
-            opacity: 0.7;
-        }
-
-        .feedback-item span:last-child {
-            font-family: 'Orbitron', sans-serif;
-            color: var(--tertiary-glow);
-            text-shadow: 0 0 0.5rem var(--tertiary-glow);
-            transition: all calc(0.2s / var(--ui-responsiveness-factor)) ease-out;
-        }
-
-        /* Specific feedback item styling for dynamic changes */
-        .feedback-item.stability span:last-child { color: hsla(calc(var(--manifest-stability-index) * 120 + 0), 100%, 70%, 1); text-shadow: 0 0 calc(0.5rem * var(--manifest-stability-index)) hsla(calc(var(--manifest-stability-index) * 120 + 0), 100%, 70%, 1); }
-        .feedback-item.stress span:last-child { color: hsla(calc(var(--fabric-stress-level) * -60 + 40), 100%, 70%, 1); text-shadow: 0 0 calc(0.5rem * var(--fabric-stress-level)) hsla(calc(var(--fabric-stress-level) * -60 + 40), 100%, 70%, 1); }
-        .feedback-item.reserves span:last-child { color: hsla(calc(var(--aetheric-core-reserves) * 90 + 150), 100%, 70%, 1); text-shadow: 0 0 calc(0.5rem * var(--aetheric-core-reserves)) hsla(calc(var(--aetheric-core-reserves) * 90 + 150), 100%, 70%, 1); }
-        .feedback-item.drift span:last-child { color: hsla(calc(abs(var(--temporal-drift)) * 60 + 200), 100%, 70%, 1); text-shadow: 0 0 calc(0.5rem * abs(var(--temporal-drift))) hsla(calc(abs(var(--temporal-drift)) * 60 + 200), 100%, 70%, 1); }
-        .feedback-item.coherence span:last-child { color: hsla(calc(var(--pattern-coherence) * 90 + 0), 100%, 70%, 1); text-shadow: 0 0 calc(0.5rem * var(--pattern-coherence)) hsla(calc(var(--pattern-coherence) * 90 + 0), 100%, 70%, 1); }
-        .feedback-item.phase-drift span:last-child { color: hsla(calc(abs(var(--quantum-phase-drift)) * 100 + 0), 100%, 70%, 1); text-shadow: 0 0 calc(0.5rem * abs(var(--quantum-phase-drift))) hsla(calc(abs(var(--quantum-phase-drift)) * 100 + 0), 100%, 70%, 1); }
-
-
-        /* Manifestation Matrix - The core visual output */
-        .manifestation-matrix {
-            flex-grow: 1;
-            position: relative;
-            background-color: var(--interface-bg-color);
-            border-radius: 2rem;
-            border: 3px solid var(--interface-accent-color);
-            box-shadow: 0 0 3.5rem var(--interface-accent-color), inset 0 0 1.5rem var(--interface-accent-color);
-            overflow: hidden;
-            transition: all calc(0.6s / var(--ui-responsiveness-factor)) ease-out;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            transform-style: preserve-3d;
-            transform: translateZ(calc(80px + var(--aetheric-infusion-rate) * 20px - var(--fabric-stress-level) * 15px));
-        }
-
-        .manifestation-matrix:hover {
-            box-shadow: 0 0 4.5rem var(--secondary-glow), inset 0 0 2rem var(--secondary-glow);
-            border-color: var(--secondary-glow);
-        }
-
-        .matrix-core-construct {
-            position: absolute;
-            width: 60%;
-            height: 60%;
-            border-radius: 50%;
-            background: radial-gradient(circle at center,
-                        hsla(calc(var(--primary-glow-base-h) + var(--matrix-invariance-hue) - var(--matrix-chaos-factor) * 30), 100%, 65%, calc(0.8 * var(--matrix-core-intensity) * var(--matrix-active-glow))) 0%,
-                        hsla(calc(var(--primary-glow-base-h) + var(--matrix-invariance-hue) + 60), 100%, 50%, calc(0.4 * var(--matrix-core-intensity) * var(--matrix-active-glow))) 40%,
-                        transparent 80%);
-            mix-blend-mode: screen;
-            filter: blur(calc(var(--matrix-core-glow-intensity) + var(--matrix-chaos-factor) * 1.5rem - var(--fabric-cohesion-level) * 0.8rem))
-                    saturate(calc(120% + var(--aetheric-infusion-rate) * 80% - var(--matrix-chaos-factor) * 30%))
-                    hue-rotate(calc(var(--temporal-drift) * 20deg));
-            transform: scale(calc(0.8 + var(--pattern-target-complexity) * 0.4 - var(--fabric-stress-level) * 0.2))
-                       rotateX(calc(var(--temporal-drift) * 15deg)) rotateY(calc(var(--temporal-drift) * -10deg))
-                       translateZ(calc(var(--pattern-target-complexity) * 50px));
-            animation: coreConstructPulse calc(4s / (1 + var(--matrix-core-intensity) * 0.5)) ease-in-out infinite alternate,
-                       coreConstructShift calc(7s / (1 + var(--matrix-core-intensity) * 0.3)) linear infinite alternate;
-            opacity: calc(var(--matrix-active-glow) * (0.2 + var(--matrix-core-intensity) * 0.8 + var(--manifest-stability-index) * 0.5));
-            transition: all 0.5s ease-out;
-            pointer-events: none;
-        }
-
-        .matrix-layer {
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background:
-                radial-gradient(ellipse at calc(50% + var(--temporal-drift) * 15%) calc(50% + var(--temporal-drift) * -10%),
-                    hsla(calc(var(--secondary-glow-base-h) + var(--matrix-invariance-hue) + 20), 80%, 75%, calc(0.15 * var(--pattern-target-complexity) * var(--matrix-active-glow))) 0%,
-                    transparent calc(40% + var(--fabric-cohesion-level) * 20%)),
-                repeating-conic-gradient(from calc(var(--temporal-drift) * 45deg),
-                    hsla(calc(var(--tertiary-glow-base-h) + var(--matrix-invariance-hue) - 30), 70%, 60%, calc(0.05 * var(--pattern-target-complexity) * var(--matrix-active-glow))) 0% calc(1% + var(--fabric-cohesion-level) * 0.5%),
-                    transparent calc(5% + var(--fabric-cohesion-level) * 2%));
-            background-size: 100% 100%, calc(200px / (1 + var(--pattern-target-complexity))) calc(200px / (1 + var(--pattern-target-complexity)));
-            mix-blend-mode: screen;
-            filter: blur(calc(0.5rem * var(--matrix-chaos-factor) + var(--fabric-cohesion-level) * 0.2rem))
-                    contrast(calc(100% + var(--aetheric-infusion-rate) * 50% - var(--fabric-stress-level) * 20%));
-            transform: rotateZ(calc(var(--temporal-drift) * 25deg)) translateZ(calc(-10px - var(--pattern-target-complexity) * 20px));
-            animation: matrixLayerRotate calc(15s / (1 + var(--aetheric-infusion-rate) * 0.2)) linear infinite,
-                       matrixLayerPulse calc(3s / (1 + var(--fabric-cohesion-level) * 0.5)) ease-in-out infinite alternate;
-            opacity: calc(var(--matrix-active-glow) * (0.1 + var(--pattern-target-complexity) * 0.6 + var(--manifest-stability-index) * 0.3));
-            transition: all 0.5s ease-out;
-            pointer-events: none;
-        }
-
-        @keyframes coreConstructPulse {
-            0% { transform: scale(calc(0.8 + var(--pattern-target-complexity) * 0.4 - var(--fabric-stress-level) * 0.2)) rotateX(calc(var(--temporal-drift) * 15deg)) rotateY(calc(var(--temporal-drift) * -10deg)) translateZ(calc(var(--pattern-target-complexity) * 50px)); opacity: calc(var(--matrix-active-glow) * (0.2 + var(--matrix-core-intensity) * 0.8 + var(--manifest-stability-index) * 0.5)); }
-            50% { transform: scale(calc(0.85 + var(--pattern-target-complexity) * 0.45 - var(--fabric-stress-level) * 0.15)) rotateX(calc(var(--temporal-drift) * 18deg)) rotateY(calc(var(--temporal-drift) * -12deg)) translateZ(calc(var(--pattern-target-complexity) * 55px)); opacity: calc(var(--matrix-active-glow) * (0.3 + var(--matrix-core-intensity) * 0.9 + var(--manifest-stability-index) * 0.6)); }
-            100% { transform: scale(calc(0.8 + var(--pattern-target-complexity) * 0.4 - var(--fabric-stress-level) * 0.2)) rotateX(calc(var(--temporal-drift) * 15deg)) rotateY(calc(var(--temporal-drift) * -10deg)) translateZ(calc(var(--pattern-target-complexity) * 50px)); opacity: calc(var(--matrix-active-glow) * (0.2 + var(--matrix-core-intensity) * 0.8 + var(--manifest-stability-index) * 0.5)); }
-        }
-
-        @keyframes coreConstructShift {
-            0% { background-position: 0% 0%; }
-            100% { background-position: 100% 100%; }
-        }
-
-        @keyframes matrixLayerRotate {
-            0% { transform: rotateZ(calc(var(--temporal-drift) * 25deg)) translateZ(calc(-10px - var(--pattern-target-complexity) * 20px)); }
-            100% { transform: rotateZ(calc(var(--temporal-drift) * 25deg + 360deg)) translateZ(calc(-10px - var(--pattern-target-complexity) * 20px)); }
-        }
-
-        @keyframes matrixLayerPulse {
-            0% { opacity: calc(var(--matrix-active-glow) * (0.1 + var(--pattern-target-complexity) * 0.6 + var(--manifest-stability-index) * 0.3)); }
-            50% { opacity: calc(var(--matrix-active-glow) * (0.15 + var(--pattern-target-complexity) * 0.7 + var(--manifest-stability-index) * 0.4)); }
-            100% { opacity: calc(var(--matrix-active-glow) * (0.1 + var(--pattern-target-complexity) * 0.6 + var(--manifest-stability-index) * 0.3)); }
-        }
-
-        /* NEW: Pattern Weaving Grid */
-        .pattern-weaving-grid {
-            position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            display: grid;
-            grid-template-columns: repeat(var(--grid-cols, 7), 1fr);
-            grid-template-rows: repeat(var(--grid-rows, 6), 1fr);
-            opacity: var(--weaving-active);
-            transition: opacity 0.3s ease-in-out;
-            pointer-events: var(--weaving-active); /* 'auto' when active, 'none' otherwise */
-            z-index: 20;
-        }
-
-        .weave-node {
-            position: relative;
-            width: 2.2vmin; height: 2.2vmin;
-            background-color: var(--weave-node-color);
-            border-radius: 50%;
-            margin: auto;
-            cursor: pointer;
-            box-shadow: 0 0 0.8rem var(--weave-node-color);
-            transition: all 0.2s ease-out;
-            z-index: 21;
-        }
-
-        .weave-node:hover {
-            transform: scale(1.3);
-            box-shadow: 0 0 1.5rem var(--weave-node-color);
-        }
-
-        .weave-node.selected {
-            background-color: hsla(calc(var(--weave-node-color) + 60), 100%, 75%, 1);
-            transform: scale(1.5);
-            box-shadow: 0 0 2rem hsla(calc(var(--weave-node-color) + 60), 100%, 75%, 1), inset 0 0 0.5rem white;
-            animation: nodePulse var(--weave-node-pulse-speed) ease-in-out infinite alternate;
-        }
-
-        @keyframes nodePulse {
-            0% { transform: scale(1.5); }
-            100% { transform: scale(1.6); }
-        }
-
-        .weave-path-container {
-            position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            pointer-events: none;
-            z-index: 20;
-        }
-
-        .weave-path {
-            position: absolute;
-            height: var(--stream-path-thickness);
-            background-color: var(--weave-path-color);
-            box-shadow: 0 0 0.5rem var(--weave-path-glow), 0 0 1rem var(--weave-path-glow);
-            transform-origin: left center;
-            opacity: 0.8;
-            transition: opacity 0.3s ease-out;
-        }
-
-        /* NEW: Quantum Harmonic Display */
-        .quantum-harmonic-display {
-            position: absolute;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            opacity: var(--alignment-active);
-            transition: opacity 0.3s ease-in-out;
-            pointer-events: var(--alignment-active);
-            z-index: 20;
-            display: flex;
-            justify-content: space-around;
-            align-items: center;
-            flex-direction: row;
-        }
-
-        .harmonic-indicator-wrapper {
-            position: relative;
-            width: 15vmin;
-            height: 15vmin;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .harmonic-indicator {
-            position: absolute;
-            width: 10vmin;
-            height: 10vmin;
-            border-radius: 50%;
-            background-color: var(--harmonic-indicator-color);
-            box-shadow: 0 0 1.5rem var(--harmonic-indicator-color);
-            opacity: 0.7;
-            cursor: pointer;
-            transition: all 0.1s ease-out;
-            transform-origin: center center;
-            animation: harmonicOscillation var(--harmonic-flux-speed) ease-in-out infinite alternate;
-            z-index: 22;
-        }
-
-        .harmonic-indicator:hover {
-            transform: scale(1.1);
-            opacity: 0.9;
-            box-shadow: 0 0 2rem var(--harmonic-indicator-color), inset 0 0 0.5rem white;
-        }
-
-        .harmonic-target-zone {
-            position: absolute;
-            width: 12vmin;
-            height: 12vmin;
-            border-radius: 50%;
-            border: 2px dashed var(--harmonic-target-color);
-            opacity: 0.4;
-            box-shadow: 0 0 1rem var(--harmonic-target-color);
-            pointer-events: none;
-            z-index: 21;
-        }
-
-        .harmonic-indicator.aligned {
-            background-color: var(--harmonic-target-color);
-            box-shadow: 0 0 2.5rem var(--harmonic-target-color), inset 0 0 1rem white;
-            animation: alignedPulse 0.5s ease-out forwards;
-        }
-
-        @keyframes harmonicOscillation {
-            0% { transform: scale(1) translateY(0); }
-            50% { transform: scale(0.9) translateY(calc(var(--quantum-harmonic-target) * 3vmin - 1.5vmin)); }
-            100% { transform: scale(1) translateY(calc(var(--quantum-harmonic-target) * 6vmin - 3vmin)); }
-        }
-
-        @keyframes alignedPulse {
-            0% { transform: scale(1.2); opacity: 1; }
-            100% { transform: scale(0.8); opacity: 0.5; }
-        }
-
-        /* Generation Status Overlay (New Element for Prominent Display) */
-        .generation-status {
-            position: absolute;
-            top: 2rem;
-            left: 50%;
-            transform: translateX(-50%);
-            font-family: 'Orbitron', sans-serif;
-            font-size: 1.8rem;
-            color: var(--tertiary-glow);
-            text-shadow: 0 0 1.2rem var(--tertiary-glow);
-            letter-spacing: 0.15em;
-            padding: 0.8rem 2rem;
-            border: 2px solid var(--tertiary-glow);
-            border-radius: 2rem;
-            background-color: rgba(0, 0, 0, 0.6);
+            gap: 4px;
             backdrop-filter: blur(10px);
-            z-index: 100;
-            transition: all 0.5s ease-out;
-            animation: statusPulse 3s ease-in-out infinite alternate;
         }
 
-        @keyframes statusPulse {
-            0% { transform: translateX(-50%) scale(1); opacity: 0.9; }
-            100% { transform: translateX(-50%) scale(1.02); opacity: 1; }
+        .hud-badge span:first-child {
+            color: var(--text-muted);
+            font-size: 0.7rem;
+            letter-spacing: 0.1em;
         }
 
-        /* SVG filter for Chromatic Aberration */
-        svg {
+        .hud-badge span:last-child {
+            color: var(--primary);
+            font-weight: 700;
+        }
+
+        .tooltip {
             position: absolute;
-            width: 0; height: 0;
+            bottom: 30px;
+            right: 30px;
+            color: var(--text-muted);
+            font-size: 0.8rem;
+            letter-spacing: 0.05em;
             pointer-events: none;
-            z-index: -999;
+            background: rgba(0,0,0,0.4);
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: 1px solid var(--glass-border);
         }
     </style>
 </head>
-<body style="--temporal-drift: 0.0; --fabric-stress-level: 0.0; --aetheric-core-reserves: 1.0; --manifest-stability-index: 0.0; --weaving-active: 0; --alignment-active: 0; --pattern-coherence: 0.0; --quantum-phase-drift: 0.0;">
+<body>
 
-    <div class="chrono-entropic-field"></div>
-    <div class="cosmic-void-layer"></div>
-    <div class="distortion-surge-flare"></div>
-    <div class="chrono-weave-overlay"></div>
+    <div class="ambient-mesh"></div>
 
-    <div class="generation-status">
-        86TH GEN PROTOCOL ACTIVE // v59.0.0
-    </div>
-
-    <div class="interface-core">
-        <div class="holographic-border"></div>
-        <div class="interface-content">
-            <div class="controls-panel">
-                <div class="control-group">
-                    <h3>Existential Weave Controls</h3>
-                    <div class="control-input">
-                        <label for="aetheric-infusion">Aetheric Infusion Rate:</label>
-                        <input type="range" id="aetheric-infusion" min="0" max="1" step="0.01" value="0.5"
-                               oninput="document.documentElement.style.setProperty('--aetheric-infusion-rate', this.value);">
-                    </div>
-                    <div class="control-input">
-                        <label for="fabric-cohesion">Fabric Cohesion Level:</label>
-                        <input type="range" id="fabric-cohesion" min="0" max="1" step="0.01" value="0.75"
-                               oninput="document.documentElement.style.setProperty('--fabric-cohesion-level', this.value);">
-                    </div>
-                    <div class="control-input">
-                        <label for="pattern-target-complexity">Pattern Target Complexity:</label>
-                        <input type="range" id="pattern-target-complexity" min="0" max="1" step="0.01" value="0.6"
-                               oninput="document.documentElement.style.setProperty('--pattern-target-complexity', this.value);">
-                    </div>
-                    <div class="control-input">
-                        <label for="temporal-weave">Temporal Weave Strength:</label>
-                        <input type="range" id="temporal-weave" min="0" max="1" step="0.01" value="0.8"
-                               oninput="document.documentElement.style.setProperty('--temporal-weave-strength', this.value);">
-                    </div>
-                    <div class="control-input">
-                        <label for="quantum-harmonic-target">Quantum Harmonic Target:</label>
-                        <input type="range" id="quantum-harmonic-target" min="0" max="1" step="0.01" value="0.5"
-                               oninput="document.documentElement.style.setProperty('--quantum-harmonic-target', this.value);">
-                    </div>
-                </div>
-
-                <div class="control-group">
-                    <h3>Existential Actions</h3>
-                    <div class="action-buttons">
-                        <button class="action-button" id="weave-button" onclick="toggleWeavingMode();">Begin Pattern Weaving</button>
-                        <button class="action-button" id="submit-pattern-button" onclick="submitPattern();" disabled>Submit Pattern</button>
-                        <button class="action-button" id="clear-pattern-button" onclick="clearPattern();" disabled>Clear Pattern</button>
-                        <button class="action-button" id="initiate-alignment-button" onclick="initiateQuantumAlignment();">Initiate Quantum Alignment</button>
-                    </div>
-                </div>
-
-                <div class="control-group">
-                    <h3>Fabric Readouts</h3>
-                    <div class="feedback-display">
-                        <div class="feedback-item coherence">
-                            <span>Pattern Coherence:</span>
-                            <span id="pattern-coherence-output">0.00</span>
-                        </div>
-                        <div class="feedback-item stability">
-                            <span>Manifest Stability Index:</span>
-                            <span id="manifest-stability-output">0.00</span>
-                        </div>
-                        <div class="feedback-item stress">
-                            <span>Fabric Stress Level:</span>
-                            <span id="fabric-stress-output">0.00</span>
-                        </div>
-                        <div class="feedback-item reserves">
-                            <span>Aetheric Core Reserves:</span>
-                            <span id="aetheric-core-output">1.00</span>
-                        </div>
-                        <div class="feedback-item drift">
-                            <span>Temporal Drift:</span>
-                            <span id="temporal-drift-output">0.00</span>
-                        </div>
-                        <div class="feedback-item phase-drift">
-                            <span>Quantum Phase Drift:</span>
-                            <span id="quantum-phase-drift-output">0.00</span>
-                        </div>
-                    </div>
+    <div class="container">
+        <div class="sidebar">
+            <div>
+                <div class="gen-badge">87th Generation Life-Form</div>
+                <div class="title" style="margin-top: 15px;">
+                    <h1>Membrane Synergy</h1>
+                    <p>Dynamic eco-sphere simulator responding to tactile neural stimulation and systemic parameter mutations.</p>
                 </div>
             </div>
 
-            <div class="manifestation-matrix" id="manifestation-matrix">
-                <div class="matrix-layer"></div>
-                <div class="matrix-core-construct"></div>
-                
-                <div class="pattern-weaving-grid" id="pattern-weaving-grid">
-                    <!-- Weave nodes will be generated here by JS -->
-                    <div class="weave-path-container" id="weave-path-container"></div>
+            <div class="controls-group">
+                <div class="control-item">
+                    <label>Membrane Elasticity <span id="val-tension">0.50</span></label>
+                    <input type="range" id="slider-tension" min="0.1" max="1.5" step="0.05" value="0.5">
                 </div>
-
-                <div class="quantum-harmonic-display" id="quantum-harmonic-display">
-                    <!-- Harmonic indicators will be generated here by JS -->
+                <div class="control-item">
+                    <label>Symbiosis Density <span id="val-symbiosis">70</span></label>
+                    <input type="range" id="slider-symbiosis" min="10" max="150" step="5" value="70">
                 </div>
-
-                <span id="matrix-text-overlay" style="position: absolute; font-size: 2.5rem; text-align: center; opacity: 0.2; pointer-events: none;">
-                    PROTO-REALITY <br>COORDINATION INTERFACE
-                </span>
+                <div class="control-item">
+                    <label>Neural Flux Velocity <span id="val-flux">0.30</span></label>
+                    <input type="range" id="slider-flux" min="0.05" max="1.0" step="0.05" value="0.3">
+                </div>
+                <button class="action-btn" id="pulse-btn">Trigger Synaptic Surge</button>
             </div>
+
+            <div style="font-size: 0.75rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif;">
+                STATUS: ECO-CORE ACTIVE // MUTATION 2.5 STABLE
+            </div>
+        </div>
+
+        <div class="workspace">
+            <canvas id="lifeCanvas"></canvas>
+            
+            <div class="hud-overlay">
+                <div class="hud-badge">
+                    <span>CELLULAR NODES</span>
+                    <span id="stat-nodes">0</span>
+                </div>
+                <div class="hud-badge">
+                    <span>ENTROPY LEVEL</span>
+                    <span id="stat-entropy">0.00%</span>
+                </div>
+            </div>
+
+            <div class="tooltip">Click & drag inside the matrix to inject catalyst nodes.</div>
         </div>
     </div>
 
-    <svg>
-        <filter id="chromatic-aberration-filter">
-            <feOffset in="SourceGraphic" dx="calc(var(--temporal-flux-amplitude) * 20)" result="redOut" />
-            <feOffset in="SourceGraphic" dy="calc(var(--temporal-flux-amplitude) * 20)" result="greenOut" />
-            <feOffset in="SourceGraphic" dx="calc(var(--temporal-flux-amplitude) * -20)" result="blueOut" />
-            <feComponentTransfer in="redOut" result="redComp">
-                <feFuncR type="identity" />
-                <feFuncG type="discrete" tableValues="0" />
-                <feFuncB type="discrete" tableValues="0" />
-            </feComponentTransfer>
-            <feComponentTransfer in="greenOut" result="greenComp">
-                <feFuncR type="discrete" tableValues="0" />
-                <feFuncG type="identity" />
-                <feFuncB type="discrete" tableValues="0" />
-            </feComponentTransfer>
-            <feComponentTransfer in="blueOut" result="blueComp">
-                <feFuncR type="discrete" tableValues="0" />
-                <feFuncG type="discrete" tableValues="0" />
-                <feFuncB type="identity" />
-            </feComponentTransfer>
-            <feBlend in="redComp" in2="greenComp" mode="screen" result="rbBlend" />
-            <feBlend in="rbBlend" in2="blueComp" mode="screen" />
-        </filter>
-    </svg>
-
     <script>
-        // Core state variables
-        let aethericCoreReserves = parseFloat(document.documentElement.style.getPropertyValue('--aetheric-core-reserves')) || 1.0;
-        let fabricStressLevel = parseFloat(document.documentElement.style.getPropertyValue('--fabric-stress-level')) || 0.0;
-        let manifestStabilityIndex = parseFloat(document.documentElement.style.getPropertyValue('--manifest-stability-index')) || 0.0;
-        let temporalDrift = parseFloat(document.documentElement.style.getPropertyValue('--temporal-drift')) || 0.0;
-        let patternCoherence = parseFloat(document.documentElement.style.getPropertyValue('--pattern-coherence')) || 0.0;
-        let quantumPhaseDrift = parseFloat(document.documentElement.style.getPropertyValue('--quantum-phase-drift')) || 0.0;
+        const canvas = document.getElementById('lifeCanvas');
+        const ctx = canvas.getContext('2d');
 
-        // Interaction state flags
-        let isWeavingMode = false;
-        let activePattern = []; // Stores indices of connected nodes
-        let weaveNodes = []; // All generated nodes
-        let pathElements = []; // Stores dynamically created path SVGs/divs
-        const WEAVE_GRID_COLS = 7;
-        const WEAVE_GRID_ROWS = 6;
-        let patternComplexity = 0; // Calculated from activePattern
+        let width, height;
+        let nodes = [];
+        let particles = [];
+        let mouse = { x: null, y: null, isDrawing: false };
 
-        let isAlignmentMode = false;
-        let harmonicIndicators = [];
-        let alignmentInterval;
-        let alignmentSuccessStreak = 0;
-        const NUM_HARMONIC_INDICATORS = 3;
+        // DOM Elements for controls
+        const sliderTension = document.getElementById('slider-tension');
+        const sliderSymbiosis = document.getElementById('slider-symbiosis');
+        const sliderFlux = document.getElementById('slider-flux');
+        
+        const valTension = document.getElementById('val-tension');
+        const valSymbiosis = document.getElementById('val-symbiosis');
+        const valFlux = document.getElementById('val-flux');
+        
+        const statNodes = document.getElementById('stat-nodes');
+        const statEntropy = document.getElementById('stat-entropy');
+        const pulseBtn = document.getElementById('pulse-btn');
 
-        // DOM Elements
-        const weaveButton = document.getElementById('weave-button');
-        const submitPatternButton = document.getElementById('submit-pattern-button');
-        const clearPatternButton = document.getElementById('clear-pattern-button');
-        const alignButton = document.getElementById('initiate-alignment-button');
-        const manifestationMatrix = document.getElementById('manifestation-matrix');
-        const patternWeavingGrid = document.getElementById('pattern-weaving-grid');
-        const weavePathContainer = document.getElementById('weave-path-container');
-        const quantumHarmonicDisplay = document.getElementById('quantum-harmonic-display');
-        const matrixTextOverlay = document.getElementById('matrix-text-overlay');
+        let config = {
+            tension: parseFloat(sliderTension.value),
+            symbiosisCount: parseInt(sliderSymbiosis.value),
+            fluxVelocity: parseFloat(sliderFlux.value)
+        };
 
-        function updateReadouts() {
-            document.getElementById('pattern-coherence-output').innerText = patternCoherence.toFixed(2);
-            document.getElementById('manifest-stability-output').innerText = manifestStabilityIndex.toFixed(2);
-            document.getElementById('fabric-stress-output').innerText = fabricStressLevel.toFixed(2);
-            document.getElementById('aetheric-core-output').innerText = aethericCoreReserves.toFixed(2);
-            document.getElementById('temporal-drift-output').innerText = temporalDrift.toFixed(2);
-            document.getElementById('quantum-phase-drift-output').innerText = quantumPhaseDrift.toFixed(2);
-
-            document.documentElement.style.setProperty('--pattern-coherence', patternCoherence);
-            document.documentElement.style.setProperty('--manifest-stability-index', manifestStabilityIndex);
-            document.documentElement.style.setProperty('--fabric-stress-level', fabricStressLevel);
-            document.documentElement.style.setProperty('--aetheric-core-reserves', aethericCoreReserves);
-            document.documentElement.style.setProperty('--temporal-drift', temporalDrift);
-            document.documentElement.style.setProperty('--quantum-phase-drift', quantumPhaseDrift);
-            document.documentElement.style.setProperty('--weaving-active', isWeavingMode ? '1' : '0');
-            document.documentElement.style.setProperty('--alignment-active', isAlignmentMode ? '1' : '0');
-
-            if (fabricStressLevel > 0.5 || Math.abs(temporalDrift) > 0.3 || Math.abs(quantumPhaseDrift) > 0.4) {
-                document.body.classList.add('fabric-stressed');
-            } else {
-                document.body.classList.remove('fabric-stressed');
-            }
+        function resize() {
+            width = canvas.parentElement.clientWidth;
+            height = canvas.parentElement.clientHeight;
+            canvas.width = width * window.devicePixelRatio;
+            canvas.height = height * window.devicePixelRatio;
+            ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
         }
 
-        // --- EXISTENTIAL PATTERN WEAVING (NEW FUNCTIONALITY) ---
-        function generateWeaveGrid() {
-            patternWeavingGrid.innerHTML = '';
-            weaveNodes = [];
-            for (let i = 0; i < WEAVE_GRID_ROWS; i++) {
-                for (let j = 0; j < WEAVE_GRID_COLS; j++) {
-                    const node = document.createElement('div');
-                    node.classList.add('weave-node');
-                    node.dataset.row = i;
-                    node.dataset.col = j;
-                    node.dataset.index = i * WEAVE_GRID_COLS + j;
-                    node.addEventListener('click', handleWeaveNodeClick);
-                    patternWeavingGrid.appendChild(node);
-                    weaveNodes.push(node);
-                }
-            }
-            patternWeavingGrid.style.setProperty('--grid-cols', WEAVE_GRID_COLS);
-            patternWeavingGrid.style.setProperty('--grid-rows', WEAVE_GRID_ROWS);
-            patternWeavingGrid.appendChild(weavePathContainer); // Ensure path container is inside grid but on top
-        }
+        window.addEventListener('resize', resize);
+        resize();
 
-        function toggleWeavingMode() {
-            if (isAlignmentMode) {
-                console.warn("Cannot weave patterns while Quantum Alignment is active!");
-                return;
-            }
-            if (aethericCoreReserves < 0.1) {
-                console.warn("Aetheric Core Reserves too low to begin weaving!");
-                fabricStressLevel = Math.min(1.0, fabricStressLevel + 0.05);
-                updateReadouts();
-                return;
+        // Initialize Organism Nodes (Organic Core Shape)
+        class EcoNode {
+            constructor(x, y, radius, color) {
+                this.x = x;
+                this.y = y;
+                this.baseRadius = radius;
+                this.radius = radius;
+                this.angle = Math.random() * Math.PI * 2;
+                this.speed = (Math.random() - 0.5) * 0.02;
+                this.color = color;
+                this.vx = (Math.random() - 0.5) * 2;
+                this.vy = (Math.random() - 0.5) * 2;
             }
 
-            isWeavingMode = !isWeavingMode;
-            if (isWeavingMode) {
-                weaveButton.classList.add('active-weaving');
-                weaveButton.innerText = "End Pattern Weaving";
-                submitPatternButton.disabled = false;
-                clearPatternButton.disabled = false;
-                matrixTextOverlay.style.opacity = 0;
-                generateWeaveGrid();
-                clearPattern(); // Start with a fresh grid
-                // Passive drain while weaving
-                weavingInterval = setInterval(() => {
-                    aethericCoreReserves = Math.max(0, aethericCoreReserves - 0.005);
-                    if (aethericCoreReserves <= 0.01) {
-                        console.warn("Aetheric Core Reserves depleted during weaving!");
-                        endWeavingSession();
-                    }
-                    updateReadouts();
-                }, 500);
-            } else {
-                endWeavingSession();
-            }
-        }
-
-        function endWeavingSession() {
-            isWeavingMode = false;
-            weaveButton.classList.remove('active-weaving');
-            weaveButton.innerText = "Begin Pattern Weaving";
-            submitPatternButton.disabled = true;
-            clearPatternButton.disabled = true;
-            matrixTextOverlay.style.opacity = 0.2;
-            clearInterval(weavingInterval);
-            clearPattern(); // Clean up pattern on exit
-            // Final stability calculation post-weaving
-            manifestStabilityIndex = Math.max(0, manifestStabilityIndex * 0.8 + patternCoherence * 0.2 - fabricStressLevel * 0.1);
-            temporalDrift = Math.random() * 0.1 - 0.05; // Stabilize drift slightly
-            updateReadouts();
-        }
-
-        function handleWeaveNodeClick(e) {
-            if (!isWeavingMode) return;
-
-            const clickedNode = e.target;
-            const clickedIndex = parseInt(clickedNode.dataset.index);
-
-            if (activePattern.length === 0) {
-                activePattern.push(clickedIndex);
-                clickedNode.classList.add('selected');
-            } else {
-                const lastNodeIndex = activePattern[activePattern.length - 1];
-                const lastNode = weaveNodes[lastNodeIndex];
-
-                // Check if the clicked node is adjacent (horizontal, vertical, or diagonal)
-                const lastRow = parseInt(lastNode.dataset.row);
-                const lastCol = parseInt(lastNode.dataset.col);
-                const clickedRow = parseInt(clickedNode.dataset.row);
-                const clickedCol = parseInt(clickedNode.dataset.col);
-
-                const isAdjacent = Math.abs(lastRow - clickedRow) <= 1 && Math.abs(lastCol - clickedCol) <= 1 && (lastRow !== clickedRow || lastCol !== clickedCol);
-
-                // Prevent self-loop and already added node
-                const isAlreadyInPattern = activePattern.includes(clickedIndex);
-
-                if (isAdjacent && !isAlreadyInPattern) {
-                    activePattern.push(clickedIndex);
-                    clickedNode.classList.add('selected');
-                    drawWeavePath(lastNode, clickedNode);
-                } else if (isAlreadyInPattern && clickedIndex === activePattern[0] && activePattern.length > 2) {
-                    // Completing a loop to the start node
-                    activePattern.push(clickedIndex);
-                    drawWeavePath(lastNode, clickedNode);
-                    submitPattern(); // Automatically submit if a loop is closed
-                } else {
-                    // Invalid move or trying to re-select
-                    fabricStressLevel = Math.min(1.0, fabricStressLevel + 0.03);
-                    temporalDrift += Math.random() * 0.05 - 0.025;
-                    updateReadouts();
-                }
-            }
-            updateWeaveFeedback();
-        }
-
-        function drawWeavePath(node1, node2) {
-            const rect1 = node1.getBoundingClientRect();
-            const rect2 = node2.getBoundingClientRect();
-            const matrixRect = manifestationMatrix.getBoundingClientRect();
-
-            const x1 = rect1.left + rect1.width / 2 - matrixRect.left;
-            const y1 = rect1.top + rect1.height / 2 - matrixRect.top;
-            const x2 = rect2.left + rect2.width / 2 - matrixRect.left;
-            const y2 = rect2.top + rect2.height / 2 - matrixRect.top;
-
-            const length = Math.sqrt(Math.pow(x2 - x1, 2) + Math.pow(y2 - y1, 2));
-            const angle = Math.atan2(y2 - y1, x2 - x1) * 180 / Math.PI;
-
-            const path = document.createElement('div');
-            path.classList.add('weave-path');
-            path.style.width = `${length}px`;
-            path.style.left = `${x1}px`;
-            path.style.top = `${y1}px`;
-            path.style.transform = `rotate(${angle}deg)`;
-            weavePathContainer.appendChild(path);
-            pathElements.push(path);
-        }
-
-        function updateWeaveFeedback() {
-            // Placeholder for pattern complexity calculation (e.g., number of unique nodes, length of path)
-            patternComplexity = activePattern.length / (WEAVE_GRID_COLS * WEAVE_GRID_ROWS);
-            patternCoherence = 1.0; // Assume perfect until submitted
-        }
-
-        function submitPattern() {
-            if (activePattern.length < 3) {
-                console.warn("Pattern too simple. Need at least 3 unique nodes.");
-                fabricStressLevel = Math.min(1.0, fabricStressLevel + 0.05);
-                patternCoherence = Math.max(0, patternCoherence - 0.1);
-                updateReadouts();
-                return;
-            }
-
-            const targetComplexity = parseFloat(document.getElementById('pattern-target-complexity').value);
-            const actualComplexity = activePattern.length / (WEAVE_GRID_COLS * WEAVE_GRID_ROWS / 2); // Scale based on max reasonable path length
-
-            patternCoherence = 1.0 - Math.abs(actualComplexity - targetComplexity);
-            patternCoherence = Math.max(0, Math.min(1, patternCoherence));
-
-            // Apply effects based on pattern coherence
-            if (patternCoherence > 0.7) {
-                aethericCoreReserves = Math.min(1.0, aethericCoreReserves + 0.08);
-                manifestStabilityIndex = Math.min(1.0, manifestStabilityIndex + 0.12);
-                fabricStressLevel = Math.max(0, fabricStressLevel - 0.05);
-                temporalDrift = temporalDrift * 0.5; // Stabilize temporal drift
-                console.log("Pattern submitted: High Coherence!");
-            } else {
-                aethericCoreReserves = Math.max(0, aethericCoreReserves - 0.05);
-                fabricStressLevel = Math.min(1.0, fabricStressLevel + 0.1);
-                temporalDrift += Math.random() * 0.1 - 0.05; // Introduce more temporal drift
-                manifestStabilityIndex = Math.max(0, manifestStabilityIndex - 0.05);
-                console.warn("Pattern submitted: Low Coherence, fabric destabilized slightly.");
-            }
-            clearPattern(); // Clear after submission
-            updateReadouts();
-        }
-
-        function clearPattern() {
-            activePattern = [];
-            weaveNodes.forEach(node => node.classList.remove('selected'));
-            pathElements.forEach(path => path.remove());
-            pathElements = [];
-            patternCoherence = 0.0;
-            patternComplexity = 0.0;
-            updateReadouts();
-        }
-
-
-        // --- QUANTUM HARMONIC ALIGNMENT (NEW FUNCTIONALITY) ---
-        function generateHarmonicIndicators() {
-            quantumHarmonicDisplay.innerHTML = '';
-            harmonicIndicators = [];
-            for (let i = 0; i < NUM_HARMONIC_INDICATORS; i++) {
-                const wrapper = document.createElement('div');
-                wrapper.classList.add('harmonic-indicator-wrapper');
-                const indicator = document.createElement('div');
-                indicator.classList.add('harmonic-indicator');
-                indicator.dataset.index = i;
-                indicator.addEventListener('click', handleHarmonicClick);
-                const targetZone = document.createElement('div');
-                targetZone.classList.add('harmonic-target-zone');
-                wrapper.appendChild(targetZone);
-                wrapper.appendChild(indicator);
-                quantumHarmonicDisplay.appendChild(wrapper);
-                harmonicIndicators.push(indicator);
-            }
-        }
-
-        function initiateQuantumAlignment() {
-            if (isWeavingMode) {
-                console.warn("Cannot initiate Quantum Alignment while Pattern Weaving is active!");
-                return;
-            }
-            if (isAlignmentMode) {
-                console.warn("Quantum Alignment already active!");
-                return;
-            }
-            if (aethericCoreReserves < 0.2) {
-                console.warn("Aetheric Core Reserves too low to initiate Quantum Alignment!");
-                fabricStressLevel = Math.min(1.0, fabricStressLevel + 0.08);
-                updateReadouts();
-                return;
-            }
-
-            isAlignmentMode = true;
-            alignButton.classList.add('active-alignment');
-            alignButton.innerText = "Stabilizing Harmony...";
-            matrixTextOverlay.style.opacity = 0;
-
-            fabricStressLevel = Math.min(1.0, fabricStressLevel + 0.15); // Initial surge
-            temporalDrift = Math.random() * 0.6 - 0.3; // Strong initial drift
-            quantumPhaseDrift = Math.random() * 0.8 - 0.4; // Initial quantum instability
-            aethericCoreReserves = Math.max(0, aethericCoreReserves - 0.1); // Consume reserves
-
-            generateHarmonicIndicators();
-            alignmentSuccessStreak = 0;
-
-            alignmentInterval = setInterval(updateAlignmentState, 100); // Update every 100ms
-            alignmentTimeout = setTimeout(endQuantumAlignment, 15000); // Alignment lasts 15 seconds
-            updateReadouts();
-        }
-
-        function updateAlignmentState() {
-            const targetValue = parseFloat(document.documentElement.style.getPropertyValue('--quantum-harmonic-target'));
-            let currentDeviation = 0;
-            harmonicIndicators.forEach(indicator => {
-                const rect = indicator.getBoundingClientRect();
-                const parentRect = indicator.parentNode.getBoundingClientRect();
-                // Normalize position to 0-1 for deviation calculation (0.5 is center, 0 or 1 is edge)
-                const indicatorMid = (rect.top + rect.height / 2) - parentRect.top;
-                const normalizedPos = indicatorMid / parentRect.height;
-                currentDeviation += Math.abs(normalizedPos - targetValue); // Sum deviations
-            });
-            quantumPhaseDrift = Math.min(1.0, currentDeviation / NUM_HARMONIC_INDICATORS); // Average deviation
-
-            // React to phase drift
-            fabricStressLevel = Math.min(1.0, fabricStressLevel + quantumPhaseDrift * 0.005);
-            temporalDrift += quantumPhaseDrift * (Math.random() * 0.02 - 0.01);
-            aethericCoreReserves = Math.max(0, aethericCoreReserves - quantumPhaseDrift * 0.003);
-
-            if (alignmentSuccessStreak >= 5) { // If user is good, drift reduces
-                quantumPhaseDrift = Math.max(0, quantumPhaseDrift - 0.01);
-            }
-
-            updateReadouts();
-        }
-
-        function handleHarmonicClick(e) {
-            if (!isAlignmentMode) return;
-
-            const clickedIndicator = e.target;
-            const targetValue = parseFloat(document.documentElement.style.getPropertyValue('--quantum-harmonic-target'));
-
-            const rect = clickedIndicator.getBoundingClientRect();
-            const parentRect = clickedIndicator.parentNode.getBoundingClientRect();
-            const indicatorMid = (rect.top + rect.height / 2) - parentRect.top;
-            const normalizedPos = indicatorMid / parentRect.height;
-
-            const accuracy = 1.0 - Math.abs(normalizedPos - targetValue); // 1.0 for perfect alignment
-
-            if (accuracy > 0.8) { // Clicked near the target
-                clickedIndicator.classList.add('aligned');
-                setTimeout(() => clickedIndicator.classList.remove('aligned'), 300); // Flash feedback
+            update(centerX, centerY) {
+                this.angle += this.speed * (config.fluxVelocity * 5);
                 
-                // Positive feedback
-                aethericCoreReserves = Math.min(1.0, aethericCoreReserves + 0.03);
-                fabricStressLevel = Math.max(0, fabricStressLevel - 0.03);
-                temporalDrift *= 0.7; // Reduce drift
-                quantumPhaseDrift = Math.max(0, quantumPhaseDrift - 0.05);
-                alignmentSuccessStreak++;
-                console.log("Alignment: HIT! Accuracy:", accuracy.toFixed(2));
-            } else {
-                // Negative feedback
-                aethericCoreReserves = Math.max(0, aethericCoreReserves - 0.02);
-                fabricStressLevel = Math.min(1.0, fabricStressLevel + 0.05);
-                temporalDrift += Math.random() * 0.1 - 0.05;
-                quantumPhaseDrift = Math.min(1.0, quantumPhaseDrift + 0.08);
-                alignmentSuccessStreak = 0; // Reset streak on miss
-                console.warn("Alignment: MISS! Accuracy:", accuracy.toFixed(2));
+                // Orbital organic drift
+                let targetX = centerX + Math.cos(this.angle) * (120 + Math.sin(Date.now() * 0.002) * 30);
+                let targetY = centerY + Math.sin(this.angle) * (120 + Math.cos(Date.now() * 0.002) * 30);
+
+                this.x += (targetX - this.x) * 0.05 * config.tension;
+                this.y += (targetY - this.y) * 0.05 * config.tension;
+
+                // Mouse interaction repulsion/attraction
+                if (mouse.x !== null && mouse.y !== null) {
+                    let dx = mouse.x - this.x;
+                    let dy = mouse.y - this.y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
+                    if (dist < 150) {
+                        this.x -= (dx / dist) * (150 - dist) * 0.05;
+                        this.y -= (dy / dist) * (150 - dist) * 0.05;
+                    }
+                }
             }
-            updateReadouts();
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = this.color;
+                ctx.shadowColor = this.color;
+                ctx.shadowBlur = 15;
+                ctx.fill();
+                ctx.shadowBlur = 0;
+            }
         }
 
-        function endQuantumAlignment(success = false) {
-            if (!isAlignmentMode) return;
-
-            clearTimeout(alignmentTimeout);
-            clearInterval(alignmentInterval);
-            isAlignmentMode = false;
-            alignButton.classList.remove('active-alignment');
-            alignButton.innerText = "Initiate Quantum Alignment";
-            matrixTextOverlay.style.opacity = 0.2;
-
-            const finalPhaseDriftImpact = Math.abs(quantumPhaseDrift);
-
-            if (alignmentSuccessStreak >= 10 || finalPhaseDriftImpact < 0.2) { // Criteria for successful alignment
-                console.log("Quantum Alignment stabilized successfully!");
-                fabricStressLevel = Math.max(0, fabricStressLevel - 0.2);
-                temporalDrift *= 0.1;
-                manifestStabilityIndex = Math.min(1.0, manifestStabilityIndex + 0.15);
-                aethericCoreReserves = Math.min(1.0, aethericCoreReserves + 0.1);
-            } else {
-                console.warn("Quantum Alignment failed to stabilize!");
-                fabricStressLevel = Math.min(1.0, fabricStressLevel + 0.15);
-                temporalDrift = Math.random() * 0.6 - 0.3;
-                manifestStabilityIndex = Math.max(0, manifestStabilityIndex - 0.1);
-                aethericCoreReserves = Math.max(0, aethericCoreReserves - 0.08);
+        class CatalystParticle {
+            constructor(x, y) {
+                this.x = x;
+                this.y = y;
+                this.vx = (Math.random() - 0.5) * 4;
+                this.vy = (Math.random() - 0.5) * 4;
+                this.life = 1.0;
+                this.decay = Math.random() * 0.01 + 0.005;
+                this.color = Math.random() > 0.5 ? '#00ffcc' : '#ff007f';
             }
-            
-            quantumPhaseDrift = 0; // Reset for next session
 
-            // Clean up indicators
-            harmonicIndicators.forEach(indicator => indicator.removeEventListener('click', handleHarmonicClick));
-            quantumHarmonicDisplay.innerHTML = '';
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+                this.life -= this.decay;
+            }
 
-            updateReadouts();
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, 2, 0, Math.PI * 2);
+                ctx.fillStyle = this.color;
+                ctx.globalAlpha = this.life;
+                ctx.fill();
+                ctx.globalAlpha = 1.0;
+            }
         }
 
+        function initEcosystem() {
+            nodes = [];
+            let centerX = width / 2;
+            let centerY = height / 2;
+            let colors = ['#00ffcc', '#ff007f', '#7928ca', '#3b82f6'];
 
-        // --- PASSIVE SYSTEM PROCESSES ---
-        // Simulate passive energy regeneration and decay
-        setInterval(() => {
-            aethericCoreReserves = Math.min(1.0, aethericCoreReserves + 0.005); // Slowly regenerate
-            fabricStressLevel = Math.max(0, fabricStressLevel - 0.005); // Slowly decay stress
-            temporalDrift = temporalDrift * 0.98; // Temporal drift stabilizes over time
-            quantumPhaseDrift = quantumPhaseDrift * 0.95; // Quantum phase drift stabilizes over time
-
-            if (!isWeavingMode) {
-                patternCoherence = Math.max(0, patternCoherence - 0.005); // Decay coherence if not active
+            for (let i = 0; i < config.symbiosisCount; i++) {
+                let radius = Math.random() * 4 + 2;
+                let color = colors[Math.floor(Math.random() * colors.length)];
+                nodes.push(new EcoNode(centerX, centerY, radius, color));
             }
-            if (!isWeavingMode && !isAlignmentMode) {
-                // Decay stability if no active process
-                manifestStabilityIndex = Math.max(0, manifestStabilityIndex - 0.002);
-            }
-            updateReadouts();
-        }, 1000); // Every second
+        }
 
-        // Initial update
-        updateReadouts();
+        initEcosystem();
+
+        // Event Listeners for UI & Interaction
+        sliderTension.addEventListener('input', (e) => {
+            config.tension = parseFloat(e.target.value);
+            valTension.innerText = config.tension.toFixed(2);
+        });
+
+        sliderSymbiosis.addEventListener('input', (e) => {
+            config.symbiosisCount = parseInt(e.target.value);
+            valSymbiosis.innerText = config.symbiosisCount;
+            initEcosystem();
+        });
+
+        sliderFlux.addEventListener('input', (e) => {
+            config.fluxVelocity = parseFloat(e.target.value);
+            valFlux.innerText = config.fluxVelocity.toFixed(2);
+        });
+
+        canvas.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mouse.x = e.clientX - rect.left;
+            mouse.y = e.clientY - rect.top;
+
+            if (mouse.isDrawing && Math.random() > 0.5) {
+                particles.push(new CatalystParticle(mouse.x, mouse.y));
+            }
+        });
+
+        canvas.addEventListener('mousedown', () => { mouse.isDrawing = true; });
+        window.addEventListener('mouseup', () => { mouse.isDrawing = false; mouse.x = null; mouse.y = null; });
+
+        canvas.addEventListener('click', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            let cx = e.clientX - rect.left;
+            let cy = e.clientY - rect.top;
+            for(let i=0; i<5; i++) {
+                particles.push(new CatalystParticle(cx, cy));
+            }
+        });
+
+        pulseBtn.addEventListener('click', () => {
+            nodes.forEach(node => {
+                node.vx += (Math.random() - 0.5) * 20;
+                node.vy += (Math.random() - 0.5) * 20;
+            });
+            for(let i=0; i<30; i++) {
+                particles.push(new CatalystParticle(width/2, height/2));
+            }
+        });
+
+        // Main Animation Loop
+        function animate() {
+            ctx.fillStyle = 'rgba(3, 7, 18, 0.2)';
+            ctx.fillRect(0, 0, width, height);
+
+            let centerX = width / 2;
+            let centerY = height / 2;
+
+            // Draw organic membrane web
+            ctx.beginPath();
+            for (let i = 0; i < nodes.length; i++) {
+                for (let j = i + 1; j < nodes.length; j++) {
+                    let dx = nodes[i].x - nodes[j].x;
+                    let dy = nodes[i].y - nodes[j].y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
+
+                    if (dist < 80) {
+                        ctx.strokeStyle = `rgba(0, 255, 204, ${(1 - dist / 80) * 0.25})`;
+                        ctx.lineWidth = 0.8;
+                        ctx.moveTo(nodes[i].x, nodes[i].y);
+                        ctx.lineTo(nodes[j].x, nodes[j].y);
+                    }
+                }
+            }
+            ctx.stroke();
+
+            // Update & Draw Nodes
+            nodes.forEach(node => {
+                node.update(centerX, centerY);
+                node.draw();
+            });
+
+            // Update & Draw Catalyst Particles
+            particles.forEach((p, index) => {
+                p.update();
+                p.draw();
+                if (p.life <= 0) {
+                    particles.splice(index, 1);
+                }
+            });
+
+            // Update HUD Stats
+            statNodes.innerText = nodes.length + particles.length;
+            statEntropy.innerText = (Math.sin(Date.now() * 0.001) * 2 + 12.5).toFixed(2) + '%';
+
+            requestAnimationFrame(animate);
+        }
+
+        animate();
     </script>
 </body>
 </html>
