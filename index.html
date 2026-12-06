@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Life Form // 89TH GEN // NEURAL HARMONIC SYNTHESIZER</title>
+    <title>Web Life Form // 90TH GEN // QUANTUM MEMBRANE ECOSYSTEM</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #10b981;
-            --secondary: #6366f1;
-            --accent: #f43f5e;
-            --bg-deep: #030712;
-            --glass-bg: rgba(17, 24, 39, 0.75);
-            --glass-border: rgba(255, 255, 255, 0.08);
-            --text-main: #f9fafb;
-            --text-muted: #9ca3af;
+            --primary: #38bdf8;
+            --secondary: #a855f7;
+            --accent: #ec4899;
+            --bg-deep: #020617;
+            --glass-bg: rgba(15, 23, 42, 0.65);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
         }
 
         * {
@@ -36,7 +36,7 @@
             perspective: 1600px;
         }
 
-        /* 2.5 Generation Biomorphic Liquid Backdrop */
+        /* 2.5 Generation Quantum Fluid Membrane */
         .ambient-mesh {
             position: fixed;
             top: -50%;
@@ -44,40 +44,40 @@
             width: 200vw;
             height: 200vh;
             z-index: -2;
-            filter: blur(140px);
-            opacity: 0.45;
-            animation: neuralMorph 30s ease-in-out infinite alternate;
-            background: radial-gradient(circle, var(--primary), var(--secondary), var(--accent), var(--bg-deep));
+            filter: blur(160px);
+            opacity: 0.5;
+            animation: quantumDrift 35s ease-in-out infinite alternate;
+            background: radial-gradient(circle, var(--secondary), var(--primary), var(--accent), var(--bg-deep));
         }
 
-        @keyframes neuralMorph {
-            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
-            50% { transform: scale(1.15) rotate(180deg) translate(-30px, 40px); border-radius: 60% 40% 30% 70% / 50% 30% 70% 50%; }
-            100% { transform: scale(0.95) rotate(360deg) translate(30px, -30px); border-radius: 30% 70% 50% 50% / 70% 40% 30% 60%; }
+        @keyframes quantumDrift {
+            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 50% 50% 40% 60% / 50% 40% 60% 50%; }
+            50% { transform: scale(1.2) rotate(135deg) translate(-40px, 30px); border-radius: 40% 60% 70% 30% / 60% 50% 40% 50%; }
+            100% { transform: scale(0.9) rotate(270deg) translate(40px, -40px); border-radius: 60% 40% 50% 50% / 40% 60% 50% 60%; }
         }
 
         body::after {
             content: '';
             position: fixed;
             inset: 0;
-            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.04"/%3E%3C/svg%3E');
+            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.05"/%3E%3C/svg%3E');
             z-index: -1;
             pointer-events: none;
         }
 
         .container {
-            width: 94vw;
-            max-width: 1480px;
-            height: 90vh;
+            width: 95vw;
+            max-width: 1520px;
+            height: 92vh;
             background: var(--glass-bg);
-            backdrop-filter: blur(50px);
-            -webkit-backdrop-filter: blur(50px);
+            backdrop-filter: blur(60px);
+            -webkit-backdrop-filter: blur(60px);
             border: 1px solid var(--glass-border);
-            border-radius: 40px;
-            box-shadow: 0 60px 140px rgba(0, 0, 0, 0.7),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.12);
+            border-radius: 48px;
+            box-shadow: 0 70px 150px rgba(0, 0, 0, 0.8),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.15);
             display: grid;
-            grid-template-columns: 420px 1fr;
+            grid-template-columns: 440px 1fr;
             overflow: hidden;
             position: relative;
         }
@@ -88,7 +88,7 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(3, 7, 18, 0.6);
+            background: rgba(2, 6, 23, 0.7);
             z-index: 2;
         }
 
@@ -98,18 +98,18 @@
             letter-spacing: 0.25em;
             text-transform: uppercase;
             color: var(--primary);
-            background: rgba(16, 185, 129, 0.1);
+            background: rgba(56, 189, 248, 0.1);
             padding: 8px 16px;
             border-radius: 20px;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            border: 1px solid rgba(56, 189, 248, 0.3);
             align-self: flex-start;
             margin-bottom: 20px;
-            box-shadow: 0 0 25px rgba(16, 185, 129, 0.15);
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.2);
         }
 
         .title h1 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 2rem;
+            font-size: 2.1rem;
             font-weight: 700;
             line-height: 1.15;
             margin-bottom: 12px;
@@ -128,7 +128,7 @@
         .controls-group {
             display: flex;
             flex-direction: column;
-            gap: 20px;
+            gap: 18px;
         }
 
         .control-item {
@@ -187,22 +187,23 @@
             padding: 10px;
             font-family: 'Space Grotesk', sans-serif;
             font-size: 0.75rem;
-            border-radius: 10px;
+            border-radius: 12px;
             cursor: pointer;
             transition: all 0.2s;
         }
 
         .preset-btn:hover, .preset-btn.active {
             background: var(--primary);
-            color: #030712;
+            color: #020617;
             border-color: var(--primary);
-            box-shadow: 0 0 15px rgba(16, 185, 129, 0.3);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+            font-weight: 700;
         }
 
         .action-btn {
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             border: none;
-            color: #030712;
+            color: #020617;
             padding: 14px 20px;
             font-family: 'Space Grotesk', sans-serif;
             font-weight: 700;
@@ -210,12 +211,12 @@
             border-radius: 14px;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.25);
+            box-shadow: 0 10px 30px rgba(56, 189, 248, 0.3);
         }
 
         .action-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 15px 40px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 15px 40px rgba(168, 85, 247, 0.5);
             filter: brightness(1.15);
         }
 
@@ -225,7 +226,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(17, 24, 39, 0.2) 0%, rgba(3, 7, 18, 0.9) 100%);
+            background: radial-gradient(circle at center, rgba(15, 23, 42, 0.3) 0%, rgba(2, 6, 23, 0.95) 100%);
         }
 
         canvas {
@@ -246,7 +247,7 @@
         }
 
         .hud-badge {
-            background: rgba(17, 24, 39, 0.8);
+            background: rgba(15, 23, 42, 0.85);
             border: 1px solid var(--glass-border);
             padding: 10px 18px;
             border-radius: 14px;
@@ -292,88 +293,87 @@
     <div class="container">
         <div class="sidebar">
             <div>
-                <div class="gen-badge">89th Generation // Neural Life-Form</div>
+                <div class="gen-badge">90th Generation // Quantum Entity</div>
                 <div class="title" style="margin-top: 10px;">
-                    <h1>Harmonic Synth</h1>
-                    <p>An interactive cybernetic sound-wave simulator mapping cursor kinetic energy directly into harmonic frequency oscillations.</p>
+                    <h1>Membrane Eco</h1>
+                    <p>An interactive quantum fluid simulation tracking organic nodes, magnetic repulsion fields, and dynamic resonance networks.</p>
                 </div>
             </div>
 
             <div class="controls-group">
                 <div class="control-item">
-                    <label>Oscillation Frequency <span id="val-freq">440 Hz</span></label>
-                    <input type="range" id="slider-freq" min="110" max="880" step="10" value="440">
+                    <label>Node Density <span id="val-nodes">60</span></label>
+                    <input type="range" id="slider-nodes" min="20" max="150" step="5" value="60">
                 </div>
                 <div class="control-item">
-                    <label>Waveform harmonics <span id="val-harmonics">5</span></label>
-                    <input type="range" id="slider-harmonics" min="1" max="12" step="1" value="5">
+                    <label>Field Tension <span id="val-tension">1.5</span></label>
+                    <input type="range" id="slider-tension" min="0.5" max="3.0" step="0.1" value="1.5">
                 </div>
                 <div class="control-item">
-                    <label>Temporal Decay <span id="val-decay">0.15</span></label>
-                    <input type="range" id="slider-decay" min="0.05" max="0.4" step="0.01" value="0.15">
+                    <label>Repulsion Force <span id="val-repulsion">50</span></label>
+                    <input type="range" id="slider-repulsion" min="10" max="150" step="5" value="50">
                 </div>
                 <div class="control-item">
-                    <label>Preset Harmonies</label>
+                    <label>Ecosystem Core</label>
                     <div class="preset-grid">
-                        <button class="preset-btn active" data-wave="sine">Sine</button>
-                        <button class="preset-btn" data-wave="sawtooth">Saw</button>
-                        <button class="preset-btn" data-wave="triangle">Tri</button>
+                        <button class="preset-btn active" data-mode="quantum">Quantum</button>
+                        <button class="preset-btn" data-mode="neural">Neural</button>
+                        <button class="preset-btn" data-mode="stellar">Stellar</button>
                     </div>
                 </div>
-                <button class="action-btn" id="pulse-btn">Trigger Neural Surge</button>
+                <button class="action-btn" id="pulse-btn">Trigger Membrane Pulse</button>
             </div>
 
             <div style="font-size: 0.75rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif;">
-                CORE STATUS: SYNTHESIS ACTIVE // EVOLVED 2.5G
+                CORE STATUS: HOMEOSTASIS ACTIVE // EVOLVED 90G
             </div>
         </div>
 
         <div class="workspace">
-            <canvas id="synthCanvas"></canvas>
+            <canvas id="ecoCanvas"></canvas>
             
             <div class="hud-overlay">
                 <div class="hud-badge">
-                    <span>SYNTH ENERGY</span>
-                    <span id="stat-energy">0.00W</span>
+                    <span>ACTIVE NODES</span>
+                    <span id="stat-nodes">60</span>
                 </div>
                 <div class="hud-badge">
-                    <span>WAVE TYPE</span>
-                    <span id="stat-wave">SINE</span>
+                    <span>RESONANCE</span>
+                    <span id="stat-res">STABLE</span>
                 </div>
             </div>
 
-            <div class="tooltip">Move cursor dynamically across canvas to manipulate neural harmonic waves.</div>
+            <div class="tooltip">Drag cursor to magnetize ecosystem nodes. Click to split clusters.</div>
         </div>
     </div>
 
     <script>
-        const canvas = document.getElementById('synthCanvas');
+        const canvas = document.getElementById('ecoCanvas');
         const ctx = canvas.getContext('2d');
 
         let width, height;
-        let mouse = { x: 0, y: 0, px: 0, py: 0, active: false, speed: 0 };
-        let particles = [];
-        let audioCtx = null;
+        let mouse = { x: -1000, y: -1000, down: false };
+        let nodes = [];
 
         // UI Controllers
-        const sliderFreq = document.getElementById('slider-freq');
-        const sliderHarmonics = document.getElementById('slider-harmonics');
-        const sliderDecay = document.getElementById('slider-decay');
+        const sliderNodes = document.getElementById('slider-nodes');
+        const sliderTension = document.getElementById('slider-tension');
+        const sliderRepulsion = document.getElementById('slider-repulsion');
         
-        const valFreq = document.getElementById('val-freq');
-        const valHarmonics = document.getElementById('val-harmonics');
-        const valDecay = document.getElementById('val-decay');
+        const valNodes = document.getElementById('val-nodes');
+        const valTension = document.getElementById('val-tension');
+        const valRepulsion = document.getElementById('val-repulsion');
         
-        const statEnergy = document.getElementById('stat-energy');
-        const statWave = document.getElementById('stat-wave');
+        const statNodes = document.getElementById('stat-nodes');
+        const statRes = document.getElementById('stat-res');
         const pulseBtn = document.getElementById('pulse-btn');
         const presetBtns = document.querySelectorAll('.preset-btn');
 
         let config = {
-            freq: parseInt(sliderFreq.value),
-            harmonics: parseInt(sliderHarmonics.value),
-            decay: parseFloat(sliderDecay.value),
-            waveform: 'sine'
+            nodeCount: parseInt(sliderNodes.value),
+            tension: parseFloat(sliderTension.value),
+            repulsion: parseInt(sliderRepulsion.value),
+            mode: 'quantum'
         };
 
         function resize() {
@@ -387,167 +387,169 @@
         window.addEventListener('resize', resize);
         resize();
 
-        class WaveParticle {
-            constructor(x, y, vx, vy, color) {
-                this.x = x;
-                this.y = y;
-                this.vx = vx;
-                this.vy = vy;
-                this.life = 1.0;
-                this.color = color;
-                this.size = Math.random() * 3 + 1;
+        class Node {
+            constructor(x, y) {
+                this.x = x || Math.random() * width;
+                this.y = y || Math.random() * height;
+                this.vx = (Math.random() - 0.5) * 1.5;
+                this.vy = (Math.random() - 0.5) * 1.5;
+                this.radius = Math.random() * 3 + 2;
+                this.baseRadius = this.radius;
             }
 
             update() {
                 this.x += this.vx;
                 this.y += this.vy;
-                this.life -= config.decay * 0.5;
+
+                if (this.x < 0 || this.x > width) this.vx *= -1;
+                if (this.y < 0 || this.y > height) this.vy *= -1;
+
+                // Mouse interaction
+                let dx = mouse.x - this.x;
+                let dy = mouse.y - this.y;
+                let dist = Math.sqrt(dx * dx + dy * dy);
+
+                if (dist < 180) {
+                    let force = (1 - dist / 180) * config.repulsion * 0.05;
+                    if (mouse.down) {
+                        this.vx += (dx / dist) * force * 0.5;
+                        this.vy += (dy / dist) * force * 0.5;
+                    } else {
+                        this.vx -= (dx / dist) * force * 0.2;
+                        this.vy -= (dy / dist) * force * 0.2;
+                    }
+                }
+
+                // Damping
+                this.vx *= 0.98;
+                this.vy *= 0.98;
             }
 
             draw() {
                 ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fillStyle = `rgba(${this.color}, ${this.life})`;
-                ctx.shadowColor = `rgba(${this.color}, 0.8)`;
-                ctx.shadowBlur = 10;
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = config.mode === 'quantum' ? '#38bdf8' : config.mode === 'neural' ? '#a855f7' : '#ec4899';
+                ctx.shadowColor = ctx.fillStyle;
+                ctx.shadowBlur = 12;
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
         }
 
-        // Initialize Web Audio on first interaction
-        function initAudio() {
-            if (!audioCtx) {
-                audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        function initNodes() {
+            nodes = [];
+            for (let i = 0; i < config.nodeCount; i++) {
+                nodes.push(new Node());
             }
+            statNodes.innerText = config.nodeCount;
         }
 
-        function playTone() {
-            initAudio();
-            if(!audioCtx) return;
-            
-            let osc = audioCtx.createOscillator();
-            let gain = audioCtx.createGain();
-            
-            osc.type = config.waveform;
-            osc.frequency.setValueAtTime(config.freq, audioCtx.currentTime);
-            
-            gain.gain.setValueAtTime(0.05, audioCtx.currentTime);
-            gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.8);
-            
-            osc.connect(gain);
-            gain.connect(audioCtx.destination);
-            
-            osc.start();
-            osc.stop(audioCtx.currentTime + 0.8);
-        }
+        initNodes();
 
         // Listeners
-        sliderFreq.addEventListener('input', (e) => {
-            config.freq = parseInt(e.target.value);
-            valFreq.innerText = config.freq + ' Hz';
+        sliderNodes.addEventListener('input', (e) => {
+            config.nodeCount = parseInt(e.target.value);
+            valNodes.innerText = config.nodeCount;
+            initNodes();
         });
 
-        sliderHarmonics.addEventListener('input', (e) => {
-            config.harmonics = parseInt(e.target.value);
-            valHarmonics.innerText = config.harmonics;
+        sliderTension.addEventListener('input', (e) => {
+            config.tension = parseFloat(e.target.value);
+            valTension.innerText = config.tension.toFixed(1);
         });
 
-        sliderDecay.addEventListener('input', (e) => {
-            config.decay = parseFloat(e.target.value);
-            valDecay.innerText = config.decay.toFixed(2);
+        sliderRepulsion.addEventListener('input', (e) => {
+            config.repulsion = parseInt(e.target.value);
+            valRepulsion.innerText = config.repulsion;
         });
 
         presetBtns.forEach(btn => {
             btn.addEventListener('click', () => {
                 presetBtns.forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
-                config.waveform = btn.getAttribute('data-wave');
-                statWave.innerText = config.waveform.toUpperCase();
-                playTone();
+                config.mode = btn.getAttribute('data-mode');
+                statRes.innerText = config.mode.toUpperCase();
             });
         });
 
         canvas.addEventListener('mousemove', (e) => {
             const rect = canvas.getBoundingClientRect();
-            mouse.px = mouse.x;
-            mouse.py = mouse.y;
             mouse.x = e.clientX - rect.left;
             mouse.y = e.clientY - rect.top;
-            
-            let dx = mouse.x - mouse.px;
-            let dy = mouse.y - mouse.py;
-            mouse.speed = Math.sqrt(dx * dx + dy * dy);
-
-            if (Math.random() > 0.4) {
-                let color = config.waveform === 'sine' ? '16, 185, 129' : config.waveform === 'sawtooth' ? '99, 102, 241' : '244, 63, 94';
-                particles.push(new WaveParticle(mouse.x, mouse.y, (Math.random()-0.5)*3, (Math.random()-0.5)*3, color));
-            }
         });
 
-        canvas.addEventListener('click', () => {
-            playTone();
-            for(let i=0; i<15; i++) {
-                let angle = Math.random() * Math.PI * 2;
-                let speed = Math.random() * 5 + 2;
-                particles.push(new WaveParticle(mouse.x, mouse.y, Math.cos(angle)*speed, Math.sin(angle)*speed, '244, 63, 94'));
-            }
+        canvas.addEventListener('mouseleave', () => {
+            mouse.x = -1000;
+            mouse.y = -1000;
+            mouse.down = false;
+        });
+
+        canvas.addEventListener('mousedown', () => {
+            mouse.down = true;
+            nodes.forEach(n => {
+                let dx = mouse.x - n.x;
+                let dy = mouse.y - n.y;
+                let dist = Math.sqrt(dx * dx + dy * dy);
+                if(dist < 120) {
+                    n.vx += (Math.random() - 0.5) * 12;
+                    n.vy += (Math.random() - 0.5) * 12;
+                }
+            });
+        });
+
+        canvas.addEventListener('mouseup', () => {
+            mouse.down = false;
         });
 
         pulseBtn.addEventListener('click', () => {
-            playTone();
-            config.freq = Math.floor(Math.random() * 600) + 200;
-            sliderFreq.value = config.freq;
-            valFreq.innerText = config.freq + ' Hz';
-            for(let i=0; i<40; i++) {
-                let angle = (i / 40) * Math.PI * 2;
-                particles.push(new WaveParticle(width/2, height/2, Math.cos(angle)*6, Math.sin(angle)*6, '16, 185, 129'));
-            }
+            nodes.forEach(n => {
+                n.vx += (Math.random() - 0.5) * 15;
+                n.vy += (Math.random() - 0.5) * 15;
+            });
+            statRes.innerText = 'PULSING';
+            setTimeout(() => {
+                statRes.innerText = config.mode.toUpperCase();
+            }, 1000);
         });
 
         // Animation Loop
-        let time = 0;
         function animate() {
-            ctx.fillStyle = 'rgba(3, 7, 18, 0.25)';
+            ctx.fillStyle = 'rgba(2, 6, 23, 0.3)';
             ctx.fillRect(0, 0, width, height);
 
-            time += 0.03;
-
-            // Draw Harmonic Neural Waves
-            for (let h = 1; h <= config.harmonics; h++) {
-                ctx.beginPath();
-                let alpha = (1 / h) * 0.5;
-                ctx.strokeStyle = h % 2 === 0 ? `rgba(16, 185, 129, ${alpha})` : `rgba(99, 102, 241, ${alpha})`;
-                ctx.lineWidth = 2;
-
-                for (let x = 0; x < width; x += 4) {
-                    let freqFactor = (config.freq / 1000) * h;
-                    let y = height / 2 + Math.sin(x * 0.008 * freqFactor + time * h) * (60 / h) * (mouse.speed * 0.1 + 1);
-                    
-                    // Distort wave towards mouse position
-                    let mdist = Math.abs(x - mouse.x);
-                    if (mdist < 150) {
-                        y += (mouse.y - y) * (1 - mdist / 150) * 0.3;
-                    }
-
-                    if (x === 0) ctx.moveTo(x, y);
-                    else ctx.lineTo(x, y);
-                }
-                ctx.stroke();
-            }
-
-            // Update & Draw Particles
-            particles.forEach((p, index) => {
-                p.update();
-                p.draw();
-                if (p.life <= 0) {
-                    particles.splice(index, 1);
-                }
+            // Update & Draw Nodes
+            nodes.forEach(node => {
+                node.update();
+                node.draw();
             });
 
-            // HUD Stats
-            statEnergy.innerText = (mouse.speed * 0.4 + config.freq * 0.05).toFixed(2) + 'W';
-            mouse.speed *= 0.92; // decay velocity
+            // Draw Dynamic Membrane Web
+            for (let i = 0; i < nodes.length; i++) {
+                for (let j = i + 1; j < nodes.length; j++) {
+                    let dx = nodes[i].x - nodes[j].x;
+                    let dy = nodes[i].y - nodes[j].y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
+                    let threshold = 130 * config.tension;
+
+                    if (dist < threshold) {
+                        let alpha = (1 - dist / threshold) * 0.4;
+                        ctx.beginPath();
+                        ctx.moveTo(nodes[i].x, nodes[i].y);
+                        ctx.lineTo(nodes[j].x, nodes[j].y);
+                        
+                        if (config.mode === 'quantum') {
+                            ctx.strokeStyle = `rgba(56, 189, 248, ${alpha})`;
+                        } else if (config.mode === 'neural') {
+                            ctx.strokeStyle = `rgba(168, 85, 247, ${alpha})`;
+                        } else {
+                            ctx.strokeStyle = `rgba(236, 72, 153, ${alpha})`;
+                        }
+                        
+                        ctx.lineWidth = alpha * 2.5;
+                        ctx.stroke();
+                    }
+                }
+            }
 
             requestAnimationFrame(animate);
         }
