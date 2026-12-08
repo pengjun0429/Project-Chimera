@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Life Form // 91ST GEN // HOLOGRAPHIC SYNAPSE MATRIX</title>
+    <title>Web Life Form // 92ND GEN // NEURAL CHRONO-SYNAPSE</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #10b981;
-            --secondary: #06b6d4;
-            --accent: #6366f1;
-            --bg-deep: #030712;
-            --glass-bg: rgba(3, 7, 18, 0.75);
-            --glass-border: rgba(255, 255, 255, 0.08);
-            --text-main: #f9fafb;
-            --text-muted: #9ca3af;
+            --primary: #f43f5e;
+            --secondary: #fb923c;
+            --accent: #a855f7;
+            --bg-deep: #09050b;
+            --glass-bg: rgba(15, 10, 20, 0.82);
+            --glass-border: rgba(255, 255, 255, 0.06);
+            --text-main: #fff1f2;
+            --text-muted: #fda4af;
         }
 
         * {
@@ -33,10 +33,10 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            perspective: 1800px;
+            perspective: 2000px;
         }
 
-        /* 2.5 Generation Holographic Fluid Matrix */
+        /* 2.5 Generation Fluid Bioluminescent Matrix */
         .ambient-mesh {
             position: fixed;
             top: -50%;
@@ -44,25 +44,25 @@
             width: 200vw;
             height: 200vh;
             z-index: -2;
-            filter: blur(140px);
-            opacity: 0.45;
-            animation: holoDrift 40s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
-            background: radial-gradient(circle at 30% 30%, var(--primary), transparent 50%),
-                        radial-gradient(circle at 70% 70%, var(--secondary), transparent 50%),
-                        radial-gradient(circle at 50% 50%, var(--accent), var(--bg-deep));
+            filter: blur(160px);
+            opacity: 0.55;
+            animation: holoDrift 35s cubic-bezier(0.3, 0, 0.4, 1) infinite alternate;
+            background: radial-gradient(circle at 20% 40%, var(--primary), transparent 55%),
+                        radial-gradient(circle at 80% 60%, var(--secondary), transparent 55%),
+                        radial-gradient(circle at 50% 20%, var(--accent), var(--bg-deep));
         }
 
         @keyframes holoDrift {
-            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 40% 60% 60% 40% / 60% 30% 70% 40%; }
-            50% { transform: scale(1.15) rotate(180deg) translate(-30px, 40px); border-radius: 60% 40% 30% 70% / 40% 70% 30% 60%; }
-            100% { transform: scale(0.95) rotate(360deg) translate(30px, -30px); border-radius: 50% 50% 50% 50% / 50% 50% 50% 50%; }
+            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 30% 70% 70% 30% / 50% 40% 60% 50%; }
+            50% { transform: scale(1.2) rotate(135deg) translate(-40px, 20px); border-radius: 50% 50% 40% 60% / 60% 30% 70% 40%; }
+            100% { transform: scale(0.9) rotate(270deg) translate(20px, -40px); border-radius: 70% 30% 30% 70% / 40% 60% 50% 50%; }
         }
 
         body::after {
             content: '';
             position: fixed;
             inset: 0;
-            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.04"/%3E%3C/svg%3E');
+            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.05"/%3E%3C/svg%3E');
             z-index: -1;
             pointer-events: none;
         }
@@ -72,12 +72,12 @@
             max-width: 1560px;
             height: 92vh;
             background: var(--glass-bg);
-            backdrop-filter: blur(80px);
-            -webkit-backdrop-filter: blur(80px);
+            backdrop-filter: blur(90px);
+            -webkit-backdrop-filter: blur(90px);
             border: 1px solid var(--glass-border);
-            border-radius: 40px;
-            box-shadow: 0 50px 120px rgba(0, 0, 0, 0.9),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+            border-radius: 48px;
+            box-shadow: 0 60px 140px rgba(0, 0, 0, 0.95),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.15);
             display: grid;
             grid-template-columns: 460px 1fr;
             overflow: hidden;
@@ -90,7 +90,7 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(3, 7, 18, 0.85);
+            background: rgba(12, 7, 16, 0.9);
             z-index: 2;
         }
 
@@ -100,18 +100,18 @@
             letter-spacing: 0.3em;
             text-transform: uppercase;
             color: var(--primary);
-            background: rgba(16, 185, 129, 0.1);
+            background: rgba(244, 63, 94, 0.12);
             padding: 8px 16px;
-            border-radius: 20px;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            border-radius: 24px;
+            border: 1px solid rgba(244, 63, 94, 0.35);
             align-self: flex-start;
             margin-bottom: 15px;
-            box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
+            box-shadow: 0 0 25px rgba(244, 63, 94, 0.2);
         }
 
         .title h1 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 2rem;
+            font-size: 1.9rem;
             font-weight: 700;
             line-height: 1.15;
             margin-bottom: 10px;
@@ -196,16 +196,16 @@
 
         .preset-btn:hover, .preset-btn.active {
             background: var(--primary);
-            color: #030712;
+            color: #09050b;
             border-color: var(--primary);
-            box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+            box-shadow: 0 0 20px rgba(244, 63, 94, 0.4);
             font-weight: 700;
         }
 
         .action-btn {
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             border: none;
-            color: #030712;
+            color: #09050b;
             padding: 12px 20px;
             font-family: 'Space Grotesk', sans-serif;
             font-weight: 700;
@@ -213,12 +213,12 @@
             border-radius: 14px;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
+            box-shadow: 0 8px 25px rgba(244, 63, 94, 0.3);
         }
 
         .action-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 35px rgba(6, 182, 212, 0.5);
+            box-shadow: 0 12px 35px rgba(251, 146, 60, 0.5);
             filter: brightness(1.1);
         }
 
@@ -228,7 +228,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(3, 7, 18, 0.4) 0%, rgba(3, 7, 18, 0.95) 100%);
+            background: radial-gradient(circle at center, rgba(12, 7, 16, 0.5) 0%, rgba(9, 5, 11, 0.95) 100%);
         }
 
         canvas {
@@ -249,7 +249,7 @@
         }
 
         .hud-badge {
-            background: rgba(3, 7, 18, 0.8);
+            background: rgba(12, 7, 16, 0.85);
             border: 1px solid var(--glass-border);
             padding: 8px 16px;
             border-radius: 12px;
@@ -258,7 +258,7 @@
             display: flex;
             flex-direction: column;
             gap: 2px;
-            backdrop-filter: blur(10px);
+            backdrop-filter: blur(12px);
         }
 
         .hud-badge span:first-child {
@@ -280,7 +280,7 @@
             font-size: 0.78rem;
             letter-spacing: 0.05em;
             pointer-events: none;
-            background: rgba(3, 7, 18, 0.7);
+            background: rgba(12, 7, 16, 0.75);
             padding: 8px 14px;
             border-radius: 10px;
             border: 1px solid var(--glass-border);
@@ -295,39 +295,39 @@
     <div class="container">
         <div class="sidebar">
             <div>
-                <div class="gen-badge">91st Generation // Synapse Organism</div>
+                <div class="gen-badge">92nd Generation // Chrono-Synapse Organism</div>
                 <div class="title" style="margin-top: 5px;">
-                    <h1>Synapse Matrix</h1>
-                    <p>An interactive holographic gravitational lattice mapping neural data propagation, particle collision paths, and harmonic resonance frequencies.</p>
+                    <h1>Chrono Orbit</h1>
+                    <p>An interactive gravitational resonance simulation mapping pendulum chaos, orbital harmonics, and fractal energy ripples.</p>
                 </div>
             </div>
 
             <div class="controls-group">
                 <div class="control-item">
-                    <label>Lattice Density <span id="val-nodes">80</span></label>
-                    <input type="range" id="slider-nodes" min="30" max="180" step="10" value="80">
+                    <label>Orbital Nodes <span id="val-nodes">60</span></label>
+                    <input type="range" id="slider-nodes" min="20" max="150" step="10" value="60">
                 </div>
                 <div class="control-item">
-                    <label>Synapse Velocity <span id="val-speed">1.2</span></label>
-                    <input type="range" id="slider-speed" min="0.2" max="3.0" step="0.2" value="1.2">
+                    <label>Time Dilation <span id="val-speed">1.0</span></label>
+                    <input type="range" id="slider-speed" min="0.2" max="2.5" step="0.1" value="1.0">
                 </div>
                 <div class="control-item">
-                    <label>Gravitational Pull <span id="val-gravity">40</span></label>
-                    <input type="range" id="slider-gravity" min="5" max="100" step="5" value="40">
+                    <label>Magnetic Pull <span id="val-gravity">50</span></label>
+                    <input type="range" id="slider-gravity" min="10" max="100" step="5" value="50">
                 </div>
                 <div class="control-item">
-                    <label>Matrix Core Protocol</label>
+                    <label>Resonance Harmonic</label>
                     <div class="preset-grid">
-                        <button class="preset-btn active" data-mode="synapse">Synapse</button>
-                        <button class="preset-btn" data-mode="matrix">Matrix</button>
-                        <button class="preset-btn" data-mode="plasma">Plasma</button>
+                        <button class="preset-btn active" data-mode="stellar">Stellar</button>
+                        <button class="preset-btn" data-mode="pulsar">Pulsar</button>
+                        <button class="preset-btn" data-mode="nebula">Nebula</button>
                     </div>
                 </div>
-                <button class="action-btn" id="pulse-btn">Trigger Tachyon Burst</button>
+                <button class="action-btn" id="pulse-btn">Trigger Chrono Pulse</button>
             </div>
 
             <div style="font-size: 0.72rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif;">
-                CORE STATUS: SYNCHRONIZED // EVOLVED 91G
+                CORE STATUS: HARMONIC // EVOLVED 92G
             </div>
         </div>
 
@@ -336,16 +336,16 @@
             
             <div class="hud-overlay">
                 <div class="hud-badge">
-                    <span>ACTIVE SYNAPSES</span>
-                    <span id="stat-nodes">80</span>
+                    <span>ACTIVE ORBITS</span>
+                    <span id="stat-nodes">60</span>
                 </div>
                 <div class="hud-badge">
                     <span>HARMONIC STATE</span>
-                    <span id="stat-res">SYNAPSE</span>
+                    <span id="stat-res">STELLAR</span>
                 </div>
             </div>
 
-            <div class="tooltip">Move cursor to distort gravitational matrix. Click to spawn particle anomalies.</div>
+            <div class="tooltip">Move cursor to project magnetic vortex. Click to spawn orbital anchors.</div>
         </div>
     </div>
 
@@ -355,7 +355,7 @@
 
         let width, height;
         let mouse = { x: -1000, y: -1000, down: false };
-        let particles = [];
+        let orbits = [];
 
         // UI Controllers
         const sliderNodes = document.getElementById('slider-nodes');
@@ -375,7 +375,7 @@
             nodeCount: parseInt(sliderNodes.value),
             speed: parseFloat(sliderSpeed.value),
             gravity: parseInt(sliderGravity.value),
-            mode: 'synapse'
+            mode: 'stellar'
         };
 
         function resize() {
@@ -389,72 +389,99 @@
         window.addEventListener('resize', resize);
         resize();
 
-        class Particle {
+        class OrbitNode {
             constructor(x, y) {
-                this.x = x || Math.random() * width;
-                this.y = y || Math.random() * height;
-                this.vx = (Math.random() - 0.5) * 2 * config.speed;
-                this.vy = (Math.random() - 0.5) * 2 * config.speed;
-                this.radius = Math.random() * 2.5 + 1.5;
+                this.centerX = x || width / 2 + (Math.random() - 0.5) * width * 0.6;
+                this.centerY = y || height / 2 + (Math.random() - 0.5) * height * 0.6;
+                this.radius = Math.random() * 120 + 40;
                 this.angle = Math.random() * Math.PI * 2;
-                this.orbitSpeed = (Math.random() - 0.5) * 0.02;
+                this.angularSpeed = (Math.random() * 0.02 + 0.005) * (Math.random() < 0.5 ? 1 : -1);
+                this.particleSize = Math.random() * 3 + 1.5;
+                this.trail = [];
+                this.maxTrailLength = Math.floor(Math.random() * 15 + 10);
             }
 
             update() {
-                this.angle += this.orbitSpeed;
-                this.x += this.vx + Math.cos(this.angle) * 0.5;
-                this.y += this.vy + Math.sin(this.angle) * 0.5;
+                this.angle += this.angularSpeed * config.speed;
+                
+                // Calculate orbital path with Lissajous harmonic adjustments
+                let x = this.centerX + Math.cos(this.angle) * this.radius;
+                let y = this.centerY + Math.sin(this.angle * 1.5) * this.radius;
 
-                if (this.x < 0 || this.x > width) this.vx *= -1;
-                if (this.y < 0 || this.y > height) this.vy *= -1;
-
-                // Mouse Gravitational Interaction
-                let dx = mouse.x - this.x;
-                let dy = mouse.y - this.y;
+                // Mouse Magnetism interaction
+                let dx = mouse.x - x;
+                let dy = mouse.y - y;
                 let dist = Math.sqrt(dx * dx + dy * dy);
 
-                if (dist < 200 && dist > 10) {
-                    let force = (1 - dist / 200) * config.gravity * 0.08;
+                if (dist < 220 && dist > 10) {
+                    let pull = (1 - dist / 220) * config.gravity * 0.15;
                     if (mouse.down) {
-                        this.vx -= (dx / dist) * force * 0.4;
-                        this.vy -= (dy / dist) * force * 0.4;
+                        this.centerX += (dx / dist) * pull * 0.5;
+                        this.centerY += (dy / dist) * pull * 0.5;
                     } else {
-                        this.vx += (dx / dist) * force * 0.15;
-                        this.vy += (dy / dist) * force * 0.15;
+                        this.centerX -= (dx / dist) * pull * 0.2;
+                        this.centerY -= (dy / dist) * pull * 0.2;
                     }
                 }
 
-                // Speed limiters
-                this.vx *= 0.99;
-                this.vy *= 0.99;
+                // Keep bounds
+                if (this.centerX < 50) this.centerX = 50;
+                if (this.centerX > width - 50) this.centerX = width - 50;
+                if (this.centerY < 50) this.centerY = 50;
+                if (this.centerY > height - 50) this.centerY = height - 50;
+
+                // Update trail
+                this.trail.push({ x, y });
+                if (this.trail.length > this.maxTrailLength) {
+                    this.trail.shift();
+                }
+
+                this.x = x;
+                this.y = y;
             }
 
             draw() {
+                // Draw Trail
+                if (this.trail.length > 1) {
+                    ctx.beginPath();
+                    ctx.moveTo(this.trail[0].x, this.trail[0].y);
+                    for (let i = 1; i < this.trail.length; i++) {
+                        ctx.lineTo(this.trail[i].x, this.trail[i].y);
+                    }
+                    let color = config.mode === 'stellar' ? '#f43f5e' : config.mode === 'pulsar' ? '#fb923c' : '#a855f7';
+                    ctx.strokeStyle = color;
+                    ctx.lineWidth = 1;
+                    ctx.globalAlpha = 0.35;
+                    ctx.stroke();
+                    ctx.globalAlpha = 1.0;
+                }
+
+                // Draw Core Particle
                 ctx.beginPath();
-                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                ctx.fillStyle = config.mode === 'synapse' ? '#10b981' : config.mode === 'matrix' ? '#06b6d4' : '#6366f1';
+                ctx.arc(this.x, this.y, this.particleSize, 0, Math.PI * 2);
+                ctx.fillStyle = config.mode === 'stellar' ? '#f43f5e' : config.mode === 'pulsar' ? '#fb923c' : '#a855f7';
                 ctx.shadowColor = ctx.fillStyle;
-                ctx.shadowBlur = 10;
+                ctx.shadowBlur = 12;
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
         }
 
-        function initParticles() {
-            particles = [];
+        function initOrbits() {
+            orbits = [];
             for (let i = 0; i < config.nodeCount; i++) {
-                particles.push(new Particle());
+                orbits.push(new OrbitNode());
             }
             statNodes.innerText = config.nodeCount;
         }
 
-        initParticles();
+        initOrbits();
 
         // Event Listeners
         sliderNodes.addEventListener('input', (e) => {
             config.nodeCount = parseInt(e.target.value);
             valNodes.innerText = config.nodeCount;
-            initParticles();
+            initOrbits();
         });
 
         sliderSpeed.addEventListener('input', (e) => {
@@ -490,11 +517,11 @@
 
         canvas.addEventListener('mousedown', () => {
             mouse.down = true;
-            for(let i = 0; i < 5; i++) {
-                particles.push(new Particle(mouse.x + (Math.random() - 0.5) * 40, mouse.y + (Math.random() - 0.5) * 40));
+            for(let i = 0; i < 4; i++) {
+                orbits.push(new OrbitNode(mouse.x + (Math.random() - 0.5) * 50, mouse.y + (Math.random() - 0.5) * 50));
             }
-            if(particles.length > 250) particles.splice(0, 5);
-            statNodes.innerText = particles.length;
+            if(orbits.length > 220) orbits.splice(0, 4);
+            statNodes.innerText = orbits.length;
         });
 
         canvas.addEventListener('mouseup', () => {
@@ -502,11 +529,11 @@
         });
 
         pulseBtn.addEventListener('click', () => {
-            particles.forEach(p => {
-                p.vx += (Math.random() - 0.5) * 16;
-                p.vy += (Math.random() - 0.5) * 16;
+            orbits.forEach(o => {
+                o.angularSpeed *= -1.8;
+                o.radius += (Math.random() - 0.5) * 40;
             });
-            statRes.innerText = 'TACHYON';
+            statRes.innerText = 'CHRONO PULSE';
             setTimeout(() => {
                 statRes.innerText = config.mode.toUpperCase();
             }, 1200);
@@ -514,38 +541,38 @@
 
         // Main Animation Loop
         function animate() {
-            ctx.fillStyle = 'rgba(3, 7, 18, 0.25)';
+            ctx.fillStyle = 'rgba(9, 5, 11, 0.3)';
             ctx.fillRect(0, 0, width, height);
 
-            // Update & Render Particles
-            particles.forEach(p => {
-                p.update();
-                p.draw();
+            // Update & Render Orbits
+            orbits.forEach(o => {
+                o.update();
+                o.draw();
             });
 
-            // Render Interconnected Holographic Web
-            for (let i = 0; i < particles.length; i++) {
-                for (let j = i + 1; j < particles.length; j++) {
-                    let dx = particles[i].x - particles[j].x;
-                    let dy = particles[i].y - particles[j].y;
+            // Render Quantum Resonance Network Lines
+            for (let i = 0; i < orbits.length; i++) {
+                for (let j = i + 1; j < orbits.length; j++) {
+                    let dx = orbits[i].x - orbits[j].x;
+                    let dy = orbits[i].y - orbits[j].y;
                     let dist = Math.sqrt(dx * dx + dy * dy);
-                    let connectionLimit = 140;
+                    let connectionLimit = 130;
 
                     if (dist < connectionLimit) {
-                        let alpha = (1 - dist / connectionLimit) * 0.35;
+                        let alpha = (1 - dist / connectionLimit) * 0.28;
                         ctx.beginPath();
-                        ctx.moveTo(particles[i].x, particles[i].y);
-                        ctx.lineTo(particles[j].x, particles[j].y);
+                        ctx.moveTo(orbits[i].x, orbits[i].y);
+                        ctx.lineTo(orbits[j].x, orbits[j].y);
                         
-                        if (config.mode === 'synapse') {
-                            ctx.strokeStyle = `rgba(16, 185, 129, ${alpha})`;
-                        } else if (config.mode === 'matrix') {
-                            ctx.strokeStyle = `rgba(6, 182, 212, ${alpha})`;
+                        if (config.mode === 'stellar') {
+                            ctx.strokeStyle = `rgba(244, 63, 94, ${alpha})`;
+                        } else if (config.mode === 'pulsar') {
+                            ctx.strokeStyle = `rgba(251, 146, 60, ${alpha})`;
                         } else {
-                            ctx.strokeStyle = `rgba(99, 102, 241, ${alpha})`;
+                            ctx.strokeStyle = `rgba(168, 85, 247, ${alpha})`;
                         }
                         
-                        ctx.lineWidth = alpha * 2;
+                        ctx.lineWidth = alpha * 1.5;
                         ctx.stroke();
                     }
                 }
