@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Life Form // 93RD GEN // QUANTUM HOLOGRAPHIC SOUNDSCAPE</title>
+    <title>Web Life Form // 94TH GEN // SYNAPTIC EMOTION MESH</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #06b6d4;
-            --secondary: #3b82f6;
-            --accent: #8b5cf6;
-            --bg-deep: #030712;
-            --glass-bg: rgba(10, 15, 30, 0.75);
+            --primary: #10b981;
+            --secondary: #6366f1;
+            --accent: #f43f5e;
+            --bg-deep: #020617;
+            --glass-bg: rgba(15, 23, 42, 0.65);
             --glass-border: rgba(255, 255, 255, 0.08);
-            --text-main: #f0fdf4;
-            --text-muted: #94a3b8;
+            --text-main: #f8fafc;
+            --text-muted: #64748b;
         }
 
         * {
@@ -36,7 +36,7 @@
             perspective: 2500px;
         }
 
-        /* 2026 Style Hyper-Liquid 3D Ambient Mesh */
+        /* 2026 Style Dynamic Organic Mesh */
         .ambient-mesh {
             position: fixed;
             top: -50%;
@@ -44,25 +44,25 @@
             width: 200vw;
             height: 200vh;
             z-index: -2;
-            filter: blur(180px);
-            opacity: 0.5;
-            animation: holoDrift 40s cubic-bezier(0.2, 0.8, 0.4, 1) infinite alternate;
-            background: radial-gradient(circle at 30% 30%, var(--primary), transparent 60%),
-                        radial-gradient(circle at 70% 70%, var(--secondary), transparent 60%),
-                        radial-gradient(circle at 50% 50%, var(--accent), var(--bg-deep));
+            filter: blur(140px);
+            opacity: 0.6;
+            animation: bioDrift 30s ease-in-out infinite alternate;
+            background: radial-gradient(circle at 20% 40%, var(--primary), transparent 50%),
+                        radial-gradient(circle at 80% 60%, var(--secondary), transparent 50%),
+                        radial-gradient(circle at 50% 20%, var(--accent), var(--bg-deep));
         }
 
-        @keyframes holoDrift {
-            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 40% 60% 60% 40% / 40% 50% 60% 50%; }
-            50% { transform: scale(1.3) rotate(180deg) translate(-30px, 40px); border-radius: 60% 40% 30% 70% / 50% 30% 70% 50%; }
-            100% { transform: scale(0.95) rotate(360deg) translate(30px, -30px); border-radius: 30% 70% 70% 30% / 60% 40% 40% 60%; }
+        @keyframes bioDrift {
+            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { transform: scale(1.2) rotate(90deg) translate(-40px, 20px); border-radius: 50% 50% 30% 70% / 70% 50% 50% 30%; }
+            100% { transform: scale(0.9) rotate(180deg) translate(20px, -40px); border-radius: 70% 30% 50% 50% / 30% 70% 50% 70%; }
         }
 
         body::after {
             content: '';
             position: fixed;
             inset: 0;
-            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.04"/%3E%3C/svg%3E');
+            background-image: url('data:image/svg+xml,%3Csvg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noiseFilter"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100%25" height="100%25" filter="url(%23noiseFilter)" opacity="0.03"/%3E%3C/svg%3E');
             z-index: -1;
             pointer-events: none;
         }
@@ -72,14 +72,14 @@
             max-width: 1560px;
             height: 92vh;
             background: var(--glass-bg);
-            backdrop-filter: blur(100px);
-            -webkit-backdrop-filter: blur(100px);
+            backdrop-filter: blur(80px);
+            -webkit-backdrop-filter: blur(80px);
             border: 1px solid var(--glass-border);
-            border-radius: 40px;
-            box-shadow: 0 50px 120px rgba(0, 0, 0, 0.9),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            border-radius: 36px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.8),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.15);
             display: grid;
-            grid-template-columns: 440px 1fr;
+            grid-template-columns: 420px 1fr;
             overflow: hidden;
             position: relative;
         }
@@ -90,7 +90,7 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(5, 10, 20, 0.85);
+            background: rgba(10, 15, 30, 0.7);
             z-index: 2;
         }
 
@@ -100,18 +100,18 @@
             letter-spacing: 0.3em;
             text-transform: uppercase;
             color: var(--primary);
-            background: rgba(6, 182, 212, 0.12);
+            background: rgba(16, 185, 129, 0.1);
             padding: 8px 16px;
             border-radius: 20px;
-            border: 1px solid rgba(6, 182, 212, 0.3);
+            border: 1px solid rgba(16, 185, 129, 0.25);
             align-self: flex-start;
             margin-bottom: 15px;
-            box-shadow: 0 0 25px rgba(6, 182, 212, 0.15);
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.1);
         }
 
         .title h1 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.85rem;
+            font-size: 1.8rem;
             font-weight: 700;
             line-height: 1.15;
             margin-bottom: 10px;
@@ -121,7 +121,7 @@
         }
 
         .title p {
-            font-size: 0.84rem;
+            font-size: 0.82rem;
             color: var(--text-muted);
             margin-bottom: 20px;
             line-height: 1.5;
@@ -140,7 +140,7 @@
         }
 
         .control-item label {
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 600;
             color: var(--text-muted);
             display: flex;
@@ -168,21 +168,21 @@
             border-radius: 50%;
             background: var(--primary);
             cursor: pointer;
-            box-shadow: 0 0 15px var(--primary);
+            box-shadow: 0 0 12px var(--primary);
             transition: transform 0.2s cubic-bezier(0.1, 0.9, 0.2, 1);
         }
 
         input[type="range"]::-webkit-slider-thumb:hover {
-            transform: scale(1.4);
+            transform: scale(1.3);
         }
 
-        .preset-grid {
+        .mood-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 8px;
         }
 
-        .preset-btn {
+        .mood-btn {
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--glass-border);
             color: var(--text-main);
@@ -194,31 +194,31 @@
             transition: all 0.2s;
         }
 
-        .preset-btn:hover, .preset-btn.active {
+        .mood-btn:hover, .mood-btn.active {
             background: var(--primary);
-            color: #030712;
+            color: #020617;
             border-color: var(--primary);
-            box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
             font-weight: 700;
         }
 
         .action-btn {
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             border: none;
-            color: #030712;
+            color: #020617;
             padding: 12px 20px;
             font-family: 'Space Grotesk', sans-serif;
             font-weight: 700;
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             border-radius: 14px;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 8px 25px rgba(6, 182, 212, 0.3);
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.25);
         }
 
         .action-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 35px rgba(59, 130, 246, 0.5);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
             filter: brightness(1.1);
         }
 
@@ -228,7 +228,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(5, 10, 20, 0.4) 0%, rgba(3, 7, 18, 0.95) 100%);
+            background: radial-gradient(circle at center, rgba(10, 15, 30, 0.3) 0%, rgba(2, 6, 23, 0.9) 100%);
         }
 
         canvas {
@@ -249,7 +249,7 @@
         }
 
         .hud-badge {
-            background: rgba(5, 10, 20, 0.85);
+            background: rgba(10, 15, 30, 0.8);
             border: 1px solid var(--glass-border);
             padding: 8px 16px;
             border-radius: 12px;
@@ -258,12 +258,12 @@
             display: flex;
             flex-direction: column;
             gap: 2px;
-            backdrop-filter: blur(12px);
+            backdrop-filter: blur(10px);
         }
 
         .hud-badge span:first-child {
             color: var(--text-muted);
-            font-size: 0.62rem;
+            font-size: 0.6rem;
             letter-spacing: 0.1em;
         }
 
@@ -277,10 +277,10 @@
             bottom: 25px;
             right: 25px;
             color: var(--text-muted);
-            font-size: 0.78rem;
+            font-size: 0.75rem;
             letter-spacing: 0.05em;
             pointer-events: none;
-            background: rgba(5, 10, 20, 0.75);
+            background: rgba(10, 15, 30, 0.7);
             padding: 8px 14px;
             border-radius: 10px;
             border: 1px solid var(--glass-border);
@@ -295,88 +295,88 @@
     <div class="container">
         <div class="sidebar">
             <div>
-                <div class="gen-badge">93rd Generation // Synth-Matrix Organism</div>
+                <div class="gen-badge">94th Generation // Synaptic Emotion Lifeform</div>
                 <div class="title" style="margin-top: 5px;">
-                    <h1>Sonic Weaver</h1>
-                    <p>An interactive audio-visual frequency synthesizer transforming touch coordinates into harmonic waveform ripples and synthetic acoustic pulses.</p>
+                    <h1>Neural Garden</h1>
+                    <p>An autonomous digital biosphere simulating neural connectivity, emotional valence fields, and responsive bio-luminescent particles.</p>
                 </div>
             </div>
 
             <div class="controls-group">
                 <div class="control-item">
-                    <label>Waveform Resolvers <span id="val-nodes">64</span></label>
-                    <input type="range" id="slider-nodes" min="16" max="128" step="16" value="64">
+                    <label>Synapse Density <span id="val-nodes">80</span></label>
+                    <input type="range" id="slider-nodes" min="30" max="150" step="10" value="80">
                 </div>
                 <div class="control-item">
-                    <label>Frequency Shift <span id="val-speed">440 Hz</span></label>
-                    <input type="range" id="slider-speed" min="110" max="880" step="10" value="440">
+                    <label>Metabolic Pulse Speed <span id="val-speed">1.0x</span></label>
+                    <input type="range" id="slider-speed" min="0.2" max="2.5" step="0.1" value="1.0">
                 </div>
                 <div class="control-item">
-                    <label>Resonance Gain <span id="val-gravity">75%</span></label>
-                    <input type="range" id="slider-gravity" min="10" max="100" step="5" value="75">
+                    <label>Field Cohesion <span id="val-cohesion">60%</span></label>
+                    <input type="range" id="slider-cohesion" min="20" max="100" step="10" value="60">
                 </div>
                 <div class="control-item">
-                    <label>Modulation Profile</label>
-                    <div class="preset-grid">
-                        <button class="preset-btn active" data-mode="sine">Sine</button>
-                        <button class="preset-btn" data-mode="saw">Saw</button>
-                        <button class="preset-btn" data-mode="quantum">Quantum</button>
+                    <label>Emotional Resonance</label>
+                    <div class="mood-grid">
+                        <button class="mood-btn active" data-mood="serene">Serene</button>
+                        <button class="mood-btn" data-mood="euphoric">Euphoric</button>
+                        <button class="mood-btn" data-mood="chaotic">Chaotic</button>
                     </div>
                 </div>
-                <button class="action-btn" id="pulse-btn">Trigger Audio Burst</button>
+                <button class="action-btn" id="stimulate-btn">Inject Neurotransmitter</button>
             </div>
 
-            <div style="font-size: 0.72rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif;">
-                AUDIO ENGINE: SYNTH-93 // ACTIVE
+            <div style="font-size: 0.7rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif;">
+                NEURAL CORE: V-94.0 // STABLE
             </div>
         </div>
 
         <div class="workspace">
-            <canvas id="ecoCanvas"></canvas>
+            <canvas id="bioCanvas"></canvas>
             
             <div class="hud-overlay">
                 <div class="hud-badge">
-                    <span>SYNTH NODES</span>
-                    <span id="stat-nodes">64</span>
+                    <span>ACTIVE SYNAPSES</span>
+                    <span id="stat-nodes">80</span>
                 </div>
                 <div class="hud-badge">
-                    <span>WAVE PROFILE</span>
-                    <span id="stat-res">SINE</span>
+                    <span>BIOSYSTEM STATE</span>
+                    <span id="stat-mood">SERENE</span>
                 </div>
             </div>
 
-            <div class="tooltip">Move cursor to modulate frequency grid. Click to emit soundwave rings.</div>
+            <div class="tooltip">Drag cursor to guide the neural flow. Click to spawn synaptic bursts.</div>
         </div>
     </div>
 
     <script>
-        const canvas = document.getElementById('ecoCanvas');
+        const canvas = document.getElementById('bioCanvas');
         const ctx = canvas.getContext('2d');
 
         let width, height;
         let mouse = { x: -1000, y: -1000, down: false };
-        let waves = [];
-        let audioCtx = null;
+        let particles = [];
+        let ripples = [];
 
         // UI Controllers
         const sliderNodes = document.getElementById('slider-nodes');
         const sliderSpeed = document.getElementById('slider-speed');
-        const sliderGravity = document.getElementById('slider-gravity');
+        const sliderCohesion = document.getElementById('slider-cohesion');
         
         const valNodes = document.getElementById('val-nodes');
         const valSpeed = document.getElementById('val-speed');
-        const valGravity = document.getElementById('val-gravity');
+        const valCohesion = document.getElementById('val-cohesion');
         
         const statNodes = document.getElementById('stat-nodes');
-        const statRes = document.getElementById('stat-res');
-        const pulseBtn = document.getElementById('pulse-btn');
-        const presetBtns = document.querySelectorAll('.preset-btn');
+        const statMood = document.getElementById('stat-mood');
+        const stimulateBtn = document.getElementById('stimulate-btn');
+        const moodBtns = document.querySelectorAll('.mood-btn');
 
         let config = {
             nodeCount: parseInt(sliderNodes.value),
-            frequency: parseFloat(sliderSpeed.value),
-            gain: parseInt(sliderGravity.value),
-            mode: 'sine'
+            speed: parseFloat(sliderSpeed.value),
+            cohesion: parseInt(sliderCohesion.value),
+            mood: 'serene'
         };
 
         function resize() {
@@ -390,86 +390,109 @@
         window.addEventListener('resize', resize);
         resize();
 
-        // Simple Web Audio API Synth Generator
-        function playTone(freq, type = 'sine') {
-            try {
-                if (!audioCtx) {
-                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        class Particle {
+            constructor() {
+                this.x = Math.random() * width;
+                this.y = Math.random() * height;
+                this.vx = (Math.random() - 0.5) * 2;
+                this.vy = (Math.random() - 0.5) * 2;
+                this.radius = Math.random() * 3 + 1.5;
+                this.baseColor = config.mood === 'serene' ? '#10b981' : config.mood === 'euphoric' ? '#6366f1' : '#f43f5e';
+            }
+
+            update() {
+                this.x += this.vx * config.speed;
+                this.y += this.vy * config.speed;
+
+                if (this.x < 0 || this.x > width) this.vx *= -1;
+                if (this.y < 0 || this.y > height) this.vy *= -1;
+
+                // Mouse influence
+                let dx = mouse.x - this.x;
+                let dy = mouse.y - this.y;
+                let dist = Math.sqrt(dx * dx + dy * dy);
+                if (dist < 150) {
+                    let force = (150 - dist) / 150;
+                    this.vx += (dx / dist) * force * 0.2;
+                    this.vy += (dy / dist) * force * 0.2;
                 }
-                if (audioCtx.state === 'suspended') {
-                    audioCtx.resume();
+
+                // Limit speed
+                let currentSpeed = Math.sqrt(this.vx * this.vx + this.vy * this.vy);
+                let maxSpd = config.mood === 'chaotic' ? 6 : 3;
+                if (currentSpeed > maxSpd) {
+                    this.vx = (this.vx / currentSpeed) * maxSpd;
+                    this.vy = (this.vy / currentSpeed) * maxSpd;
                 }
-                const osc = audioCtx.createOscillator();
-                const gainNode = audioCtx.createGain();
-                
-                osc.type = type === 'quantum' ? 'triangle' : type;
-                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
-                
-                let targetGain = (config.gain / 100) * 0.15;
-                gainNode.gain.setValueAtTime(targetGain, audioCtx.currentTime);
-                gainNode.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 0.8);
-                
-                osc.connect(gainNode);
-                gainNode.connect(audioCtx.destination);
-                
-                osc.start();
-                osc.stop(audioCtx.currentTime + 0.8);
-            } catch(e) {
-                // Audio context blocked until interaction
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = config.mood === 'serene' ? '#10b981' : config.mood === 'euphoric' ? '#6366f1' : '#f43f5e';
+                ctx.shadowColor = ctx.fillStyle;
+                ctx.shadowBlur = 12;
+                ctx.fill();
+                ctx.shadowBlur = 0;
             }
         }
 
-        class WaveNode {
+        class Ripple {
             constructor(x, y) {
                 this.x = x;
                 this.y = y;
                 this.radius = 10;
-                this.maxRadius = Math.random() * 150 + 100;
+                this.maxRadius = 120;
                 this.alpha = 1.0;
-                this.speed = Math.random() * 2 + 1.5;
             }
-
             update() {
-                this.radius += this.speed;
+                this.radius += 2.5;
                 this.alpha = 1 - (this.radius / this.maxRadius);
             }
-
             draw() {
                 if (this.alpha <= 0) return;
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                let color = config.mode === 'sine' ? '#06b6d4' : config.mode === 'saw' ? '#3b82f6' : '#8b5cf6';
-                ctx.strokeStyle = color;
+                ctx.strokeStyle = config.mood === 'serene' ? '#10b981' : config.mood === 'euphoric' ? '#6366f1' : '#f43f5e';
                 ctx.lineWidth = 1.5;
-                ctx.globalAlpha = Math.max(0, this.alpha);
+                ctx.globalAlpha = this.alpha;
                 ctx.stroke();
                 ctx.globalAlpha = 1.0;
             }
         }
 
-        // Event Listeners
+        function initParticles() {
+            particles = [];
+            for (let i = 0; i < config.nodeCount; i++) {
+                particles.push(new Particle());
+            }
+        }
+        initParticles();
+
+        // Listeners
         sliderNodes.addEventListener('input', (e) => {
             config.nodeCount = parseInt(e.target.value);
             valNodes.innerText = config.nodeCount;
             statNodes.innerText = config.nodeCount;
+            initParticles();
         });
 
         sliderSpeed.addEventListener('input', (e) => {
-            config.frequency = parseFloat(e.target.value);
-            valSpeed.innerText = config.frequency + ' Hz';
+            config.speed = parseFloat(e.target.value);
+            valSpeed.innerText = config.speed.toFixed(1) + 'x';
         });
 
-        sliderGravity.addEventListener('input', (e) => {
-            config.gain = parseInt(e.target.value);
-            valGravity.innerText = config.gain + '%';
+        sliderCohesion.addEventListener('input', (e) => {
+            config.cohesion = parseInt(e.target.value);
+            valCohesion.innerText = config.cohesion + '%';
         });
 
-        presetBtns.forEach(btn => {
+        moodBtns.forEach(btn => {
             btn.addEventListener('click', () => {
-                presetBtns.forEach(b => b.classList.remove('active'));
+                moodBtns.forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
-                config.mode = btn.getAttribute('data-mode');
-                statRes.innerText = config.mode.toUpperCase();
+                config.mood = btn.getAttribute('data-mood');
+                statMood.innerText = config.mood.toUpperCase();
             });
         });
 
@@ -482,88 +505,70 @@
         canvas.addEventListener('mouseleave', () => {
             mouse.x = -1000;
             mouse.y = -1000;
-            mouse.down = false;
         });
 
         canvas.addEventListener('mousedown', (e) => {
-            mouse.down = true;
             const rect = canvas.getBoundingClientRect();
             let x = e.clientX - rect.left;
             let y = e.clientY - rect.top;
-            waves.push(new WaveNode(x, y));
-            playTone(config.frequency + (Math.random() * 100 - 50), config.mode);
-            if(waves.length > 50) waves.shift();
-        });
-
-        canvas.addEventListener('mouseup', () => {
-            mouse.down = false;
-        });
-
-        pulseBtn.addEventListener('click', () => {
-            for(let i = 0; i < 5; i++) {
-                setTimeout(() => {
-                    waves.push(new WaveNode(width / 2 + (Math.random() - 0.5) * 200, height / 2 + (Math.random() - 0.5) * 200));
-                    playTone(config.frequency * (1 + i * 0.25), config.mode);
-                }, i * 120);
+            ripples.push(new Ripple(x, y));
+            for(let i=0; i<3; i++) {
+                particles.push(new Particle());
             }
-            statRes.innerText = 'BURST ACTIVE';
+            if(particles.length > 200) particles.shift();
+            statNodes.innerText = particles.length;
+        });
+
+        stimulateBtn.addEventListener('click', () => {
+            for(let i = 0; i < 6; i++) {
+                setTimeout(() => {
+                    ripples.push(new Ripple(width/2 + (Math.random()-0.5)*300, height/2 + (Math.random()-0.5)*300));
+                }, i * 100);
+            }
+            statMood.innerText = 'STIMULATED';
             setTimeout(() => {
-                statRes.innerText = config.mode.toUpperCase();
+                statMood.innerText = config.mood.toUpperCase();
             }, 1000);
         });
 
-        // Main Animation Loop
+        // Animation Loop
         function animate() {
-            ctx.fillStyle = 'rgba(3, 7, 18, 0.25)';
+            ctx.fillStyle = 'rgba(2, 6, 23, 0.25)';
             ctx.fillRect(0, 0, width, height);
 
-            // Render Frequency Grid Nodes (Oscilloscope style matrix)
-            let cols = Math.floor(Math.sqrt(config.nodeCount * (width / height)));
-            let rows = Math.ceil(config.nodeCount / cols);
-            let cellW = width / (cols + 1);
-            let cellH = height / (rows + 1);
-
-            let time = Date.now() * 0.003 * (config.frequency / 220);
-
-            let index = 0;
-            for (let r = 1; r <= rows; r++) {
-                for (let c = 1; c <= cols; c++) {
-                    if (index >= config.nodeCount) break;
-                    let nx = c * cellW;
-                    let ny = r * cellH;
-
-                    // Distance to mouse for interactive displacement
-                    let dx = mouse.x - nx;
-                    let dy = mouse.y - ny;
+            // Draw synaptic connection lines based on cohesion
+            let maxDist = (config.cohesion / 100) * 180 + 40;
+            for (let i = 0; i < particles.length; i++) {
+                for (let j = i + 1; j < particles.length; j++) {
+                    let dx = particles[i].x - particles[j].x;
+                    let dy = particles[i].y - particles[j].y;
                     let dist = Math.sqrt(dx * dx + dy * dy);
-                    let offset = 0;
 
-                    if (dist < 180) {
-                        offset = Math.sin(dist * 0.05 - time * 3) * (180 - dist) * 0.3;
+                    if (dist < maxDist) {
+                        ctx.beginPath();
+                        ctx.moveTo(particles[i].x, particles[i].y);
+                        ctx.lineTo(particles[j].x, particles[j].y);
+                        let alpha = (1 - (dist / maxDist)) * 0.35;
+                        let lineColor = config.mood === 'serene' ? '16, 185, 129' : config.mood === 'euphoric' ? '99, 102, 241' : '244, 63, 94';
+                        ctx.strokeStyle = `rgba(${lineColor}, ${alpha})`;
+                        ctx.lineWidth = 1;
+                        ctx.stroke();
                     }
-
-                    let waveVal = Math.sin(time + index * 0.2) * 15;
-                    let finalY = ny + waveVal + offset;
-
-                    // Draw Matrix Nodes
-                    ctx.beginPath();
-                    ctx.arc(nx, finalY, 2.5, 0, Math.PI * 2);
-                    ctx.fillStyle = config.mode === 'sine' ? '#06b6d4' : config.mode === 'saw' ? '#3b82f6' : '#8b5cf6';
-                    ctx.shadowColor = ctx.fillStyle;
-                    ctx.shadowBlur = 10;
-                    ctx.fill();
-                    ctx.shadowBlur = 0;
-
-                    index++;
                 }
             }
 
-            // Update & Render Waves
-            for (let i = waves.length - 1; i >= 0; i--) {
-                waves[i].update();
-                waves[i].draw();
-                if (waves[i].alpha <= 0) {
-                    waves.splice(i, 1);
+            // Update & Draw Particles
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+
+            // Update & Draw Ripples
+            for (let i = ripples.length - 1; i >= 0; i--) {
+                ripples[i].update();
+                ripples[i].draw();
+                if (ripples[i].alpha <= 0) {
+                    ripples.splice(i, 1);
                 }
             }
 
