@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Life Form // 96TH GEN // SYNTHETIC NEURAL GARDEN</title>
+    <title>Web Life Form // 97TH GEN // BIO-SONIC RESONANCE CHAMBER</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #10b981;
-            --secondary: #6366f1;
-            --accent: #f59e0b;
-            --bg-deep: #020617;
-            --glass-bg: rgba(15, 23, 42, 0.75);
+            --primary: #38bdf8;
+            --secondary: #a855f7;
+            --accent: #ec4899;
+            --bg-deep: #030712;
+            --glass-bg: rgba(17, 24, 39, 0.65);
             --glass-border: rgba(255, 255, 255, 0.08);
-            --text-main: #f8fafc;
-            --text-muted: #64748b;
+            --text-main: #f9fafb;
+            --text-muted: #9ca3af;
         }
 
         * {
@@ -33,10 +33,9 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            perspective: 1000px;
+            perspective: 1200px;
         }
 
-        /* 2026 Hyper-Fluid Bio-Organic Ambient */
         .ambient-mesh {
             position: fixed;
             top: -50%;
@@ -44,23 +43,23 @@
             width: 200vw;
             height: 200vh;
             z-index: -2;
-            filter: blur(140px);
-            opacity: 0.45;
-            animation: fluidMorph 30s ease-in-out infinite alternate;
-            background: conic-gradient(from 180deg at 50% 50%, var(--primary), var(--secondary), var(--accent), var(--primary));
+            filter: blur(160px);
+            opacity: 0.4;
+            animation: fluidMorph 25s ease-in-out infinite alternate;
+            background: radial-gradient(circle, var(--primary), var(--secondary), var(--accent), var(--bg-deep));
         }
 
         @keyframes fluidMorph {
-            0% { transform: scale(1) rotate(0deg) skew(0deg, 0deg); border-radius: 30% 70% 50% 50% / 50% 30% 70% 50%; }
-            50% { transform: scale(1.25) rotate(180deg) skew(8deg, -8deg); border-radius: 50% 50% 30% 70% / 30% 70% 50% 50%; }
-            100% { transform: scale(0.95) rotate(360deg) skew(-8deg, 8deg); border-radius: 70% 30% 50% 50% / 50% 50% 30% 70%; }
+            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+            50% { transform: scale(1.3) rotate(120deg) translate(5%, -5%); border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%; }
+            100% { transform: scale(0.9) rotate(240deg) translate(-5%, 5%); border-radius: 50% 50% 50% 50% / 30% 70% 50% 70%; }
         }
 
         body::before {
             content: '';
             position: fixed;
             inset: 0;
-            background: radial-gradient(circle at center, transparent 0%, rgba(2, 6, 23, 0.9) 100%);
+            background: radial-gradient(circle at center, transparent 20%, rgba(3, 7, 18, 0.95) 90%);
             z-index: -1;
             pointer-events: none;
         }
@@ -70,25 +69,25 @@
             max-width: 1600px;
             height: 90vh;
             background: var(--glass-bg);
-            backdrop-filter: blur(60px);
-            -webkit-backdrop-filter: blur(60px);
+            backdrop-filter: blur(40px);
+            -webkit-backdrop-filter: blur(40px);
             border: 1px solid var(--glass-border);
-            border-radius: 40px;
-            box-shadow: 0 50px 120px rgba(0, 0, 0, 0.95),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+            border-radius: 36px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.9),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.2);
             display: grid;
-            grid-template-columns: 440px 1fr;
+            grid-template-columns: 420px 1fr;
             overflow: hidden;
             position: relative;
         }
 
         .sidebar {
-            padding: 40px;
+            padding: 35px;
             border-right: 1px solid var(--glass-border);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(3, 7, 18, 0.7);
+            background: rgba(3, 7, 18, 0.6);
             z-index: 2;
         }
 
@@ -98,18 +97,18 @@
             letter-spacing: 0.25em;
             text-transform: uppercase;
             color: var(--primary);
-            background: rgba(16, 185, 129, 0.1);
+            background: rgba(56, 189, 248, 0.1);
             padding: 6px 14px;
             border-radius: 30px;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            border: 1px solid rgba(56, 189, 248, 0.3);
             align-self: flex-start;
             margin-bottom: 12px;
-            box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
         }
 
         .title h1 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.7rem;
+            font-size: 1.6rem;
             font-weight: 700;
             line-height: 1.2;
             margin-bottom: 10px;
@@ -119,16 +118,16 @@
         }
 
         .title p {
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             color: var(--text-muted);
-            margin-bottom: 25px;
+            margin-bottom: 20px;
             line-height: 1.6;
         }
 
         .controls-group {
             display: flex;
             flex-direction: column;
-            gap: 18px;
+            gap: 16px;
         }
 
         .control-item {
@@ -138,7 +137,7 @@
         }
 
         .control-item label {
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             font-weight: 600;
             color: var(--text-muted);
             display: flex;
@@ -154,7 +153,7 @@
             -webkit-appearance: none;
             width: 100%;
             height: 6px;
-            background: rgba(255, 255, 255, 0.06);
+            background: rgba(255, 255, 255, 0.08);
             border-radius: 3px;
             outline: none;
         }
@@ -166,12 +165,12 @@
             border-radius: 50%;
             background: var(--primary);
             cursor: pointer;
-            box-shadow: 0 0 10px var(--primary);
+            box-shadow: 0 0 12px var(--primary);
             transition: transform 0.2s cubic-bezier(0.1, 0.9, 0.2, 1);
         }
 
         input[type="range"]::-webkit-slider-thumb:hover {
-            transform: scale(1.35);
+            transform: scale(1.4);
         }
 
         .mode-selector {
@@ -181,12 +180,12 @@
         }
 
         .mode-btn {
-            background: rgba(255, 255, 255, 0.02);
+            background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--glass-border);
             color: var(--text-main);
             padding: 10px;
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             border-radius: 10px;
             cursor: pointer;
             transition: all 0.25s ease;
@@ -194,31 +193,31 @@
 
         .mode-btn:hover, .mode-btn.active {
             background: var(--primary);
-            color: #020617;
+            color: #030712;
             border-color: var(--primary);
-            box-shadow: 0 0 20px rgba(16, 185, 129, 0.4);
+            box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
             font-weight: 700;
         }
 
         .action-btn {
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             border: none;
-            color: #020617;
+            color: #030712;
             padding: 14px 20px;
             font-family: 'Space Grotesk', sans-serif;
             font-weight: 700;
-            font-size: 0.82rem;
+            font-size: 0.8rem;
             border-radius: 12px;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
+            box-shadow: 0 8px 25px rgba(56, 189, 248, 0.3);
             text-transform: uppercase;
             letter-spacing: 0.05em;
         }
 
         .action-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 35px rgba(99, 102, 241, 0.4);
+            box-shadow: 0 12px 35px rgba(168, 85, 247, 0.4);
             filter: brightness(1.1);
         }
 
@@ -228,7 +227,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(15, 23, 42, 0.5) 0%, rgba(2, 6, 23, 0.95) 100%);
+            background: radial-gradient(circle at center, rgba(17, 24, 39, 0.4) 0%, rgba(3, 7, 18, 0.95) 100%);
         }
 
         canvas {
@@ -236,7 +235,10 @@
             inset: 0;
             width: 100%;
             height: 100%;
-            cursor: crosshair;
+            cursor: grab;
+        }
+        canvas:active {
+            cursor: grabbing;
         }
 
         .hud-overlay {
@@ -254,7 +256,7 @@
             padding: 10px 18px;
             border-radius: 12px;
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.75rem;
+            font-size: 0.72rem;
             display: flex;
             flex-direction: column;
             gap: 3px;
@@ -263,7 +265,7 @@
 
         .hud-badge span:first-child {
             color: var(--text-muted);
-            font-size: 0.58rem;
+            font-size: 0.55rem;
             letter-spacing: 0.15em;
         }
 
@@ -277,7 +279,7 @@
             bottom: 30px;
             right: 30px;
             color: var(--text-muted);
-            font-size: 0.72rem;
+            font-size: 0.7rem;
             letter-spacing: 0.05em;
             pointer-events: none;
             background: rgba(3, 7, 18, 0.8);
@@ -296,88 +298,91 @@
     <div class="container">
         <div class="sidebar">
             <div>
-                <div class="gen-badge">96th Gen // Synthetic Neural Garden</div>
+                <div class="gen-badge">97th Gen // Bio-Sonic Resonance Chamber</div>
                 <div class="title" style="margin-top: 5px;">
-                    <h1>Neural Growth Matrix</h1>
-                    <p>A self-propagating algorithmic organism simulating organic branching, bio-luminescent tendrils, and adaptive neural pollination.</p>
+                    <h1>Harmonic Crystal Matrix</h1>
+                    <p>A self-evolving audio-visual crystal lattice that reacts to acoustic frequencies, gravitational distortion, and quantum harmonics.</p>
                 </div>
             </div>
 
             <div class="controls-group">
                 <div class="control-item">
-                    <label>Branch Density <span id="val-density">40</span></label>
-                    <input type="range" id="slider-density" min="15" max="80" step="5" value="40">
+                    <label>Crystal Density <span id="val-density">60</span></label>
+                    <input type="range" id="slider-density" min="20" max="120" step="10" value="60">
                 </div>
                 <div class="control-item">
-                    <label>Growth Velocity <span id="val-speed">1.5x</span></label>
-                    <input type="range" id="slider-speed" min="0.5" max="3.0" step="0.2" value="1.5">
+                    <label>Harmonic Frequency <span id="val-freq">432 Hz</span></label>
+                    <input type="range" id="slider-freq" min="100" max="960" step="20" value="432">
                 </div>
                 <div class="control-item">
-                    <label>Synapse Spread <span id="val-spread">90 px</span></label>
-                    <input type="range" id="slider-spread" min="40" max="150" step="10" value="90">
+                    <label>Resonance Decay <span id="val-decay">0.85</span></label>
+                    <input type="range" id="slider-decay" min="0.5" max="0.98" step="0.02" value="0.85">
                 </div>
                 <div class="control-item">
-                    <label>Ecosystem Mode</label>
+                    <label>Harmonic Spectrum</label>
                     <div class="mode-selector">
-                        <button class="mode-btn active" data-mode="flora">Flora</button>
-                        <button class="mode-btn" data-mode="mycelium">Mycelium</button>
-                        <button class="mode-btn" data-mode="neural">Neural</button>
+                        <button class="mode-btn active" data-mode="crystal">Crystal</button>
+                        <button class="mode-btn" data-mode="plasma">Plasma</button>
+                        <button class="mode-btn" data-mode="quantum">Quantum</button>
                     </div>
                 </div>
-                <button class="action-btn" id="spore-btn">Trigger Spore Bloom</button>
+                <button class="action-btn" id="pulse-btn">Trigger Seismic Pulse</button>
             </div>
 
-            <div style="font-size: 0.68rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif; letter-spacing: 0.05em;">
-                CORE STATUS: 96.0-EVOLVED // BIO-SYNTHESIS ACTIVE
+            <div style="font-size: 0.65rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif; letter-spacing: 0.05em;">
+                EVOLUTION CORE: 97.0-SYNTH // HARMONIC LOCK ACTIVE
             </div>
         </div>
 
         <div class="workspace">
-            <canvas id="neuralCanvas"></canvas>
+            <canvas id="resonanceCanvas"></canvas>
             
             <div class="hud-overlay">
                 <div class="hud-badge">
-                    <span>ACTIVE TENDRILS</span>
+                    <span>ACTIVE LATTICES</span>
                     <span id="stat-nodes">0</span>
                 </div>
                 <div class="hud-badge">
-                    <span>ECOSYSTEM</span>
-                    <span id="stat-mode">FLORA</span>
+                    <span>SPECTRUM</span>
+                    <span id="stat-mode">CRYSTAL</span>
                 </div>
             </div>
 
-            <div class="tooltip">Click to plant a seed node. Move cursor to guide neural pollination streams.</div>
+            <div class="tooltip">Drag to orbit the 3D crystal lattice. Click to inject sonic energy nodes.</div>
         </div>
     </div>
 
     <script>
-        const canvas = document.getElementById('neuralCanvas');
+        const canvas = document.getElementById('resonanceCanvas');
         const ctx = canvas.getContext('2d');
 
         let width, height;
-        let mouse = { x: -1000, y: -1000 };
-        let nodes = [];
-        let pulses = [];
+        let crystals = [];
+        let ripples = [];
+        let rotationX = 0;
+        let rotationY = 0;
+        let isDragging = false;
+        let lastMouse = { x: 0, y: 0 };
 
         // UI Bindings
         const sliderDensity = document.getElementById('slider-density');
-        const sliderSpeed = document.getElementById('slider-speed');
-        const sliderSpread = document.getElementById('slider-spread');
+        const sliderFreq = document.getElementById('slider-freq');
+        const sliderDecay = document.getElementById('slider-decay');
         
         const valDensity = document.getElementById('val-density');
-        const valSpeed = document.getElementById('val-speed');
-        const valSpread = document.getElementById('val-spread');
+        const valFreq = document.getElementById('val-freq');
+        const valDecay = document.getElementById('val-decay');
         
         const statNodes = document.getElementById('stat-nodes');
         const statMode = document.getElementById('stat-mode');
-        const sporeBtn = document.getElementById('spore-btn');
+        const pulseBtn = document.getElementById('pulse-btn');
         const modeBtns = document.querySelectorAll('.mode-btn');
 
         let config = {
             density: parseInt(sliderDensity.value),
-            speed: parseFloat(sliderSpeed.value),
-            spread: parseInt(sliderSpread.value),
-            mode: 'flora'
+            freq: parseInt(sliderFreq.value),
+            decay: parseFloat(sliderDecay.value),
+            mode: 'crystal'
         };
 
         function resize() {
@@ -391,136 +396,116 @@
         window.addEventListener('resize', resize);
         resize();
 
-        class NeuralNode {
-            constructor(x, y, parent = null) {
+        class CrystalNode {
+            constructor(x, y, z) {
                 this.x = x;
                 this.y = y;
-                this.parent = parent;
-                this.children = [];
-                this.life = 1.0;
-                this.maxLife = Math.random() * 200 + 150;
-                this.age = 0;
-                this.angle = parent ? parent.angle + (Math.random() - 0.5) * 1.2 : Math.random() * Math.PI * 2;
-                this.vx = Math.cos(this.angle) * config.speed;
-                this.vy = Math.sin(this.angle) * config.speed;
-                this.radius = Math.random() * 2 + 1;
-                
-                if (parent) {
-                    parent.children.push(this);
-                }
+                this.z = z;
+                this.baseX = x;
+                this.baseY = y;
+                this.baseZ = z;
+                this.size = Math.random() * 4 + 2;
+                this.phase = Math.random() * Math.PI * 2;
+                this.energy = 1.0;
             }
 
-            update() {
-                this.age++;
-                if (this.age > this.maxLife && this.life > 0) {
-                    this.life -= 0.02;
-                }
+            update(time) {
+                let freqFactor = config.freq / 500;
+                let wave = Math.sin(time * freqFactor + this.phase) * 30;
+                
+                // 3D Rotation Math
+                let radX = rotationX;
+                let radY = rotationY;
 
-                // Organic wandering physics
-                let noiseForce = 0.1;
-                this.vx += (Math.random() - 0.5) * noiseForce;
-                this.vy += (Math.random() - 0.5) * noiseForce;
+                // Orbit translation
+                let x1 = this.baseX;
+                let y1 = this.baseY * Math.cos(radX) - this.baseZ * Math.sin(radX);
+                let z1 = this.baseY * Math.sin(radX) + this.baseZ * Math.cos(radX);
 
-                // Mode behaviors
-                if (config.mode === 'mycelium') {
-                    this.vx *= 0.98;
-                    this.vy *= 0.98;
-                } else if (config.mode === 'neural') {
-                    let mdx = mouse.x - this.x;
-                    let mdy = mouse.y - this.y;
-                    let mdist = Math.sqrt(mdx * mdx + mdy * mdy);
-                    if (mdist < 200 && mdist > 10) {
-                        this.vx += (mdx / mdist) * 0.05;
-                        this.vy += (mdy / mdist) * 0.05;
-                    }
-                }
+                let x2 = x1 * Math.cos(radY) + z1 * Math.sin(radY);
+                let y2 = y1;
+                let z2 = -x1 * Math.sin(radY) + z1 * Math.cos(radY) + wave;
 
-                this.x += this.vx * config.speed;
-                this.y += this.vy * config.speed;
-
-                // Boundary bounce
-                if (this.x < 0 || this.x > width) this.vx *= -1;
-                if (this.y < 0 || this.y > height) this.vy *= -1;
+                // Perspective projection
+                let fov = 600;
+                let scale = fov / (fov + z2 + 300);
+                this.projX = width / 2 + x2 * scale;
+                this.projY = height / 2 + y2 * scale;
+                this.scale = scale;
+                this.currentZ = z2;
             }
 
             draw() {
-                if (this.life <= 0) return;
-
-                if (this.parent) {
-                    ctx.beginPath();
-                    ctx.moveTo(this.x, this.y);
-                    ctx.lineTo(this.parent.x, this.parent.y);
-                    let color = config.mode === 'flora' ? '16, 185, 129' : config.mode === 'mycelium' ? '99, 102, 241' : '245, 158, 11';
-                    ctx.strokeStyle = `rgba(${color}, ${this.life * 0.35})`;
-                    ctx.lineWidth = 1.2;
-                    ctx.stroke();
-                }
-
+                if (this.scale <= 0) return;
+                
                 ctx.beginPath();
-                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                ctx.fillStyle = config.mode === 'flora' ? '#10b981' : config.mode === 'mycelium' ? '#6366f1' : '#f59e0b';
-                ctx.shadowColor = ctx.fillStyle;
-                ctx.shadowBlur = 8;
+                ctx.arc(this.projX, this.projY, this.size * this.scale, 0, Math.PI * 2);
+                
+                let color = config.mode === 'crystal' ? '#38bdf8' : config.mode === 'plasma' ? '#a855f7' : '#ec4899';
+                ctx.fillStyle = color;
+                ctx.shadowColor = color;
+                ctx.shadowBlur = 12 * this.scale;
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
         }
 
-        class SporePulse {
+        class SonicRipple {
             constructor(x, y) {
                 this.x = x;
                 this.y = y;
-                this.radius = 5;
-                this.maxRadius = config.spread * 2.5;
+                this.radius = 10;
+                this.maxRadius = Math.max(width, height) * 0.6;
                 this.alpha = 1.0;
             }
             update() {
-                this.radius += 4;
+                this.radius += 8;
                 this.alpha = 1 - (this.radius / this.maxRadius);
             }
             draw() {
                 if (this.alpha <= 0) return;
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                let color = config.mode === 'flora' ? '#10b981' : config.mode === 'mycelium' ? '#6366f1' : '#f59e0b';
+                let color = config.mode === 'crystal' ? '#38bdf8' : config.mode === 'plasma' ? '#a855f7' : '#ec4899';
                 ctx.strokeStyle = color;
-                ctx.lineWidth = 1.5;
+                ctx.lineWidth = 2;
                 ctx.globalAlpha = this.alpha;
                 ctx.stroke();
                 ctx.globalAlpha = 1.0;
             }
         }
 
-        function seedGarden(startX, startY) {
-            for (let i = 0; i < config.density; i++) {
-                let angle = Math.random() * Math.PI * 2;
-                let dist = Math.random() * config.spread;
-                let nx = startX + Math.cos(angle) * dist;
-                let ny = startY + Math.sin(angle) * dist;
-                let parent = nodes.length > 0 ? nodes[Math.floor(Math.random() * nodes.length)] : null;
-                nodes.push(new NeuralNode(nx, ny, parent));
+        function generateLattice() {
+            crystals = [];
+            let count = config.density;
+            let radiusSpread = 220;
+            for (let i = 0; i < count; i++) {
+                let theta = Math.acos(1 - 2 * (i / count));
+                let phi = Math.sqrt(count * Math.PI) * theta;
+                let x = radiusSpread * Math.sin(theta) * Math.cos(phi);
+                let y = radiusSpread * Math.sin(theta) * Math.sin(phi);
+                let z = radiusSpread * Math.cos(theta);
+                crystals.push(new CrystalNode(x, y, z));
             }
         }
 
-        // Initial ecosystem sprout
-        setTimeout(() => {
-            seedGarden(width / 2, height / 2);
-        }, 100);
+        generateLattice();
 
         // UI Event Listeners
         sliderDensity.addEventListener('input', (e) => {
             config.density = parseInt(e.target.value);
             valDensity.innerText = config.density;
+            generateLattice();
         });
 
-        sliderSpeed.addEventListener('input', (e) => {
-            config.speed = parseFloat(e.target.value);
-            valSpeed.innerText = config.speed.toFixed(1) + 'x';
+        sliderFreq.addEventListener('input', (e) => {
+            config.freq = parseInt(e.target.value);
+            valFreq.innerText = config.freq + ' Hz';
         });
 
-        sliderSpread.addEventListener('input', (e) => {
-            config.spread = parseInt(e.target.value);
-            valSpread.innerText = config.spread + ' px';
+        sliderDecay.addEventListener('input', (e) => {
+            config.decay = parseFloat(e.target.value);
+            valDecay.innerText = config.decay.toFixed(2);
         });
 
         modeBtns.forEach(btn => {
@@ -532,81 +517,90 @@
             });
         });
 
-        canvas.addEventListener('mousemove', (e) => {
-            const rect = canvas.getBoundingClientRect();
-            mouse.x = e.clientX - rect.left;
-            mouse.y = e.clientY - rect.top;
+        canvas.addEventListener('mousedown', (e) => {
+            isDragging = true;
+            lastMouse = { x: e.clientX, y: e.clientY };
         });
 
-        canvas.addEventListener('mouseleave', () => {
-            mouse.x = -1000;
-            mouse.y = -1000;
+        window.addEventListener('mousemove', (e) => {
+            if (!isDragging) return;
+            let dx = e.clientX - lastMouse.x;
+            let dy = e.clientY - lastMouse.y;
+            rotationY += dx * 0.005;
+            rotationX -= dy * 0.005;
+            lastMouse = { x: e.clientX, y: e.clientY };
+        });
+
+        window.addEventListener('mouseup', () => {
+            isDragging = false;
         });
 
         canvas.addEventListener('click', (e) => {
             const rect = canvas.getBoundingClientRect();
             let x = e.clientX - rect.left;
             let y = e.clientY - rect.top;
-            seedGarden(x, y);
-            pulses.push(new SporePulse(x, y));
+            ripples.push(new SonicRipple(x, y));
+            config.freq = Math.floor(Math.random() * 700 + 200);
+            sliderFreq.value = config.freq;
+            valFreq.innerText = config.freq + ' Hz';
         });
 
-        sporeBtn.addEventListener('click', () => {
-            seedGarden(Math.random() * width, Math.random() * height);
-            pulses.push(new SporePulse(width / 2, height / 2));
-            statMode.innerText = 'BLOOMING';
+        pulseBtn.addEventListener('click', () => {
+            ripples.push(new SonicRipple(width / 2, height / 2));
+            statMode.innerText = 'RESONATING';
             setTimeout(() => {
                 statMode.innerText = config.mode.toUpperCase();
-            }, 1200);
+            }, 1000);
         });
 
-        // Main Animation Loop
+        let time = 0;
         function animate() {
-            ctx.fillStyle = 'rgba(2, 6, 23, 0.25)';
+            ctx.fillStyle = 'rgba(3, 7, 18, 0.3)';
             ctx.fillRect(0, 0, width, height);
 
-            // Auto propagation if node count drops
-            if (nodes.length < 300 && Math.random() < 0.1) {
-                seedGarden(Math.random() * width, Math.random() * height);
+            time += 0.03;
+
+            if (!isDragging) {
+                rotationY += 0.003;
             }
 
-            // Cleanup dead nodes
-            nodes = nodes.filter(n => n.life > 0);
-            statNodes.innerText = nodes.length;
+            statNodes.innerText = crystals.length;
 
-            // Connect neighboring nodes for neural mesh effect
-            let connectDist = config.spread;
-            for (let i = 0; i < nodes.length; i += 2) {
-                for (let j = i + 1; j < nodes.length; j += 2) {
-                    let dx = nodes[i].x - nodes[j].x;
-                    let dy = nodes[i].y - nodes[j].y;
-                    let dist = Math.sqrt(dx * dx + dy * dy);
+            // Update & Draw Crystals
+            crystals.forEach(c => c.update(time));
 
-                    if (dist < connectDist) {
+            // Sort by Z for proper depth rendering
+            crystals.sort((a, b) => b.currentZ - a.currentZ);
+
+            // Connect neighboring nodes in lattice
+            for (let i = 0; i < crystals.length; i++) {
+                for (let j = i + 1; j < crystals.length; j++) {
+                    let dx = crystals[i].baseX - crystals[j].baseX;
+                    let dy = crystals[i].baseY - crystals[j].baseY;
+                    let dz = crystals[i].baseZ - crystals[j].baseZ;
+                    let dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+
+                    if (dist < 75) {
                         ctx.beginPath();
-                        ctx.moveTo(nodes[i].x, nodes[i].y);
-                        ctx.lineTo(nodes[j].x, nodes[j].y);
-                        let alpha = (1 - (dist / connectDist)) * 0.15;
-                        let color = config.mode === 'flora' ? '16, 185, 129' : config.mode === 'mycelium' ? '99, 102, 241' : '245, 158, 11';
+                        ctx.moveTo(crystals[i].projX, crystals[i].projY);
+                        ctx.lineTo(crystals[j].projX, crystals[j].projY);
+                        let alpha = (1 - (dist / 75)) * 0.25 * crystals[i].scale;
+                        let color = config.mode === 'crystal' ? '56, 189, 248' : config.mode === 'plasma' ? '168, 85, 247' : '236, 72, 153';
                         ctx.strokeStyle = `rgba(${color}, ${alpha})`;
-                        ctx.lineWidth = 0.8;
+                        ctx.lineWidth = 1;
                         ctx.stroke();
                     }
                 }
             }
 
-            // Update & Draw Nodes
-            nodes.forEach(n => {
-                n.update();
-                n.draw();
-            });
+            crystals.forEach(c => c.draw());
 
-            // Update & Draw Spore Pulses
-            for (let i = pulses.length - 1; i >= 0; i--) {
-                pulses[i].update();
-                pulses[i].draw();
-                if (pulses[i].alpha <= 0) {
-                    pulses.splice(i, 1);
+            // Update & Draw Ripples
+            for (let i = ripples.length - 1; i >= 0; i--) {
+                ripples[i].update();
+                ripples[i].draw();
+                if (ripples[i].alpha <= 0) {
+                    ripples.splice(i, 1);
                 }
             }
 
