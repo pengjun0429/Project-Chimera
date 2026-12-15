@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Life Form // 97TH GEN // BIO-SONIC RESONANCE CHAMBER</title>
+    <title>Web Life Form // 98TH GEN // SYNAPTIC EMULATION MATRIX</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #38bdf8;
-            --secondary: #a855f7;
-            --accent: #ec4899;
-            --bg-deep: #030712;
-            --glass-bg: rgba(17, 24, 39, 0.65);
+            --primary: #10b981;
+            --secondary: #06b6d4;
+            --accent: #f43f5e;
+            --bg-deep: #020617;
+            --glass-bg: rgba(15, 23, 42, 0.7);
             --glass-border: rgba(255, 255, 255, 0.08);
-            --text-main: #f9fafb;
-            --text-muted: #9ca3af;
+            --text-main: #f8fafc;
+            --text-muted: #64748b;
         }
 
         * {
@@ -33,7 +33,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            perspective: 1200px;
+            perspective: 1400px;
         }
 
         .ambient-mesh {
@@ -43,51 +43,51 @@
             width: 200vw;
             height: 200vh;
             z-index: -2;
-            filter: blur(160px);
-            opacity: 0.4;
-            animation: fluidMorph 25s ease-in-out infinite alternate;
+            filter: blur(180px);
+            opacity: 0.35;
+            animation: fluidMorph 30s ease-in-out infinite alternate;
             background: radial-gradient(circle, var(--primary), var(--secondary), var(--accent), var(--bg-deep));
         }
 
         @keyframes fluidMorph {
-            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
-            50% { transform: scale(1.3) rotate(120deg) translate(5%, -5%); border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%; }
-            100% { transform: scale(0.9) rotate(240deg) translate(-5%, 5%); border-radius: 50% 50% 50% 50% / 30% 70% 50% 70%; }
+            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            50% { transform: scale(1.2) rotate(180deg) translate(10%, -5%); border-radius: 50% 50% 20% 80% / 60% 40% 60% 40%; }
+            100% { transform: scale(0.95) rotate(360deg) translate(-5%, 10%); border-radius: 70% 30% 50% 50% / 40% 60% 50% 50%; }
         }
 
         body::before {
             content: '';
             position: fixed;
             inset: 0;
-            background: radial-gradient(circle at center, transparent 20%, rgba(3, 7, 18, 0.95) 90%);
+            background: radial-gradient(circle at center, transparent 15%, rgba(2, 6, 23, 0.95) 85%);
             z-index: -1;
             pointer-events: none;
         }
 
         .container {
-            width: 95vw;
-            max-width: 1600px;
-            height: 90vh;
+            width: 96vw;
+            max-width: 1650px;
+            height: 92vh;
             background: var(--glass-bg);
-            backdrop-filter: blur(40px);
-            -webkit-backdrop-filter: blur(40px);
+            backdrop-filter: blur(50px);
+            -webkit-backdrop-filter: blur(50px);
             border: 1px solid var(--glass-border);
-            border-radius: 36px;
-            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.9),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+            border-radius: 40px;
+            box-shadow: 0 50px 120px rgba(0, 0, 0, 0.95),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.15);
             display: grid;
-            grid-template-columns: 420px 1fr;
+            grid-template-columns: 440px 1fr;
             overflow: hidden;
             position: relative;
         }
 
         .sidebar {
-            padding: 35px;
+            padding: 40px;
             border-right: 1px solid var(--glass-border);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(3, 7, 18, 0.6);
+            background: rgba(2, 6, 23, 0.65);
             z-index: 2;
         }
 
@@ -97,18 +97,18 @@
             letter-spacing: 0.25em;
             text-transform: uppercase;
             color: var(--primary);
-            background: rgba(56, 189, 248, 0.1);
+            background: rgba(16, 185, 129, 0.1);
             padding: 6px 14px;
             border-radius: 30px;
-            border: 1px solid rgba(56, 189, 248, 0.3);
+            border: 1px solid rgba(16, 185, 129, 0.3);
             align-self: flex-start;
             margin-bottom: 12px;
-            box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+            box-shadow: 0 0 20px rgba(16, 185, 129, 0.15);
         }
 
         .title h1 {
             font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.6rem;
+            font-size: 1.7rem;
             font-weight: 700;
             line-height: 1.2;
             margin-bottom: 10px;
@@ -193,16 +193,16 @@
 
         .mode-btn:hover, .mode-btn.active {
             background: var(--primary);
-            color: #030712;
+            color: #020617;
             border-color: var(--primary);
-            box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+            box-shadow: 0 0 25px rgba(16, 185, 129, 0.4);
             font-weight: 700;
         }
 
         .action-btn {
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             border: none;
-            color: #030712;
+            color: #020617;
             padding: 14px 20px;
             font-family: 'Space Grotesk', sans-serif;
             font-weight: 700;
@@ -210,14 +210,14 @@
             border-radius: 12px;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 8px 25px rgba(56, 189, 248, 0.3);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
             text-transform: uppercase;
             letter-spacing: 0.05em;
         }
 
         .action-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 35px rgba(168, 85, 247, 0.4);
+            box-shadow: 0 12px 35px rgba(6, 182, 212, 0.4);
             filter: brightness(1.1);
         }
 
@@ -227,7 +227,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(17, 24, 39, 0.4) 0%, rgba(3, 7, 18, 0.95) 100%);
+            background: radial-gradient(circle at center, rgba(15, 23, 42, 0.3) 0%, rgba(2, 6, 23, 0.95) 100%);
         }
 
         canvas {
@@ -235,10 +235,7 @@
             inset: 0;
             width: 100%;
             height: 100%;
-            cursor: grab;
-        }
-        canvas:active {
-            cursor: grabbing;
+            cursor: crosshair;
         }
 
         .hud-overlay {
@@ -251,7 +248,7 @@
         }
 
         .hud-badge {
-            background: rgba(3, 7, 18, 0.85);
+            background: rgba(2, 6, 23, 0.85);
             border: 1px solid var(--glass-border);
             padding: 10px 18px;
             border-radius: 12px;
@@ -282,7 +279,7 @@
             font-size: 0.7rem;
             letter-spacing: 0.05em;
             pointer-events: none;
-            background: rgba(3, 7, 18, 0.8);
+            background: rgba(2, 6, 23, 0.8);
             padding: 10px 16px;
             border-radius: 10px;
             border: 1px solid var(--glass-border);
@@ -298,91 +295,88 @@
     <div class="container">
         <div class="sidebar">
             <div>
-                <div class="gen-badge">97th Gen // Bio-Sonic Resonance Chamber</div>
+                <div class="gen-badge">98th Gen // Synaptic Emulation Matrix</div>
                 <div class="title" style="margin-top: 5px;">
-                    <h1>Harmonic Crystal Matrix</h1>
-                    <p>A self-evolving audio-visual crystal lattice that reacts to acoustic frequencies, gravitational distortion, and quantum harmonics.</p>
+                    <h1>Neural Synapse Network</h1>
+                    <p>An autonomous neural tissue simulation displaying live synaptic firing, neuroplasticity adjustments, and electrochemical pulse propagation.</p>
                 </div>
             </div>
 
             <div class="controls-group">
                 <div class="control-item">
-                    <label>Crystal Density <span id="val-density">60</span></label>
-                    <input type="range" id="slider-density" min="20" max="120" step="10" value="60">
+                    <label>Neuron Density <span id="val-density">80</span></label>
+                    <input type="range" id="slider-density" min="30" max="150" step="10" value="80">
                 </div>
                 <div class="control-item">
-                    <label>Harmonic Frequency <span id="val-freq">432 Hz</span></label>
-                    <input type="range" id="slider-freq" min="100" max="960" step="20" value="432">
+                    <label>Firing Velocity <span id="val-speed">2.0x</span></label>
+                    <input type="range" id="slider-speed" min="0.5" max="4.0" step="0.5" value="2.0">
                 </div>
                 <div class="control-item">
-                    <label>Resonance Decay <span id="val-decay">0.85</span></label>
-                    <input type="range" id="slider-decay" min="0.5" max="0.98" step="0.02" value="0.85">
+                    <label>Synapse Threshold <span id="val-threshold">110px</span></label>
+                    <input type="range" id="slider-threshold" min="60" max="180" step="10" value="110">
                 </div>
                 <div class="control-item">
-                    <label>Harmonic Spectrum</label>
+                    <label>Neural Protocol</label>
                     <div class="mode-selector">
-                        <button class="mode-btn active" data-mode="crystal">Crystal</button>
-                        <button class="mode-btn" data-mode="plasma">Plasma</button>
-                        <button class="mode-btn" data-mode="quantum">Quantum</button>
+                        <button class="mode-btn active" data-mode="synapse">Synapse</button>
+                        <button class="mode-btn" data-mode="axon">Axon</button>
+                        <button class="mode-btn" data-mode="quantum">Cortex</button>
                     </div>
                 </div>
-                <button class="action-btn" id="pulse-btn">Trigger Seismic Pulse</button>
+                <button class="action-btn" id="stimulate-btn">Inject Neurotransmitter</button>
             </div>
 
             <div style="font-size: 0.65rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif; letter-spacing: 0.05em;">
-                EVOLUTION CORE: 97.0-SYNTH // HARMONIC LOCK ACTIVE
+                EVOLUTION CORE: 98.0-SYNAPTIC // HOMEOSTASIS STABLE
             </div>
         </div>
 
         <div class="workspace">
-            <canvas id="resonanceCanvas"></canvas>
+            <canvas id="neuralCanvas"></canvas>
             
             <div class="hud-overlay">
                 <div class="hud-badge">
-                    <span>ACTIVE LATTICES</span>
-                    <span id="stat-nodes">0</span>
+                    <span>ACTIVE NEURONS</span>
+                    <span id="stat-neurons">0</span>
                 </div>
                 <div class="hud-badge">
-                    <span>SPECTRUM</span>
-                    <span id="stat-mode">CRYSTAL</span>
+                    <span>SIGNAL FLUX</span>
+                    <span id="stat-flux">NORMAL</span>
                 </div>
             </div>
 
-            <div class="tooltip">Drag to orbit the 3D crystal lattice. Click to inject sonic energy nodes.</div>
+            <div class="tooltip">Click anywhere on canvas to fire localized electrochemical impulses. Move cursor to influence network topology.</div>
         </div>
     </div>
 
     <script>
-        const canvas = document.getElementById('resonanceCanvas');
+        const canvas = document.getElementById('neuralCanvas');
         const ctx = canvas.getContext('2d');
 
         let width, height;
-        let crystals = [];
-        let ripples = [];
-        let rotationX = 0;
-        let rotationY = 0;
-        let isDragging = false;
-        let lastMouse = { x: 0, y: 0 };
+        let neurons = [];
+        let pulses = [];
+        let mousePos = { x: -1000, y: -1000 };
 
         // UI Bindings
         const sliderDensity = document.getElementById('slider-density');
-        const sliderFreq = document.getElementById('slider-freq');
-        const sliderDecay = document.getElementById('slider-decay');
+        const sliderSpeed = document.getElementById('slider-speed');
+        const sliderThreshold = document.getElementById('slider-threshold');
         
         const valDensity = document.getElementById('val-density');
-        const valFreq = document.getElementById('val-freq');
-        const valDecay = document.getElementById('val-decay');
+        const valSpeed = document.getElementById('val-speed');
+        const valThreshold = document.getElementById('val-threshold');
         
-        const statNodes = document.getElementById('stat-nodes');
-        const statMode = document.getElementById('stat-mode');
-        const pulseBtn = document.getElementById('pulse-btn');
+        const statNeurons = document.getElementById('stat-neurons');
+        const statFlux = document.getElementById('stat-flux');
+        const stimulateBtn = document.getElementById('stimulate-btn');
         const modeBtns = document.querySelectorAll('.mode-btn');
 
         let config = {
             density: parseInt(sliderDensity.value),
-            freq: parseInt(sliderFreq.value),
-            decay: parseFloat(sliderDecay.value),
-            mode: 'crystal'
+            speed: parseFloat(sliderSpeed.value),
+            threshold: parseInt(sliderThreshold.value),
+            mode: 'synapse'
         };
 
         function resize() {
@@ -396,116 +390,104 @@
         window.addEventListener('resize', resize);
         resize();
 
-        class CrystalNode {
-            constructor(x, y, z) {
+        class Neuron {
+            constructor(x, y) {
                 this.x = x;
                 this.y = y;
-                this.z = z;
-                this.baseX = x;
-                this.baseY = y;
-                this.baseZ = z;
-                this.size = Math.random() * 4 + 2;
-                this.phase = Math.random() * Math.PI * 2;
-                this.energy = 1.0;
+                this.vx = (Math.random() - 0.5) * 0.8;
+                this.vy = (Math.random() - 0.5) * 0.8;
+                this.radius = Math.random() * 2.5 + 1.5;
+                this.activation = Math.random();
             }
 
-            update(time) {
-                let freqFactor = config.freq / 500;
-                let wave = Math.sin(time * freqFactor + this.phase) * 30;
-                
-                // 3D Rotation Math
-                let radX = rotationX;
-                let radY = rotationY;
+            update() {
+                this.x += this.vx * config.speed;
+                this.y += this.vy * config.speed;
 
-                // Orbit translation
-                let x1 = this.baseX;
-                let y1 = this.baseY * Math.cos(radX) - this.baseZ * Math.sin(radX);
-                let z1 = this.baseY * Math.sin(radX) + this.baseZ * Math.cos(radX);
+                if (this.x < 0 || this.x > width) this.vx *= -1;
+                if (this.y < 0 || this.y > height) this.vy *= -1;
 
-                let x2 = x1 * Math.cos(radY) + z1 * Math.sin(radY);
-                let y2 = y1;
-                let z2 = -x1 * Math.sin(radY) + z1 * Math.cos(radY) + wave;
+                // Mouse interaction repulsion/attraction
+                let dx = mousePos.x - this.x;
+                let dy = mousePos.y - this.y;
+                let dist = Math.sqrt(dx * dx + dy * dy);
+                if (dist < 120) {
+                    this.x -= (dx / dist) * 1.5;
+                    this.y -= (dy / dist) * 1.5;
+                }
 
-                // Perspective projection
-                let fov = 600;
-                let scale = fov / (fov + z2 + 300);
-                this.projX = width / 2 + x2 * scale;
-                this.projY = height / 2 + y2 * scale;
-                this.scale = scale;
-                this.currentZ = z2;
+                this.activation *= 0.96;
             }
 
             draw() {
-                if (this.scale <= 0) return;
-                
                 ctx.beginPath();
-                ctx.arc(this.projX, this.projY, this.size * this.scale, 0, Math.PI * 2);
-                
-                let color = config.mode === 'crystal' ? '#38bdf8' : config.mode === 'plasma' ? '#a855f7' : '#ec4899';
+                ctx.arc(this.x, this.y, this.radius + (this.activation * 2), 0, Math.PI * 2);
+                let color = config.mode === 'synapse' ? '#10b981' : config.mode === 'axon' ? '#06b6d4' : '#f43f5e';
                 ctx.fillStyle = color;
                 ctx.shadowColor = color;
-                ctx.shadowBlur = 12 * this.scale;
+                ctx.shadowBlur = 10 * this.activation + 4;
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
         }
 
-        class SonicRipple {
-            constructor(x, y) {
-                this.x = x;
-                this.y = y;
-                this.radius = 10;
-                this.maxRadius = Math.max(width, height) * 0.6;
-                this.alpha = 1.0;
+        class Pulse {
+            constructor(startX, startY, targetX, targetY) {
+                this.x = startX;
+                this.y = startY;
+                this.targetX = targetX;
+                this.targetY = targetY;
+                let dx = targetX - startX;
+                let dy = targetY - startY;
+                let dist = Math.sqrt(dx * dx + dy * dy);
+                let speedFactor = 4 * config.speed;
+                this.vx = (dx / dist) * speedFactor;
+                this.vy = (dy / dist) * speedFactor;
+                this.progress = 0;
+                this.totalDist = dist;
             }
+
             update() {
-                this.radius += 8;
-                this.alpha = 1 - (this.radius / this.maxRadius);
+                this.x += this.vx;
+                this.y += this.vy;
+                this.progress += Math.sqrt(this.vx * this.vx + this.vy * this.vy);
             }
+
             draw() {
-                if (this.alpha <= 0) return;
                 ctx.beginPath();
-                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                let color = config.mode === 'crystal' ? '#38bdf8' : config.mode === 'plasma' ? '#a855f7' : '#ec4899';
-                ctx.strokeStyle = color;
-                ctx.lineWidth = 2;
-                ctx.globalAlpha = this.alpha;
-                ctx.stroke();
-                ctx.globalAlpha = 1.0;
+                ctx.arc(this.x, this.y, 2, 0, Math.PI * 2);
+                ctx.fillStyle = '#ffffff';
+                ctx.shadowColor = config.mode === 'synapse' ? '#10b981' : config.mode === 'axon' ? '#06b6d4' : '#f43f5e';
+                ctx.shadowBlur = 8;
+                ctx.fill();
+                ctx.shadowBlur = 0;
             }
         }
 
-        function generateLattice() {
-            crystals = [];
-            let count = config.density;
-            let radiusSpread = 220;
-            for (let i = 0; i < count; i++) {
-                let theta = Math.acos(1 - 2 * (i / count));
-                let phi = Math.sqrt(count * Math.PI) * theta;
-                let x = radiusSpread * Math.sin(theta) * Math.cos(phi);
-                let y = radiusSpread * Math.sin(theta) * Math.sin(phi);
-                let z = radiusSpread * Math.cos(theta);
-                crystals.push(new CrystalNode(x, y, z));
+        function generateNetwork() {
+            neurons = [];
+            for (let i = 0; i < config.density; i++) {
+                neurons.push(new Neuron(Math.random() * width, Math.random() * height));
             }
         }
 
-        generateLattice();
+        generateNetwork();
 
         // UI Event Listeners
         sliderDensity.addEventListener('input', (e) => {
             config.density = parseInt(e.target.value);
             valDensity.innerText = config.density;
-            generateLattice();
+            generateNetwork();
         });
 
-        sliderFreq.addEventListener('input', (e) => {
-            config.freq = parseInt(e.target.value);
-            valFreq.innerText = config.freq + ' Hz';
+        sliderSpeed.addEventListener('input', (e) => {
+            config.speed = parseFloat(e.target.value);
+            valSpeed.innerText = config.speed.toFixed(1) + 'x';
         });
 
-        sliderDecay.addEventListener('input', (e) => {
-            config.decay = parseFloat(e.target.value);
-            valDecay.innerText = config.decay.toFixed(2);
+        sliderThreshold.addEventListener('input', (e) => {
+            config.threshold = parseInt(e.target.value);
+            valThreshold.innerText = config.threshold + 'px';
         });
 
         modeBtns.forEach(btn => {
@@ -513,94 +495,91 @@
                 modeBtns.forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
                 config.mode = btn.getAttribute('data-mode');
-                statMode.innerText = config.mode.toUpperCase();
+                statFlux.innerText = config.mode.toUpperCase();
             });
         });
 
-        canvas.addEventListener('mousedown', (e) => {
-            isDragging = true;
-            lastMouse = { x: e.clientX, y: e.clientY };
+        canvas.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            mousePos.x = e.clientX - rect.left;
+            mousePos.y = e.clientY - rect.top;
         });
 
-        window.addEventListener('mousemove', (e) => {
-            if (!isDragging) return;
-            let dx = e.clientX - lastMouse.x;
-            let dy = e.clientY - lastMouse.y;
-            rotationY += dx * 0.005;
-            rotationX -= dy * 0.005;
-            lastMouse = { x: e.clientX, y: e.clientY };
-        });
-
-        window.addEventListener('mouseup', () => {
-            isDragging = false;
+        canvas.addEventListener('mouseleave', () => {
+            mousePos.x = -1000;
+            mousePos.y = -1000;
         });
 
         canvas.addEventListener('click', (e) => {
             const rect = canvas.getBoundingClientRect();
-            let x = e.clientX - rect.left;
-            let y = e.clientY - rect.top;
-            ripples.push(new SonicRipple(x, y));
-            config.freq = Math.floor(Math.random() * 700 + 200);
-            sliderFreq.value = config.freq;
-            valFreq.innerText = config.freq + ' Hz';
+            let cx = e.clientX - rect.left;
+            let cy = e.clientY - rect.top;
+            
+            neurons.forEach(n => {
+                let d = Math.hypot(n.x - cx, n.y - cy);
+                if (d < 150) {
+                    n.activation = 2.0;
+                }
+            });
+            statFlux.innerText = 'STIMULATED';
+            setTimeout(() => {
+                statFlux.innerText = config.mode.toUpperCase();
+            }, 800);
         });
 
-        pulseBtn.addEventListener('click', () => {
-            ripples.push(new SonicRipple(width / 2, height / 2));
-            statMode.innerText = 'RESONATING';
+        stimulateBtn.addEventListener('click', () => {
+            neurons.forEach(n => {
+                if (Math.random() < 0.4) n.activation = 2.5;
+            });
+            statFlux.innerText = 'SURGE ACTIVE';
             setTimeout(() => {
-                statMode.innerText = config.mode.toUpperCase();
+                statFlux.innerText = config.mode.toUpperCase();
             }, 1000);
         });
 
-        let time = 0;
         function animate() {
-            ctx.fillStyle = 'rgba(3, 7, 18, 0.3)';
+            ctx.fillStyle = 'rgba(2, 6, 23, 0.25)';
             ctx.fillRect(0, 0, width, height);
 
-            time += 0.03;
+            statNeurons.innerText = neurons.length;
 
-            if (!isDragging) {
-                rotationY += 0.003;
-            }
+            neurons.forEach(n => n.update());
 
-            statNodes.innerText = crystals.length;
+            // Draw Synapses & Handle Firing Pulses
+            for (let i = 0; i < neurons.length; i++) {
+                for (let j = i + 1; j < neurons.length; j++) {
+                    let n1 = neurons[i];
+                    let n2 = neurons[j];
+                    let dx = n1.x - n2.x;
+                    let dy = n1.y - n2.y;
+                    let dist = Math.sqrt(dx * dx + dy * dy);
 
-            // Update & Draw Crystals
-            crystals.forEach(c => c.update(time));
-
-            // Sort by Z for proper depth rendering
-            crystals.sort((a, b) => b.currentZ - a.currentZ);
-
-            // Connect neighboring nodes in lattice
-            for (let i = 0; i < crystals.length; i++) {
-                for (let j = i + 1; j < crystals.length; j++) {
-                    let dx = crystals[i].baseX - crystals[j].baseX;
-                    let dy = crystals[i].baseY - crystals[j].baseY;
-                    let dz = crystals[i].baseZ - crystals[j].baseZ;
-                    let dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
-
-                    if (dist < 75) {
+                    if (dist < config.threshold) {
                         ctx.beginPath();
-                        ctx.moveTo(crystals[i].projX, crystals[i].projY);
-                        ctx.lineTo(crystals[j].projX, crystals[j].projY);
-                        let alpha = (1 - (dist / 75)) * 0.25 * crystals[i].scale;
-                        let color = config.mode === 'crystal' ? '56, 189, 248' : config.mode === 'plasma' ? '168, 85, 247' : '236, 72, 153';
+                        ctx.moveTo(n1.x, n1.y);
+                        ctx.lineTo(n2.x, n2.y);
+                        let alpha = (1 - (dist / config.threshold)) * 0.22 * Math.max(n1.activation, n2.activation, 0.3);
+                        let color = config.mode === 'synapse' ? '16, 185, 129' : config.mode === 'axon' ? '6, 182, 212' : '244, 63, 94';
                         ctx.strokeStyle = `rgba(${color}, ${alpha})`;
                         ctx.lineWidth = 1;
                         ctx.stroke();
+
+                        // Spontaneous or activated pulse generation
+                        if (Math.random() < 0.001 * config.speed && (n1.activation > 0.8 || n2.activation > 0.8)) {
+                            pulses.push(new Pulse(n1.x, n1.y, n2.x, n2.y));
+                        }
                     }
                 }
             }
 
-            crystals.forEach(c => c.draw());
+            neurons.forEach(n => n.draw());
 
-            // Update & Draw Ripples
-            for (let i = ripples.length - 1; i >= 0; i--) {
-                ripples[i].update();
-                ripples[i].draw();
-                if (ripples[i].alpha <= 0) {
-                    ripples.splice(i, 1);
+            // Update & Draw Pulses
+            for (let i = pulses.length - 1; i >= 0; i--) {
+                pulses[i].update();
+                pulses[i].draw();
+                if (pulses[i].progress >= pulses[i].totalDist) {
+                    pulses.splice(i, 1);
                 }
             }
 
