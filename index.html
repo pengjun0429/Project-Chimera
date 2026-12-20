@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Life Form // 101TH GEN // BIO-PLASMIC ECOSYSTEM</title>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <title>Chrono-Quantum Echo Ecosystem // 102TH GEN</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=JetBrains+Mono:wght@300;500;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #10b981;
-            --secondary: #3b82f6;
-            --accent: #ec4899;
-            --bg-deep: #030712;
-            --glass-bg: rgba(17, 24, 39, 0.75);
-            --glass-border: rgba(16, 185, 129, 0.25);
-            --text-main: #f3f4f6;
-            --text-muted: #9ca3af;
+            --quantum-primary: #00f0ff;
+            --quantum-secondary: #7000ff;
+            --quantum-accent: #ff007f;
+            --bg-base: #02040a;
+            --glass-surface: rgba(10, 15, 30, 0.65);
+            --glass-border: rgba(0, 240, 255, 0.18);
+            --text-main: #f0f4f8;
+            --text-muted: #8892b0;
         }
 
         * {
@@ -25,95 +25,95 @@
         }
 
         body {
-            background-color: var(--bg-deep);
+            background-color: var(--bg-base);
             color: var(--text-main);
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-family: 'Outfit', sans-serif;
             min-height: 100vh;
             overflow: hidden;
             display: flex;
             justify-content: center;
             align-items: center;
-            perspective: 1600px;
+            perspective: 2000px;
         }
 
-        .ambient-mesh {
+        .quantum-mesh {
             position: fixed;
             top: -50%;
             left: -50%;
             width: 200vw;
             height: 200vh;
             z-index: -2;
-            filter: blur(250px);
-            opacity: 0.45;
-            animation: fluidMorph 35s ease-in-out infinite alternate;
-            background: conic-gradient(from 180deg at 50% 50%, var(--primary), var(--secondary), var(--accent), var(--primary));
+            filter: blur(180px);
+            opacity: 0.55;
+            animation: holoShift 25s ease-in-out infinite alternate;
+            background: radial-gradient(circle, var(--quantum-secondary), var(--bg-base)),
+                        conic-gradient(from 0deg at 50% 50%, var(--quantum-primary), var(--quantum-secondary), var(--quantum-accent), var(--quantum-primary));
         }
 
-        @keyframes fluidMorph {
-            0% { transform: scale(1) rotate(0deg) translate(0, 0); border-radius: 40% 60% 60% 40% / 40% 40% 60% 60%; }
-            50% { transform: scale(1.3) rotate(180deg) translate(8%, -6%); border-radius: 60% 40% 40% 60% / 50% 50% 50% 50%; }
-            100% { transform: scale(0.85) rotate(360deg) translate(-6%, 8%); border-radius: 30% 70% 50% 50% / 60% 40% 60% 40%; }
+        @keyframes holoShift {
+            0% { transform: scale(1) rotate(0deg) translate(0, 0); }
+            50% { transform: scale(1.25) rotate(180deg) translate(-5%, 5%); }
+            100% { transform: scale(0.9) rotate(360deg) translate(5%, -5%); }
         }
 
         body::before {
             content: '';
             position: fixed;
             inset: 0;
-            background: radial-gradient(circle at center, transparent 15%, rgba(3, 7, 18, 0.9) 95%),
-                        radial-gradient(circle at 80% 20%, rgba(16, 185, 129, 0.05) 0%, transparent 40%),
-                        radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.05) 0%, transparent 40%);
+            background: linear-gradient(135deg, rgba(2, 4, 10, 0.8), rgba(10, 15, 30, 0.4)),
+                        radial-gradient(circle at 50% 50%, transparent 20%, rgba(2, 4, 10, 0.95) 90%);
             z-index: -1;
             pointer-events: none;
         }
 
         .container {
-            width: 96vw;
-            max-width: 1700px;
-            height: 92vh;
-            background: var(--glass-bg);
-            backdrop-filter: blur(80px);
-            -webkit-backdrop-filter: blur(80px);
+            width: 95vw;
+            max-width: 1650px;
+            height: 90vh;
+            background: var(--glass-surface);
+            backdrop-filter: blur(60px);
+            -webkit-backdrop-filter: blur(60px);
             border: 1px solid var(--glass-border);
-            border-radius: 36px;
-            box-shadow: 0 60px 140px rgba(0, 0, 0, 0.85),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.12),
-                        0 0 50px rgba(16, 185, 129, 0.12);
+            border-radius: 28px;
+            box-shadow: 0 40px 100px rgba(0, 0, 0, 0.9),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.1),
+                        0 0 40px rgba(0, 240, 255, 0.08);
             display: grid;
-            grid-template-columns: 460px 1fr;
+            grid-template-columns: 420px 1fr;
             overflow: hidden;
             position: relative;
         }
 
         .sidebar {
-            padding: 40px;
+            padding: 35px;
             border-right: 1px solid var(--glass-border);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(17, 24, 39, 0.85);
+            background: rgba(6, 10, 20, 0.7);
             z-index: 2;
         }
 
         .gen-badge {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.7rem;
-            letter-spacing: 0.25em;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.65rem;
+            letter-spacing: 0.2em;
             text-transform: uppercase;
-            color: var(--primary);
-            background: rgba(16, 185, 129, 0.1);
-            padding: 6px 16px;
-            border-radius: 30px;
-            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: var(--quantum-primary);
+            background: rgba(0, 240, 255, 0.08);
+            padding: 6px 14px;
+            border-radius: 20px;
+            border: 1px solid rgba(0, 240, 255, 0.3);
             align-self: flex-start;
-            margin-bottom: 14px;
-            box-shadow: 0 0 25px rgba(16, 185, 129, 0.2);
+            margin-bottom: 12px;
+            box-shadow: 0 0 20px rgba(0, 240, 255, 0.15);
         }
 
         .title h1 {
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 1.8rem;
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.6rem;
             font-weight: 700;
-            line-height: 1.2;
+            line-height: 1.25;
             margin-bottom: 10px;
             background: linear-gradient(135deg, #fff, var(--text-muted));
             -webkit-background-clip: text;
@@ -122,9 +122,9 @@
 
         .title p {
             font-size: 0.78rem;
-            color: #d1d5db;
+            color: var(--text-muted);
             margin-bottom: 20px;
-            line-height: 1.6;
+            line-height: 1.5;
         }
 
         .controls-group {
@@ -141,21 +141,21 @@
 
         .control-item label {
             font-size: 0.72rem;
-            font-weight: 600;
+            font-weight: 500;
             color: var(--text-muted);
             display: flex;
             justify-content: space-between;
-            font-family: 'Space Grotesk', sans-serif;
+            font-family: 'JetBrains Mono', monospace;
         }
 
         .control-item label span {
-            color: var(--primary);
+            color: var(--quantum-primary);
         }
 
         input[type="range"] {
             -webkit-appearance: none;
             width: 100%;
-            height: 6px;
+            height: 5px;
             background: rgba(255, 255, 255, 0.08);
             border-radius: 3px;
             outline: none;
@@ -163,17 +163,17 @@
 
         input[type="range"]::-webkit-slider-thumb {
             -webkit-appearance: none;
-            width: 16px;
-            height: 16px;
+            width: 14px;
+            height: 14px;
             border-radius: 50%;
-            background: var(--primary);
+            background: var(--quantum-primary);
             cursor: pointer;
-            box-shadow: 0 0 15px var(--primary);
-            transition: transform 0.2s cubic-bezier(0.1, 0.9, 0.2, 1);
+            box-shadow: 0 0 12px var(--quantum-primary);
+            transition: transform 0.2s ease;
         }
 
         input[type="range"]::-webkit-slider-thumb:hover {
-            transform: scale(1.4);
+            transform: scale(1.3);
         }
 
         .mode-selector {
@@ -187,41 +187,41 @@
             border: 1px solid var(--glass-border);
             color: var(--text-main);
             padding: 10px;
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.7rem;
-            border-radius: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.68rem;
+            border-radius: 10px;
             cursor: pointer;
             transition: all 0.25s ease;
         }
 
         .mode-btn:hover, .mode-btn.active {
-            background: var(--primary);
-            color: #030712;
-            border-color: var(--primary);
-            box-shadow: 0 0 30px rgba(16, 185, 129, 0.5);
+            background: var(--quantum-primary);
+            color: #02040a;
+            border-color: var(--quantum-primary);
+            box-shadow: 0 0 25px rgba(0, 240, 255, 0.4);
             font-weight: 700;
         }
 
         .action-btn {
-            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            background: linear-gradient(135deg, var(--quantum-primary), var(--quantum-secondary));
             border: none;
             color: #fff;
             padding: 14px 20px;
-            font-family: 'Space Grotesk', sans-serif;
+            font-family: 'JetBrains Mono', monospace;
             font-weight: 700;
-            font-size: 0.8rem;
-            border-radius: 14px;
+            font-size: 0.75rem;
+            border-radius: 12px;
             cursor: pointer;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            box-shadow: 0 8px 30px rgba(16, 185, 129, 0.4);
+            box-shadow: 0 6px 25px rgba(0, 240, 255, 0.3);
             text-transform: uppercase;
-            letter-spacing: 0.05em;
+            letter-spacing: 0.08em;
         }
 
         .action-btn:hover {
             transform: translateY(-2px);
-            box-shadow: 0 12px 40px rgba(59, 130, 246, 0.6);
-            filter: brightness(1.15);
+            box-shadow: 0 10px 35px rgba(112, 0, 255, 0.5);
+            filter: brightness(1.2);
         }
 
         .workspace {
@@ -230,7 +230,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(17, 24, 39, 0.4) 0%, rgba(3, 7, 18, 0.95) 100%);
+            background: radial-gradient(circle at center, rgba(6, 10, 20, 0.5) 0%, rgba(2, 4, 10, 0.95) 100%);
         }
 
         canvas {
@@ -243,25 +243,25 @@
 
         .hud-overlay {
             position: absolute;
-            top: 30px;
-            right: 30px;
+            top: 25px;
+            right: 25px;
             display: flex;
             gap: 12px;
             pointer-events: none;
         }
 
         .hud-badge {
-            background: rgba(17, 24, 39, 0.85);
+            background: rgba(6, 10, 20, 0.85);
             border: 1px solid var(--glass-border);
-            padding: 10px 18px;
-            border-radius: 14px;
-            font-family: 'Space Grotesk', sans-serif;
-            font-size: 0.72rem;
+            padding: 8px 16px;
+            border-radius: 12px;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.7rem;
             display: flex;
             flex-direction: column;
-            gap: 3px;
-            backdrop-filter: blur(12px);
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            gap: 2px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
         }
 
         .hud-badge span:first-child {
@@ -271,116 +271,116 @@
         }
 
         .hud-badge span:last-child {
-            color: var(--primary);
+            color: var(--quantum-primary);
             font-weight: 700;
         }
 
         .tooltip {
             position: absolute;
-            bottom: 30px;
-            right: 30px;
+            bottom: 25px;
+            right: 25px;
             color: var(--text-muted);
-            font-size: 0.7rem;
+            font-size: 0.68rem;
             letter-spacing: 0.05em;
             pointer-events: none;
-            background: rgba(17, 24, 39, 0.85);
-            padding: 10px 16px;
-            border-radius: 12px;
+            background: rgba(6, 10, 20, 0.85);
+            padding: 8px 14px;
+            border-radius: 10px;
             border: 1px solid var(--glass-border);
             backdrop-filter: blur(10px);
-            font-family: 'Space Grotesk', sans-serif;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            font-family: 'JetBrains Mono', monospace;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
         }
     </style>
 </head>
 <body>
 
-    <div class="ambient-mesh"></div>
+    <div class="quantum-mesh"></div>
 
     <div class="container">
         <div class="sidebar">
             <div>
-                <div class="gen-badge">101th Gen // Bio-Plasmic Core</div>
+                <div class="gen-badge">102TH GEN // Chrono-Echo Core</div>
                 <div class="title" style="margin-top: 5px;">
-                    <h1>Bio-Plasmic Ecosystem</h1>
-                    <p>An evolving organic life form simulating cellular mitosis, plasmic energy currents, and symbiotic swarm intelligence in real-time fluid dynamics.</p>
+                    <h1>Quantum Echo Nodes</h1>
+                    <p>Simulating multidimensional memory traces, quantum entanglement harmonics, and time-decay wavepackets in real-time space.</p>
                 </div>
             </div>
 
             <div class="controls-group">
                 <div class="control-item">
-                    <label>Colony Population <span id="val-density">60</span></label>
-                    <input type="range" id="slider-density" min="20" max="120" step="10" value="60">
+                    <label>Node Density <span id="val-density">50</span></label>
+                    <input type="range" id="slider-density" min="20" max="100" step="10" value="50">
                 </div>
                 <div class="control-item">
-                    <label>Metabolic Speed <span id="val-speed">1.0x</span></label>
-                    <input type="range" id="slider-speed" min="0.2" max="2.5" step="0.2" value="1.0">
+                    <label>Echo Persistence <span id="val-persistence">0.85</span></label>
+                    <input type="range" id="slider-persistence" min="0.5" max="0.98" step="0.02" value="0.85">
                 </div>
                 <div class="control-item">
-                    <label>Symbiotic Radius <span id="val-threshold">130px</span></label>
-                    <input type="range" id="slider-threshold" min="80" max="220" step="10" value="130">
+                    <label>Entanglement Range <span id="val-radius">150px</span></label>
+                    <input type="range" id="slider-radius" min="80" max="250" step="10" value="150">
                 </div>
                 <div class="control-item">
-                    <label>Ecosystem Mutation Protocol</label>
+                    <label>Harmonic Resonance Protocol</label>
                     <div class="mode-selector">
-                        <button class="mode-btn active" data-mode="organic">Organic</button>
-                        <button class="mode-btn" data-mode="plasmic">Plasmic</button>
-                        <button class="mode-btn" data-mode="stellar">Stellar</button>
+                        <button class="mode-btn active" data-mode="quantum">Quantum</button>
+                        <button class="mode-btn" data-mode="chrono">Chrono</button>
+                        <button class="mode-btn" data-mode="warp">Warp</button>
                     </div>
                 </div>
-                <button class="action-btn" id="stimulate-btn">Trigger Mitotic Bloom</button>
+                <button class="action-btn" id="pulse-btn">Trigger Quantum Collapse</button>
             </div>
 
-            <div style="font-size: 0.65rem; color: var(--text-muted); font-family: 'Space Grotesk', sans-serif; letter-spacing: 0.05em;">
-                MUTATION CORE: 101.0-BIO // ECOSYSTEM STABLE
+            <div style="font-size: 0.62rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.05em;">
+                STATUS: SYNCED // 102.0-QUANTUM
             </div>
         </div>
 
         <div class="workspace">
-            <canvas id="bioCanvas"></canvas>
+            <canvas id="quantumCanvas"></canvas>
             
             <div class="hud-overlay">
                 <div class="hud-badge">
-                    <span>ORGANISMS</span>
+                    <span>ACTIVE NODES</span>
                     <span id="stat-nodes">0</span>
                 </div>
                 <div class="hud-badge">
-                    <span>PROTOCOL</span>
-                    <span id="stat-flux">ORGANIC</span>
+                    <span>HARMONIC</span>
+                    <span id="stat-mode">QUANTUM</span>
                 </div>
             </div>
 
-            <div class="tooltip">Move cursor to guide swarm currents. Click to release spore burst.</div>
+            <div class="tooltip">Hover to distort quantum field. Click to plant resonance singularity.</div>
         </div>
     </div>
 
     <script>
-        const canvas = document.getElementById('bioCanvas');
+        const canvas = document.getElementById('quantumCanvas');
         const ctx = canvas.getContext('2d');
 
         let width, height;
-        let organisms = [];
-        let spores = [];
+        let nodes = [];
+        let ripples = [];
         let mouse = { x: -1000, y: -1000, active: false };
 
         const sliderDensity = document.getElementById('slider-density');
-        const sliderSpeed = document.getElementById('slider-speed');
-        const sliderThreshold = document.getElementById('slider-threshold');
+        const sliderPersistence = document.getElementById('slider-persistence');
+        const sliderRadius = document.getElementById('slider-radius');
         
         const valDensity = document.getElementById('val-density');
-        const valSpeed = document.getElementById('val-speed');
-        const valThreshold = document.getElementById('val-threshold');
+        const valPersistence = document.getElementById('val-persistence');
+        const valRadius = document.getElementById('val-radius');
         
         const statNodes = document.getElementById('stat-nodes');
-        const statFlux = document.getElementById('stat-flux');
-        const stimulateBtn = document.getElementById('stimulate-btn');
+        const statMode = document.getElementById('stat-mode');
+        const pulseBtn = document.getElementById('pulse-btn');
         const modeBtns = document.querySelectorAll('.mode-btn');
 
         let config = {
             density: parseInt(sliderDensity.value),
-            speed: parseFloat(sliderSpeed.value),
-            threshold: parseInt(sliderThreshold.value),
-            mode: 'organic'
+            persistence: parseFloat(sliderPersistence.value),
+            radius: parseInt(sliderRadius.value),
+            mode: 'quantum'
         };
 
         function resize() {
@@ -394,7 +394,7 @@
         window.addEventListener('resize', resize);
         resize();
 
-        class Organism {
+        class QuantumNode {
             constructor() {
                 this.reset();
             }
@@ -402,113 +402,100 @@
             reset() {
                 this.x = Math.random() * width;
                 this.y = Math.random() * height;
-                this.vx = (Math.random() - 0.5) * 1.2;
-                this.vy = (Math.random() - 0.5) * 1.2;
-                this.radius = Math.random() * 4 + 3;
-                this.angle = Math.random() * Math.PI * 2;
-                this.energy = Math.random();
+                this.vx = (Math.random() - 0.5) * 1.5;
+                this.vy = (Math.random() - 0.5) * 1.5;
+                this.baseRadius = Math.random() * 3 + 2;
+                this.phase = Math.random() * Math.PI * 2;
+                this.charge = Math.random();
             }
 
             update() {
-                this.angle += (Math.random() - 0.5) * 0.3;
-                this.vx += Math.cos(this.angle) * 0.1;
-                this.vy += Math.sin(this.angle) * 0.1;
-
-                // Speed clamping
-                let speedMag = Math.hypot(this.vx, this.vy);
-                let maxSpeed = 2.5 * config.speed;
-                if (speedMag > maxSpeed) {
-                    this.vx = (this.vx / speedMag) * maxSpeed;
-                    this.vy = (this.vy / speedMag) * maxSpeed;
-                }
-
-                this.x += this.vx;
-                this.y += this.vy;
+                this.phase += 0.03;
+                this.x += this.vx + Math.sin(this.phase) * 0.4;
+                this.y += this.vy + Math.cos(this.phase) * 0.4;
 
                 if (this.x < 0) this.x = width;
                 if (this.x > width) this.x = 0;
                 if (this.y < 0) this.y = height;
                 if (this.y > height) this.y = 0;
 
-                // Mouse repulsion/attraction flow
                 let dx = mouse.x - this.x;
                 let dy = mouse.y - this.y;
                 let dist = Math.hypot(dx, dy);
-                if (dist < 220 && mouse.active) {
-                    this.vx += (dx / dist) * 0.15;
-                    this.vy += (dy / dist) * 0.15;
+                if (dist < 200 && mouse.active) {
+                    this.vx -= (dx / dist) * 0.2;
+                    this.vy -= (dy / dist) * 0.2;
                 }
 
-                this.energy *= 0.99;
+                let speed = Math.hypot(this.vx, this.vy);
+                if (speed > 2.0) {
+                    this.vx *= 0.95;
+                    this.vy *= 0.95;
+                }
             }
 
             draw() {
                 ctx.beginPath();
-                let pulseRadius = this.radius + Math.sin(Date.now() * 0.005 + this.x) * 1.2 + (this.energy * 4);
-                ctx.arc(this.x, this.y, Math.max(1, pulseRadius), 0, Math.PI * 2);
+                let currentRadius = this.baseRadius + Math.sin(this.phase * 2) * 1.5;
+                ctx.arc(this.x, this.y, Math.max(1, currentRadius), 0, Math.PI * 2);
                 
-                let color = config.mode === 'organic' ? '#10b981' : config.mode === 'plasmic' ? '#3b82f6' : '#ec4899';
+                let color = config.mode === 'quantum' ? '#00f0ff' : config.mode === 'chrono' ? '#7000ff' : '#ff007f';
                 ctx.fillStyle = color;
                 ctx.shadowColor = color;
-                ctx.shadowBlur = 15 * this.energy + 6;
+                ctx.shadowBlur = 12;
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
         }
 
-        class Spore {
-            constructor(startX, startY) {
-                this.x = startX;
-                this.y = startY;
-                this.vx = (Math.random() - 0.5) * 6;
-                this.vy = (Math.random() - 0.5) * 6;
-                this.life = 1.0;
-                this.decay = Math.random() * 0.02 + 0.015;
+        class Ripple {
+            constructor(x, y) {
+                this.x = x;
+                this.y = y;
+                this.currentRadius = 5;
+                this.maxRadius = Math.random() * 80 + 100;
+                this.alpha = 1.0;
             }
 
             update() {
-                this.x += this.vx;
-                this.y += this.vy;
-                this.vx *= 0.95;
-                this.vy *= 0.95;
-                this.life -= this.decay;
+                this.currentRadius += 3.5;
+                this.alpha -= 0.02;
             }
 
             draw() {
+                if (this.alpha <= 0) return;
                 ctx.beginPath();
-                ctx.arc(this.x, this.y, this.life * 3, 0, Math.PI * 2);
-                let color = config.mode === 'organic' ? '16, 185, 129' : config.mode === 'plasmic' ? '59, 130, 246' : '236, 72, 153';
-                ctx.fillStyle = `rgba(${color}, ${this.life})`;
-                ctx.shadowColor = `rgb(${color})`;
-                ctx.shadowBlur = 10;
-                ctx.fill();
-                ctx.shadowBlur = 0;
+                ctx.arc(this.x, this.y, this.currentRadius, 0, Math.PI * 2);
+                let color = config.mode === 'quantum' ? '0, 240, 255' : config.mode === 'chrono' ? '112, 0, 255' : '255, 0, 127';
+                ctx.strokeStyle = `rgba(${color}, ${this.alpha})`;
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
             }
         }
 
-        function generateEcosystem() {
-            organisms = [];
+        function initNodes() {
+            nodes = [];
             for (let i = 0; i < config.density; i++) {
-                organisms.push(new Organism());
+                nodes.push(new QuantumNode());
             }
         }
 
-        generateEcosystem();
+        initNodes();
 
         sliderDensity.addEventListener('input', (e) => {
             config.density = parseInt(e.target.value);
             valDensity.innerText = config.density;
-            generateEcosystem();
+            initNodes();
         });
 
-        sliderSpeed.addEventListener('input', (e) => {
-            config.speed = parseFloat(e.target.value);
-            valSpeed.innerText = config.speed.toFixed(1) + 'x';
+        sliderPersistence.addEventListener('input', (e) => {
+            config.persistence = parseFloat(e.target.value);
+            valPersistence.innerText = config.persistence;
         });
 
-        sliderThreshold.addEventListener('input', (e) => {
-            config.threshold = parseInt(e.target.value);
-            valThreshold.innerText = config.threshold + 'px';
+        sliderRadius.addEventListener('input', (e) => {
+            config.radius = parseInt(e.target.value);
+            valRadius.innerText = config.radius + 'px';
         });
 
         modeBtns.forEach(btn => {
@@ -516,7 +503,7 @@
                 modeBtns.forEach(b => b.classList.remove('active'));
                 btn.classList.add('active');
                 config.mode = btn.getAttribute('data-mode');
-                statFlux.innerText = config.mode.toUpperCase();
+                statMode.innerText = config.mode.toUpperCase();
             });
         });
 
@@ -538,69 +525,63 @@
             let cx = e.clientX - rect.left;
             let cy = e.clientY - rect.top;
 
-            for(let i = 0; i < 20; i++) {
-                spores.push(new Spore(cx, cy));
-            }
+            ripples.push(new Ripple(cx, cy));
 
-            organisms.forEach(o => {
-                let d = Math.hypot(o.x - cx, o.y - cy);
-                if (d < 160) {
-                    o.energy = 2.5;
-                    o.vx += (o.x - cx) * 0.05;
-                    o.vy += (o.y - cy) * 0.05;
+            nodes.forEach(n => {
+                let d = Math.hypot(n.x - cx, n.y - cy);
+                if (d < 180) {
+                    n.vx += (Math.random() - 0.5) * 6;
+                    n.vy += (Math.random() - 0.5) * 6;
                 }
             });
         });
 
-        stimulateBtn.addEventListener('click', () => {
-            organisms.forEach(o => {
-                o.energy = 3.0;
-                o.vx = (Math.random() - 0.5) * 8;
-                o.vy = (Math.random() - 0.5) * 8;
+        pulseBtn.addEventListener('click', () => {
+            nodes.forEach(n => {
+                n.vx = (Math.random() - 0.5) * 8;
+                n.vy = (Math.random() - 0.5) * 8;
             });
-            for(let i = 0; i < 40; i++) {
-                spores.push(new Spore(width/2, height/2));
-            }
-            statFlux.innerText = 'BLOOMING';
+            ripples.push(new Ripple(width / 2, height / 2));
+            statMode.innerText = 'COLLAPSING';
             setTimeout(() => {
-                statFlux.innerText = config.mode.toUpperCase();
-            }, 1200);
+                statMode.innerText = config.mode.toUpperCase();
+            }, 1000);
         });
 
         function animate() {
-            ctx.fillStyle = 'rgba(3, 7, 18, 0.3)';
+            ctx.fillStyle = `rgba(2, 4, 10, ${1 - config.persistence})`;
             ctx.fillRect(0, 0, width, height);
 
-            statNodes.innerText = organisms.length;
+            statNodes.innerText = nodes.length;
 
-            organisms.forEach(o => o.update());
+            nodes.forEach(n => n.update());
 
-            for (let i = 0; i < organisms.length; i++) {
-                for (let j = i + 1; j < organisms.length; j++) {
-                    let o1 = organisms[i];
-                    let o2 = organisms[j];
-                    let dist = Math.hypot(o1.x - o2.x, o1.y - o2.y);
+            for (let i = 0; i < nodes.length; i++) {
+                for (let j = i + 1; j < nodes.length; j++) {
+                    let n1 = nodes[i];
+                    let n2 = nodes[j];
+                    let dist = Math.hypot(n1.x - n2.x, n1.y - n2.y);
 
-                    if (dist < config.threshold) {
+                    if (dist < config.radius) {
                         ctx.beginPath();
-                        ctx.moveTo(o1.x, o1.y);
-                        ctx.lineTo(o2.x, o2.y);
-                        let alpha = (1 - (dist / config.threshold)) * 0.35 * Math.max(o1.energy, o2.energy, 0.3);
-                        let color = config.mode === 'organic' ? '16, 185, 129' : config.mode === 'plasmic' ? '59, 130, 246' : '236, 72, 153';
+                        ctx.moveTo(n1.x, n1.y);
+                        ctx.lineTo(n2.x, n2.y);
+                        let alpha = (1 - (dist / config.radius)) * 0.4;
+                        let color = config.mode === 'quantum' ? '0, 240, 255' : config.mode === 'chrono' ? '112, 0, 255' : '255, 0, 127';
                         ctx.strokeStyle = `rgba(${color}, ${alpha})`;
-                        ctx.lineWidth = 1.2;
+                        ctx.lineWidth = 1;
                         ctx.stroke();
                     }
                 }
             }
 
-            organisms.forEach(o => o.draw());
+            nodes.forEach(n => n.draw());
 
-            for (let i = spores.length - 1; i >= 0; i--) {
-                spores[i].update();
-                spores[i].draw();
-                if (spores[i].life <= 0) {
-                    spores.splice(i, 1);
+            for (let i = ripples.length - 1; i >= 0; i--) {
+                ripples[i].update();
+                ripples[i].draw();
+                if (ripples[i].alpha <= 0) {
+                    ripples.splice(i, 1);
                 }
             }
 
