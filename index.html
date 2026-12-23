@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bio-Synthetic Synapse Matrix // 104TH GEN</title>
+    <title>Chrono-Bio Synapse Genesis // 105TH GEN</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -11,9 +11,10 @@
             --bio-purple: #9d00ff;
             --bio-pink: #ff007a;
             --bio-gold: #ffd700;
-            --bg-deep: #030305;
-            --glass-panel: rgba(10, 10, 18, 0.75);
-            --glass-border: rgba(0, 255, 204, 0.2);
+            --bio-blue: #00bfff;
+            --bg-deep: #020205;
+            --glass-panel: rgba(12, 12, 22, 0.7);
+            --glass-border: rgba(0, 255, 204, 0.25);
             --text-main: #f8fafc;
             --text-dim: #94a3b8;
         }
@@ -34,62 +35,69 @@
             display: flex;
             justify-content: center;
             align-items: center;
+            perspective: 1200px;
         }
 
         .liquid-bg {
             position: fixed;
-            inset: -50px;
+            inset: -80px;
             z-index: -2;
-            filter: blur(120px);
-            opacity: 0.5;
+            filter: blur(140px);
+            opacity: 0.55;
             background: 
-                radial-gradient(circle at 10% 20%, var(--bio-purple) 0%, transparent 45%),
-                radial-gradient(circle at 90% 80%, var(--bio-teal) 0%, transparent 45%),
-                radial-gradient(circle at 50% 50%, var(--bio-pink) 0%, transparent 55%),
-                radial-gradient(circle at 70% 20%, var(--bio-gold) 0%, transparent 40%);
-            animation: fluidMorph 22s ease infinite alternate;
+                radial-gradient(circle at 15% 15%, var(--bio-purple) 0%, transparent 50%),
+                radial-gradient(circle at 85% 85%, var(--bio-teal) 0%, transparent 50%),
+                radial-gradient(circle at 50% 30%, var(--bio-pink) 0%, transparent 60%),
+                radial-gradient(circle at 80% 20%, var(--bio-blue) 0%, transparent 45%),
+                radial-gradient(circle at 20% 80%, var(--bio-gold) 0%, transparent 40%);
+            animation: fluidMorph 25s ease infinite alternate;
         }
 
         @keyframes fluidMorph {
-            0% { transform: scale(1) rotate(0deg) translate(0, 0); }
-            33% { transform: scale(1.12) rotate(120deg) translate(-4%, 4%); }
-            66% { transform: scale(0.92) rotate(240deg) translate(3%, -3%); }
-            100% { transform: scale(1.05) rotate(360deg) translate(-2%, -2%); }
+            0% { transform: scale(1) rotate(0deg) translate(0, 0) skew(0deg); }
+            33% { transform: scale(1.15) rotate(100deg) translate(-5%, 5%) skew(2deg); }
+            66% { transform: scale(0.9) rotate(220deg) translate(4%, -4%) skew(-2deg); }
+            100% { transform: scale(1.08) rotate(360deg) translate(-3%, -2%) skew(0deg); }
         }
 
         body::after {
             content: '';
             position: fixed;
             inset: 0;
-            background: radial-gradient(circle at center, transparent 10%, rgba(3, 3, 5, 0.9) 95%);
+            background: radial-gradient(circle at center, transparent 20%, rgba(2, 2, 5, 0.92) 90%),
+                        linear-gradient(rgba(18, 16, 32, 0.05) 50%, rgba(0, 0, 0, 0.2) 50%);
+            background-size: 100% 4px;
             z-index: -1;
             pointer-events: none;
         }
 
         .matrix-container {
             width: 98vw;
-            max-width: 1750px;
+            max-width: 1780px;
             height: 94vh;
             background: var(--glass-panel);
-            backdrop-filter: blur(50px);
-            -webkit-backdrop-filter: blur(50px);
+            backdrop-filter: blur(60px);
+            -webkit-backdrop-filter: blur(60px);
             border: 1px solid var(--glass-border);
-            border-radius: 36px;
-            box-shadow: 0 40px 120px rgba(0, 0, 0, 0.85),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.15);
+            border-radius: 32px;
+            box-shadow: 0 50px 140px rgba(0, 0, 0, 0.9),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.2),
+                        0 0 40px rgba(0, 255, 204, 0.05);
             display: grid;
-            grid-template-columns: 420px 1fr;
+            grid-template-columns: 440px 1fr;
             overflow: hidden;
             position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.1s ease-out;
         }
 
         .control-panel {
-            padding: 30px;
+            padding: 28px;
             border-right: 1px solid var(--glass-border);
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(6, 6, 12, 0.65);
+            background: rgba(8, 8, 16, 0.7);
             z-index: 2;
             overflow-y: auto;
         }
@@ -107,17 +115,17 @@
             font-size: 0.68rem;
             letter-spacing: 0.25em;
             color: var(--bio-teal);
-            background: rgba(0, 255, 204, 0.1);
+            background: rgba(0, 255, 204, 0.12);
             padding: 6px 14px;
             border-radius: 20px;
-            border: 1px solid rgba(0, 255, 204, 0.3);
+            border: 1px solid rgba(0, 255, 204, 0.35);
             align-self: flex-start;
-            margin-bottom: 16px;
-            box-shadow: 0 0 15px rgba(0, 255, 204, 0.15);
+            margin-bottom: 14px;
+            box-shadow: 0 0 20px rgba(0, 255, 204, 0.2);
         }
 
         .header-section h1 {
-            font-size: 1.5rem;
+            font-size: 1.45rem;
             font-weight: 800;
             line-height: 1.2;
             margin-bottom: 8px;
@@ -127,34 +135,39 @@
         }
 
         .header-section p {
-            font-size: 0.78rem;
+            font-size: 0.75rem;
             color: var(--text-dim);
             line-height: 1.5;
-            margin-bottom: 20px;
+            margin-bottom: 16px;
         }
 
-        .sliders-stack {
+        .panels-stack {
             display: flex;
             flex-direction: column;
-            gap: 14px;
+            gap: 12px;
         }
 
-        .slider-box {
+        .control-group {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 12px 14px;
+            border-radius: 14px;
             display: flex;
             flex-direction: column;
-            gap: 6px;
+            gap: 8px;
         }
 
-        .slider-box label {
-            font-size: 0.72rem;
+        .control-group label {
+            font-size: 0.7rem;
             font-family: 'Space Mono', monospace;
             color: var(--text-dim);
             display: flex;
             justify-content: space-between;
         }
 
-        .slider-box label span {
+        .control-group label span {
             color: var(--bio-teal);
+            font-weight: 700;
         }
 
         input[type="range"] {
@@ -178,16 +191,15 @@
         }
 
         input[type="range"]::-webkit-slider-thumb:hover {
-            transform: scale(1.5);
+            transform: scale(1.6);
             background: var(--bio-gold);
-            box-shadow: 0 0 18px var(--bio-gold);
+            box-shadow: 0 0 20px var(--bio-gold);
         }
 
         .matrix-options {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
             gap: 6px;
-            margin-top: 4px;
         }
 
         .toggle-btn {
@@ -196,7 +208,7 @@
             color: var(--text-main);
             padding: 8px 4px;
             font-family: 'Space Mono', monospace;
-            font-size: 0.62rem;
+            font-size: 0.6rem;
             border-radius: 8px;
             cursor: pointer;
             transition: all 0.2s ease;
@@ -215,17 +227,17 @@
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 8px;
-            margin-top: 10px;
+            margin-top: 6px;
         }
 
         .action-trigger {
             background: linear-gradient(135deg, var(--bio-teal), var(--bio-purple));
             border: none;
             color: #030305;
-            padding: 12px;
+            padding: 10px;
             font-family: 'Space Mono', monospace;
             font-weight: 700;
-            font-size: 0.7rem;
+            font-size: 0.65rem;
             border-radius: 10px;
             cursor: pointer;
             transition: all 0.3s;
@@ -259,7 +271,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(10, 10, 18, 0.4) 0%, rgba(3, 3, 5, 0.95) 100%);
+            background: radial-gradient(circle at center, rgba(12, 12, 24, 0.5) 0%, rgba(2, 2, 5, 0.98) 100%);
         }
 
         canvas {
@@ -281,21 +293,22 @@
         }
 
         .stat-card {
-            background: rgba(8, 8, 15, 0.85);
+            background: rgba(10, 10, 20, 0.85);
             border: 1px solid var(--glass-border);
             padding: 8px 14px;
             border-radius: 10px;
             font-family: 'Space Mono', monospace;
-            font-size: 0.68rem;
+            font-size: 0.65rem;
             display: flex;
             flex-direction: column;
             gap: 2px;
-            backdrop-filter: blur(10px);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
         }
 
         .stat-card span:first-child {
             color: var(--text-dim);
-            font-size: 0.55rem;
+            font-size: 0.52rem;
             letter-spacing: 0.1em;
         }
 
@@ -304,61 +317,64 @@
             font-weight: 700;
         }
 
-        .audio-wave-box {
+        .dna-ribbon-box {
             position: absolute;
             bottom: 24px;
             left: 24px;
-            background: rgba(8, 8, 15, 0.85);
+            background: rgba(10, 10, 20, 0.85);
             border: 1px solid var(--glass-border);
             padding: 12px 18px;
             border-radius: 12px;
-            backdrop-filter: blur(10px);
+            backdrop-filter: blur(12px);
             display: flex;
             align-items: center;
             gap: 14px;
             z-index: 5;
             font-family: 'Space Mono', monospace;
-            font-size: 0.68rem;
+            font-size: 0.65rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
         }
 
-        .wave-bars {
+        .helix-dots {
             display: flex;
-            align-items: flex-end;
-            gap: 3px;
-            height: 20px;
+            align-items: center;
+            gap: 4px;
+            height: 16px;
         }
 
-        .wave-bar {
-            width: 3px;
+        .helix-dot {
+            width: 4px;
+            height: 4px;
             background: var(--bio-teal);
-            border-radius: 2px;
-            animation: waveAnim 1s ease-in-out infinite alternate;
+            border-radius: 50%;
+            animation: helixAnim 1.2s ease-in-out infinite alternate;
         }
 
-        .wave-bar:nth-child(2) { animation-delay: 0.2s; background: var(--bio-purple); }
-        .wave-bar:nth-child(3) { animation-delay: 0.4s; background: var(--bio-pink); }
-        .wave-bar:nth-child(4) { animation-delay: 0.1s; background: var(--bio-gold); }
-        .wave-bar:nth-child(5) { animation-delay: 0.3s; background: var(--bio-teal); }
+        .helix-dot:nth-child(2) { animation-delay: 0.2s; background: var(--bio-blue); }
+        .helix-dot:nth-child(3) { animation-delay: 0.4s; background: var(--bio-purple); }
+        .helix-dot:nth-child(4) { animation-delay: 0.6s; background: var(--bio-pink); }
+        .helix-dot:nth-child(5) { animation-delay: 0.8s; background: var(--bio-gold); }
 
-        @keyframes waveAnim {
-            0% { height: 4px; }
-            100% { height: 20px; }
+        @keyframes helixAnim {
+            0% { transform: translateY(-6px) scale(0.8); opacity: 0.3; }
+            100% { transform: translateY(6px) scale(1.3); opacity: 1; box-shadow: 0 0 10px currentColor; }
         }
 
         .interaction-hint {
             position: absolute;
             bottom: 24px;
             right: 24px;
-            background: rgba(8, 8, 15, 0.85);
+            background: rgba(10, 10, 20, 0.85);
             border: 1px solid var(--glass-border);
             padding: 8px 14px;
             border-radius: 10px;
             font-family: 'Space Mono', monospace;
-            font-size: 0.65rem;
+            font-size: 0.62rem;
             color: var(--text-dim);
-            backdrop-filter: blur(10px);
+            backdrop-filter: blur(12px);
             pointer-events: none;
             z-index: 5;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
         }
     </style>
 </head>
@@ -366,49 +382,49 @@
 
     <div class="liquid-bg"></div>
 
-    <div class="matrix-container">
+    <div class="matrix-container" id="matrixContainer">
         <div class="control-panel">
             <div>
-                <div class="evolution-tag">104TH GEN // Synaptic Quantum Matrix</div>
+                <div class="evolution-tag">105TH GEN // Chrono-Synaptic Bio-Core</div>
                 <div class="header-section">
-                    <h1>Bio-Synthetic Matrix</h1>
-                    <p>Advanced quantum-biological simulation tracking micro-organism swarming, pheromone trails, and multi-node crystallization networks.</p>
+                    <h1>Chrono-Bio Synapse Genesis</h1>
+                    <p>Advanced chronometric organic matrix simulating self-replicating crystalline mycelium, temporal distortion fields, and bio-electric resonance.</p>
                 </div>
             </div>
 
-            <div class="sliders-stack">
-                <div class="slider-box">
-                    <label>Organism Population <span id="val-pop">80</span></label>
-                    <input type="range" id="slider-pop" min="30" max="200" step="10" value="80">
+            <div class="panels-stack">
+                <div class="control-group">
+                    <label>Organic Spore Density <span id="val-pop">120</span></label>
+                    <input type="range" id="slider-pop" min="40" max="300" step="10" value="120">
                 </div>
-                <div class="slider-box">
-                    <label>Synapse Connection Range <span id="val-range">130px</span></label>
-                    <input type="range" id="slider-range" min="50" max="250" step="10" value="130">
+                <div class="control-group">
+                    <label>Synaptic Entanglement Range <span id="val-range">140px</span></label>
+                    <input type="range" id="slider-range" min="60" max="280" step="10" value="140">
                 </div>
-                <div class="slider-box">
-                    <label>Swarm Cohesion Speed <span id="val-speed">Normal</span></label>
-                    <input type="range" id="slider-speed" min="1" max="4" step="1" value="2">
+                <div class="control-group">
+                    <label>Chrono Flow Speed <span id="val-speed">Equilibrium</span></label>
+                    <input type="range" id="slider-speed" min="1" max="5" step="1" value="2">
                 </div>
-                <div class="slider-box">
-                    <label>Environment Gravity Well <span id="val-gravity">Off</span></label>
-                    <input type="range" id="slider-gravity" min="0" max="2" step="1" value="0">
+                <div class="control-group">
+                    <label>Temporal Distortion Field <span id="val-distortion">None</span></label>
+                    <input type="range" id="slider-distortion" min="0" max="2" step="1" value="0">
                 </div>
-                <div class="slider-box">
-                    <label>Matrix Visual Protocol</label>
+                <div class="control-group">
+                    <label>Matrix Genesis Protocol</label>
                     <div class="matrix-options">
-                        <button class="toggle-btn active" data-protocol="neural">Neural</button>
-                        <button class="toggle-btn" data-protocol="quantum">Quantum</button>
-                        <button class="toggle-btn" data-protocol="biomass">Biomass</button>
+                        <button class="toggle-btn active" data-protocol="crystal">Crystal</button>
+                        <button class="toggle-btn" data-protocol="plasma">Plasma</button>
+                        <button class="toggle-btn" data-protocol="organic">Organic</button>
                     </div>
                 </div>
                 <div class="action-triggers">
-                    <button class="action-trigger" id="inject-btn">Inject Catalyst</button>
-                    <button class="action-trigger secondary" id="purge-btn">Purge & Reset</button>
+                    <button class="action-trigger" id="pulse-btn">Emit Chrono-Pulse</button>
+                    <button class="action-trigger secondary" id="mutate-btn">Mutate DNA</button>
                 </div>
             </div>
 
-            <div style="font-size: 0.6rem; color: var(--text-dim); font-family: 'Space Mono', monospace; letter-spacing: 0.05em; margin-top: 20px;">
-                STATUS: QUANTUM-SYNC // AUTONOMOUS HIVE
+            <div style="font-size: 0.58rem; color: var(--text-dim); font-family: 'Space Mono', monospace; letter-spacing: 0.05em; margin-top: 14px;">
+                STATUS: CHRONO-SYNC // AUTONOMOUS EVOLUTION
             </div>
         </div>
 
@@ -417,66 +433,67 @@
             
             <div class="hud-stats">
                 <div class="stat-card">
-                    <span>ACTIVE NODES</span>
+                    <span>ACTIVE SPORES</span>
                     <span id="stat-cells">0</span>
                 </div>
                 <div class="stat-card">
-                    <span>HIVE SYNC</span>
-                    <span id="stat-sync">99.8%</span>
+                    <span>ENTANGLEMENT</span>
+                    <span id="stat-sync">99.9%</span>
                 </div>
             </div>
 
-            <div class="audio-wave-box">
-                <div class="wave-bars">
-                    <div class="wave-bar"></div>
-                    <div class="wave-bar"></div>
-                    <div class="wave-bar"></div>
-                    <div class="wave-bar"></div>
-                    <div class="wave-bar"></div>
+            <div class="dna-ribbon-box">
+                <div class="helix-dots">
+                    <div class="helix-dot"></div>
+                    <div class="helix-dot"></div>
+                    <div class="helix-dot"></div>
+                    <div class="helix-dot"></div>
+                    <div class="helix-dot"></div>
                 </div>
-                <span id="audio-status">HIVE RESONANCE ACTIVE</span>
+                <span id="audio-status">CHRONO-DNA SEQUENCE STABLE</span>
             </div>
 
-            <div class="interaction-hint">Click & Drag to spawn quantum spores. Right-click to repel nodes.</div>
+            <div class="interaction-hint">Drag to plant spores. Double-click to trigger chrono-shockwave.</div>
         </div>
     </div>
 
     <script>
         const canvas = document.getElementById('matrixCanvas');
         const ctx = canvas.getContext('2d');
+        const container = document.getElementById('matrixContainer');
 
         let width, height;
-        let organisms = [];
-        let ripples = [];
-        let pheromones = [];
-        let mouse = { x: -1000, y: -1000, active: false, down: false, rightDown: false };
+        let spores = [];
+        let shockwaves = [];
+        let energyTendrils = [];
+        let mouse = { x: -1000, y: -1000, active: false, down: false };
 
         const sliderPop = document.getElementById('slider-pop');
         const sliderRange = document.getElementById('slider-range');
         const sliderSpeed = document.getElementById('slider-speed');
-        const sliderGravity = document.getElementById('slider-gravity');
+        const sliderDistortion = document.getElementById('slider-distortion');
         
         const valPop = document.getElementById('val-pop');
         const valRange = document.getElementById('val-range');
         const valSpeed = document.getElementById('val-speed');
-        const valGravity = document.getElementById('val-gravity');
+        const valDistortion = document.getElementById('val-distortion');
         
         const statCells = document.getElementById('stat-cells');
         const statSync = document.getElementById('stat-sync');
-        const injectBtn = document.getElementById('inject-btn');
-        const purgeBtn = document.getElementById('purge-btn');
+        const pulseBtn = document.getElementById('pulse-btn');
+        const mutateBtn = document.getElementById('mutate-btn');
         const toggleBtns = document.querySelectorAll('.toggle-btn');
 
         let config = {
             population: parseInt(sliderPop.value),
             range: parseInt(sliderRange.value),
             speed: parseInt(sliderSpeed.value),
-            gravity: parseInt(sliderGravity.value),
-            protocol: 'neural'
+            distortion: parseInt(sliderDistortion.value),
+            protocol: 'crystal'
         };
 
-        const speedLabels = ['', 'Sluggish', 'Normal', 'Agile', 'Hyper'];
-        const gravityLabels = ['Off', 'Center Pull', 'Vortex'];
+        const speedLabels = ['', 'Stasis', 'Equilibrium', 'Accelerated', 'Hyper-Flux', 'Singularity'];
+        const distortionLabels = ['None', 'Gravimetric Sink', 'Temporal Vortex'];
 
         function resize() {
             width = canvas.parentElement.clientWidth;
@@ -489,44 +506,56 @@
         window.addEventListener('resize', resize);
         resize();
 
-        class Organism {
+        // 3D Parallax tilt effect on container
+        document.addEventListener('mousemove', (e) => {
+            let xAxis = (window.innerWidth / 2 - e.clientX) / 80;
+            let yAxis = (window.innerHeight / 2 - e.clientY) / 80;
+            container.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
+        });
+
+        class Spore {
             constructor(x, y) {
                 this.x = x || Math.random() * width;
                 this.y = y || Math.random() * height;
                 this.vx = (Math.random() - 0.5) * 2;
                 this.vy = (Math.random() - 0.5) * 2;
-                this.size = Math.random() * 3.5 + 1.5;
+                this.radius = Math.random() * 3 + 1.5;
+                this.baseColor = this.getRandomColor();
                 this.angle = Math.random() * Math.PI * 2;
-                this.energy = Math.random();
+                this.pulseRate = Math.random() * 0.05 + 0.02;
                 this.age = 0;
+            }
+
+            getRandomColor() {
+                const colors = ['#00ffcc', '#9d00ff', '#ff007a', '#ffd700', '#00bfff'];
+                return colors[Math.floor(Math.random() * colors.length)];
             }
 
             update() {
                 this.age++;
-                let speedMultiplier = config.speed * 0.6;
-                this.angle += (Math.random() - 0.5) * 0.3 * config.speed;
-                this.vx += Math.cos(this.angle) * 0.2 * speedMultiplier;
-                this.vy += Math.sin(this.angle) * 0.2 * speedMultiplier;
+                let speedFactor = config.speed * 0.5;
+                this.angle += (Math.random() - 0.5) * 0.2 * config.speed;
+                this.vx += Math.cos(this.angle) * 0.15 * speedFactor;
+                this.vy += Math.sin(this.angle) * 0.15 * speedFactor;
 
-                // Gravity Well mechanics
-                if (config.gravity === 1) {
+                // Distortion Field Mechanics
+                if (config.distortion === 1) {
                     let dx = width / 2 - this.x;
                     let dy = height / 2 - this.y;
                     let dist = Math.hypot(dx, dy);
-                    if (dist > 10) {
-                        this.vx += (dx / dist) * 0.05;
-                        this.vy += (dy / dist) * 0.05;
+                    if (dist > 15) {
+                        this.vx += (dx / dist) * 0.08;
+                        this.vy += (dy / dist) * 0.08;
                     }
-                } else if (config.gravity === 2) {
+                } else if (config.distortion === 2) {
                     let dx = width / 2 - this.x;
                     let dy = height / 2 - this.y;
-                    this.vx += -dy * 0.0005;
-                    this.vy += dx * 0.0005;
+                    this.vx += -dy * 0.0008;
+                    this.vy += dx * 0.0008;
                 }
 
-                this.vx *= 0.92;
-                this.vy *= 0.92;
-
+                this.vx *= 0.93;
+                this.vy *= 0.93;
                 this.x += this.vx;
                 this.y += this.vy;
 
@@ -535,87 +564,83 @@
                 if (this.y < 0) this.y = height;
                 if (this.y > height) this.y = 0;
 
-                // Mouse interaction
+                // Mouse interaction (Repel/Attract)
                 let dx = mouse.x - this.x;
                 let dy = mouse.y - this.y;
                 let dist = Math.hypot(dx, dy);
-                if (dist < 200 && mouse.active) {
-                    let force = (200 - dist) / 200;
-                    if (mouse.rightDown) {
-                        this.vx -= (dx / dist) * force * 1.2;
-                        this.vy -= (dy / dist) * force * 1.2;
-                    } else {
-                        this.vx += (dx / dist) * force * 0.6;
-                        this.vy += (dy / dist) * force * 0.6;
-                    }
+                if (dist < 180 && mouse.active) {
+                    let force = (180 - dist) / 180;
+                    this.vx -= (dx / dist) * force * 0.8;
+                    this.vy -= (dy / dist) * force * 0.8;
                 }
             }
 
             draw() {
                 ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                let color = '#00ffcc';
-                if (config.protocol === 'quantum') color = '#9d00ff';
-                if (config.protocol === 'biomass') color = '#ff007a';
-                if (this.energy > 0.85) color = '#ffd700';
+                let currentRadius = this.radius + Math.sin(this.age * this.pulseRate) * 0.8;
+                ctx.arc(this.x, this.y, Math.max(0.5, currentRadius), 0, Math.PI * 2);
+                
+                let color = this.baseColor;
+                if (config.protocol === 'plasma') color = '#00ffcc';
+                if (config.protocol === 'organic') color = '#ff007a';
 
                 ctx.fillStyle = color;
                 ctx.shadowColor = color;
-                ctx.shadowBlur = 12;
+                ctx.shadowBlur = 14;
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
         }
 
-        class Ripple {
+        class Shockwave {
             constructor(x, y) {
                 this.x = x;
                 this.y = y;
                 this.r = 10;
-                this.maxR = Math.random() * 120 + 90;
+                this.maxR = Math.random() * 150 + 100;
                 this.alpha = 1.0;
             }
-
             update() {
-                this.r += 3.5;
+                this.r += 4;
                 this.alpha -= 0.02;
             }
-
             draw() {
                 if (this.alpha <= 0) return;
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
-                let strokeColor = config.protocol === 'quantum' ? '157, 0, 255' : (config.protocol === 'biomass' ? '255, 0, 122' : '0, 255, 204');
-                ctx.strokeStyle = `rgba(${strokeColor}, ${this.alpha})`;
-                ctx.lineWidth = 1.5;
+                ctx.strokeStyle = `rgba(0, 255, 204, ${this.alpha})`;
+                ctx.lineWidth = 1.8;
                 ctx.stroke();
             }
         }
 
-        class Pheromone {
-            constructor(x, y) {
-                this.x = x;
-                this.y = y;
-                this.size = Math.random() * 6 + 4;
-                this.alpha = 0.8;
+        class EnergyTendril {
+            constructor(x1, y1, x2, y2, color) {
+                this.x1 = x1;
+                this.y1 = y1;
+                this.x2 = x2;
+                this.y2 = y2;
+                this.color = color;
+                this.alpha = 1.0;
             }
             update() {
-                this.size += 0.5;
-                this.alpha -= 0.015;
+                this.alpha -= 0.05;
             }
             draw() {
                 if (this.alpha <= 0) return;
                 ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fillStyle = `rgba(255, 215, 0, ${this.alpha * 0.4})`;
-                ctx.fill();
+                ctx.moveTo(this.x1, this.y1);
+                ctx.lineTo(this.x2, this.y2);
+                ctx.strokeStyle = `rgba(157, 0, 255, ${this.alpha * 0.6})`;
+                ctx.lineWidth = 1.2;
+                ctx.stroke();
             }
         }
 
         function initMatrix() {
-            organisms = [];
+            spores = [];
             for (let i = 0; i < config.population; i++) {
-                organisms.push(new Organism());
+                spores.push(new Spore());
             }
         }
 
@@ -624,8 +649,8 @@
         sliderPop.addEventListener('input', (e) => {
             config.population = parseInt(e.target.value);
             valPop.innerText = config.population;
-            while(organisms.length < config.population) organisms.push(new Organism());
-            while(organisms.length > config.population) organisms.pop();
+            while(spores.length < config.population) spores.push(new Spore());
+            while(spores.length > config.population) spores.pop();
         });
 
         sliderRange.addEventListener('input', (e) => {
@@ -638,9 +663,9 @@
             valSpeed.innerText = speedLabels[config.speed];
         });
 
-        sliderGravity.addEventListener('input', (e) => {
-            config.gravity = parseInt(e.target.value);
-            valGravity.innerText = gravityLabels[config.gravity];
+        sliderDistortion.addEventListener('input', (e) => {
+            config.distortion = parseInt(e.target.value);
+            valDistortion.innerText = distortionLabels[config.distortion];
         });
 
         toggleBtns.forEach(btn => {
@@ -657,14 +682,11 @@
             mouse.y = e.clientY - rect.top;
             mouse.active = true;
 
-            if (mouse.down && Math.random() < 0.4) {
-                organisms.push(new Organism(mouse.x, mouse.y));
-                if (organisms.length > 250) organisms.shift();
-                valPop.innerText = organisms.length;
-                sliderPop.value = organisms.length;
-            }
-            if (mouse.rightDown && Math.random() < 0.5) {
-                pheromones.push(new Pheromone(mouse.x, mouse.y));
+            if (mouse.down && Math.random() < 0.5) {
+                spores.push(new Spore(mouse.x, mouse.y));
+                if (spores.length > 350) spores.shift();
+                valPop.innerText = spores.length;
+                sliderPop.value = spores.length;
             }
         });
 
@@ -672,75 +694,79 @@
             const rect = canvas.getBoundingClientRect();
             let x = e.clientX - rect.left;
             let y = e.clientY - rect.top;
-            if (e.button === 2) {
-                mouse.rightDown = true;
-                pheromones.push(new Pheromone(x, y));
-            } else {
-                mouse.down = true;
-                ripples.push(new Ripple(x, y));
-            }
+            mouse.down = true;
+            shockwaves.push(new Shockwave(x, y));
         });
 
-        window.addEventListener('mouseup', (e) => {
-            if (e.button === 2) mouse.rightDown = false;
+        window.addEventListener('mouseup', () => {
             mouse.down = false;
         });
 
-        canvas.addEventListener('contextmenu', (e) => e.preventDefault());
+        canvas.addEventListener('dblclick', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            let x = e.clientX - rect.left;
+            let y = e.clientY - rect.top;
+            shockwaves.push(new Shockwave(x, y));
+            shockwaves.push(new Shockwave(x, y));
+            for(let i=0; i<8; i++) {
+                let angle = (Math.PI * 2 / 8) * i;
+                let tx = x + Math.cos(angle) * 60;
+                let ty = y + Math.sin(angle) * 60;
+                energyTendrils.push(new EnergyTendril(x, y, tx, ty));
+            }
+        });
 
         canvas.addEventListener('mouseleave', () => {
             mouse.active = false;
             mouse.down = false;
-            mouse.rightDown = false;
             mouse.x = -1000;
             mouse.y = -1000;
         });
 
-        injectBtn.addEventListener('click', () => {
-            for(let i=0; i<20; i++) {
-                organisms.push(new Organism(width / 2 + (Math.random()-0.5)*150, height / 2 + (Math.random()-0.5)*150));
-            }
-            ripples.push(new Ripple(width / 2, height / 2));
-            valPop.innerText = organisms.length;
-            sliderPop.value = organisms.length;
+        pulseBtn.addEventListener('click', () => {
+            shockwaves.push(new Shockwave(width / 2, height / 2));
+            spores.forEach(s => {
+                s.vx += (Math.random() - 0.5) * 8;
+                s.vy += (Math.random() - 0.5) * 8;
+            });
             statSync.innerText = '100%';
-            setTimeout(() => { statSync.innerText = '99.8%'; }, 1200);
-        });
-
-        purgeBtn.addEventListener('click', () => {
-            organisms = [];
-            ripples = [];
-            pheromones = [];
-            initMatrix();
-            statSync.innerText = 'REBOOT';
             setTimeout(() => { statSync.innerText = '99.9%'; }, 1000);
         });
 
+        mutateBtn.addEventListener('click', () => {
+            spores.forEach(s => {
+                s.baseColor = s.getRandomColor();
+                s.radius = Math.random() * 4 + 1;
+            });
+            statSync.innerText = 'MUTATED';
+            setTimeout(() => { statSync.innerText = '99.8%'; }, 1200);
+        });
+
         function animate() {
-            ctx.fillStyle = 'rgba(3, 3, 5, 0.25)';
+            ctx.fillStyle = 'rgba(2, 2, 5, 0.25)';
             ctx.fillRect(0, 0, width, height);
 
-            statCells.innerText = organisms.length;
+            statCells.innerText = spores.length;
 
-            organisms.forEach(org => org.update());
-            pheromones.forEach(p => p.update());
-            ripples.forEach(r => r.update());
+            spores.forEach(s => s.update());
+            shockwaves.forEach(sw => sw.update());
+            energyTendrils.forEach(et => et.update());
 
-            // Draw synapses & connections
-            for (let i = 0; i < organisms.length; i++) {
-                for (let j = i + 1; j < organisms.length; j++) {
-                    let o1 = organisms[i];
-                    let o2 = organisms[j];
-                    let dist = Math.hypot(o1.x - o2.x, o1.y - o2.y);
+            // Synaptic Entanglement Networks
+            for (let i = 0; i < spores.length; i++) {
+                for (let j = i + 1; j < spores.length; j++) {
+                    let s1 = spores[i];
+                    let s2 = spores[j];
+                    let dist = Math.hypot(s1.x - s2.x, s1.y - s2.y);
 
                     if (dist < config.range) {
                         ctx.beginPath();
-                        ctx.moveTo(o1.x, o1.y);
-                        ctx.lineTo(o2.x, o2.y);
-                        let alpha = (1 - (dist / config.range)) * 0.4;
+                        ctx.moveTo(s1.x, s1.y);
+                        ctx.lineTo(s2.x, s2.y);
+                        let alpha = (1 - (dist / config.range)) * 0.45;
                         let rgb = '0, 255, 204';
-                        if (config.protocol === 'quantum') rgb = '157, 0, 255';
-                        if (config.protocol === 'biomass') rgb = '255, 0, 122';
+                        if (config.protocol === 'plasma') rgb = '0, 191, 255';
+                        if (config.protocol === 'organic') rgb = '255, 0, 122';
                         ctx.strokeStyle = `rgba(${rgb}, ${alpha})`;
                         ctx.lineWidth = 1.1;
                         ctx.stroke();
@@ -748,16 +774,16 @@
                 }
             }
 
-            pheromones.forEach(p => p.draw());
-            organisms.forEach(org => org.draw());
+            energyTendrils.forEach(et => et.draw());
+            spores.forEach(s => s.draw());
 
-            for (let i = ripples.length - 1; i >= 0; i--) {
-                ripples[i].draw();
-                if (ripples[i].alpha <= 0) ripples.splice(i, 1);
+            for (let i = shockwaves.length - 1; i >= 0; i--) {
+                shockwaves[i].draw();
+                if (shockwaves[i].alpha <= 0) shockwaves.splice(i, 1);
             }
 
-            for (let i = pheromones.length - 1; i >= 0; i--) {
-                if (pheromones[i].alpha <= 0) pheromones.splice(i, 1);
+            for (let i = energyTendrils.length - 1; i >= 0; i--) {
+                if (energyTendrils[i].alpha <= 0) energyTendrils.splice(i, 1);
             }
 
             requestAnimationFrame(animate);
