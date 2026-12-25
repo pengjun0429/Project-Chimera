@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chrono-Bio Synapse Genesis // 106TH GEN</title>
+    <title>Chrono-Bio Synapse Genesis // 107TH GEN</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -12,9 +12,9 @@
             --bio-pink: #ff007a;
             --bio-gold: #ffd700;
             --bio-blue: #00bfff;
-            --bg-deep: #030308;
-            --glass-panel: rgba(10, 10, 20, 0.75);
-            --glass-border: rgba(0, 255, 204, 0.3);
+            --bg-deep: #020205;
+            --glass-panel: rgba(8, 8, 16, 0.85);
+            --glass-border: rgba(0, 255, 204, 0.25);
             --text-main: #f8fafc;
             --text-dim: #94a3b8;
         }
@@ -35,57 +35,57 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            perspective: 1400px;
+            perspective: 1600px;
         }
 
-        /* 2026 Neo-Liquid Aurora Background */
+        /* 2026 Neo-Liquid Bio-Aurora Background with dynamic chromatic aberration */
         .liquid-bg {
             position: fixed;
-            inset: -120px;
+            inset: -150px;
             z-index: -2;
-            filter: blur(160px);
-            opacity: 0.65;
+            filter: blur(180px);
+            opacity: 0.7;
             background: 
-                radial-gradient(circle at 20% 20%, var(--bio-purple) 0%, transparent 50%),
-                radial-gradient(circle at 80% 80%, var(--bio-teal) 0%, transparent 50%),
-                radial-gradient(circle at 50% 20%, var(--bio-pink) 0%, transparent 60%),
-                radial-gradient(circle at 90% 30%, var(--bio-blue) 0%, transparent 45%),
-                radial-gradient(circle at 10% 90%, var(--bio-gold) 0%, transparent 40%);
-            animation: fluidMorph 20s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
+                radial-gradient(circle at 15% 25%, var(--bio-purple) 0%, transparent 50%),
+                radial-gradient(circle at 85% 75%, var(--bio-teal) 0%, transparent 50%),
+                radial-gradient(circle at 50% 10%, var(--bio-pink) 0%, transparent 55%),
+                radial-gradient(circle at 80% 20%, var(--bio-blue) 0%, transparent 45%),
+                radial-gradient(circle at 20% 85%, var(--bio-gold) 0%, transparent 40%);
+            animation: fluidMorph 25s cubic-bezier(0.4, 0, 0.2, 1) infinite alternate;
         }
 
         @keyframes fluidMorph {
-            0% { transform: scale(1) rotate(0deg) translate(0, 0) skew(0deg); }
-            33% { transform: scale(1.2) rotate(120deg) translate(-4%, 6%) skew(3deg); }
-            66% { transform: scale(0.9) rotate(240deg) translate(5%, -5%) skew(-3deg); }
-            100% { transform: scale(1.1) rotate(360deg) translate(-3%, -2%) skew(0deg); }
+            0% { transform: scale(1) rotate(0deg) translate(0, 0) skew(0deg); filter: hue-rotate(0deg) blur(180px); }
+            33% { transform: scale(1.25) rotate(100deg) translate(-5%, 5%) skew(4deg); filter: hue-rotate(60deg) blur(200px); }
+            66% { transform: scale(0.95) rotate(220deg) translate(4%, -4%) skew(-4deg); filter: hue-rotate(180deg) blur(160px); }
+            100% { transform: scale(1.15) rotate(360deg) translate(-2%, -3%) skew(0deg); filter: hue-rotate(360deg) blur(180px); }
         }
 
         body::after {
             content: '';
             position: fixed;
             inset: 0;
-            background: radial-gradient(circle at center, transparent 10%, rgba(3, 3, 8, 0.95) 90%),
-                        linear-gradient(rgba(255, 255, 255, 0.02) 50%, rgba(0, 0, 0, 0.15) 50%);
-            background-size: 100% 3px;
+            background: radial-gradient(circle at center, transparent 15%, rgba(2, 2, 5, 0.95) 95%),
+                        linear-gradient(rgba(255, 255, 255, 0.015) 50%, rgba(0, 0, 0, 0.2) 50%);
+            background-size: 100% 4px;
             z-index: -1;
             pointer-events: none;
         }
 
         .matrix-container {
             width: 98vw;
-            max-width: 1800px;
-            height: 94vh;
+            max-width: 1850px;
+            height: 95vh;
             background: var(--glass-panel);
-            backdrop-filter: blur(80px);
-            -webkit-backdrop-filter: blur(80px);
+            backdrop-filter: blur(100px);
+            -webkit-backdrop-filter: blur(100px);
             border: 1px solid var(--glass-border);
-            border-radius: 36px;
-            box-shadow: 0 60px 160px rgba(0, 0, 0, 0.95),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.25),
-                        0 0 50px rgba(0, 255, 204, 0.08);
+            border-radius: 40px;
+            box-shadow: 0 70px 180px rgba(0, 0, 0, 0.98),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+                        0 0 70px rgba(0, 255, 204, 0.08);
             display: grid;
-            grid-template-columns: 460px 1fr;
+            grid-template-columns: 480px 1fr;
             overflow: hidden;
             position: relative;
             transform-style: preserve-3d;
@@ -98,7 +98,7 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(6, 6, 14, 0.75);
+            background: rgba(5, 5, 12, 0.85);
             z-index: 2;
             overflow-y: auto;
         }
@@ -272,7 +272,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(10, 10, 22, 0.6) 0%, rgba(3, 3, 8, 0.98) 100%);
+            background: radial-gradient(circle at center, rgba(10, 10, 22, 0.5) 0%, rgba(2, 2, 5, 0.98) 100%);
         }
 
         canvas {
@@ -386,21 +386,21 @@
     <div class="matrix-container" id="matrixContainer">
         <div class="control-panel">
             <div>
-                <div class="evolution-tag">106TH GEN // Chrono-Synaptic Bio-Core</div>
+                <div class="evolution-tag">107TH GEN // Chrono-Synaptic Bio-Core 2.5</div>
                 <div class="header-section">
                     <h1>Chrono-Bio Synapse Genesis</h1>
-                    <p>Advanced chronometric organic matrix simulating self-replicating crystalline mycelium, temporal distortion fields, and bio-electric resonance.</p>
+                    <p>Advanced chronometric organic matrix simulating self-replicating crystalline mycelium, multi-vector particle friction, and quantum entanglement harmonics.</p>
                 </div>
             </div>
 
             <div class="panels-stack">
                 <div class="control-group">
-                    <label>Organic Spore Density <span id="val-pop">120</span></label>
-                    <input type="range" id="slider-pop" min="40" max="300" step="10" value="120">
+                    <label>Organic Spore Density <span id="val-pop">140</span></label>
+                    <input type="range" id="slider-pop" min="40" max="320" step="10" value="140">
                 </div>
                 <div class="control-group">
-                    <label>Synaptic Entanglement Range <span id="val-range">140px</span></label>
-                    <input type="range" id="slider-range" min="60" max="280" step="10" value="140">
+                    <label>Synaptic Entanglement Range <span id="val-range">150px</span></label>
+                    <input type="range" id="slider-range" min="60" max="300" step="10" value="150">
                 </div>
                 <div class="control-group">
                     <label>Chrono Flow Speed <span id="val-speed">Equilibrium</span></label>
@@ -410,10 +410,14 @@
                     <label>Temporal Distortion Field <span id="val-distortion">None</span></label>
                     <input type="range" id="slider-distortion" min="0" max="2" step="1" value="0">
                 </div>
-                <!-- 2.5 世代突變新增的互動控制元件：量子阻尼與光子相位 -->
                 <div class="control-group">
-                    <label>Quantum Damping Coeff <span id="val-damping">0.93</span></label>
-                    <input type="range" id="slider-damping" min="0.80" max="0.99" step="0.01" value="0.93">
+                    <label>Quantum Damping Coeff <span id="val-damping">0.94</span></label>
+                    <input type="range" id="slider-damping" min="0.80" max="0.99" step="0.01" value="0.94">
+                </div>
+                <!-- 107TH GEN 全新突變控制元件：粒子發射頻率與晶格畸變係數 -->
+                <div class="control-group">
+                    <label>Harmonic Resonance Frequency <span id="val-resonance">432 Hz</span></label>
+                    <input type="range" id="slider-resonance" min="108" max="963" step="9" value="432">
                 </div>
                 <div class="control-group">
                     <label>Matrix Genesis Protocol</label>
@@ -430,7 +434,7 @@
             </div>
 
             <div style="font-size: 0.58rem; color: var(--text-dim); font-family: 'Space Mono', monospace; letter-spacing: 0.05em; margin-top: 14px;">
-                STATUS: CHRONO-SYNC // 106TH AUTONOMOUS EVOLUTION
+                STATUS: CHRONO-SYNC // 107TH AUTONOMOUS EVOLUTION
             </div>
         </div>
 
@@ -444,7 +448,7 @@
                 </div>
                 <div class="stat-card">
                     <span>ENTANGLEMENT</span>
-                    <span id="stat-sync">99.9%</span>
+                    <span id="stat-sync">107.0%</span>
                 </div>
             </div>
 
@@ -456,10 +460,10 @@
                     <div class="helix-dot"></div>
                     <div class="helix-dot"></div>
                 </div>
-                <span id="audio-status">CHRONO-DNA SEQUENCE 106 STABLE</span>
+                <span id="audio-status">CHRONO-DNA SEQUENCE 107 STABLE</span>
             </div>
 
-            <div class="interaction-hint">Drag to plant spores. Double-click to trigger chrono-shockwave.</div>
+            <div class="interaction-hint">Drag to plant spores. Double-click to trigger harmonic chrono-shockwave.</div>
         </div>
     </div>
 
@@ -479,12 +483,14 @@
         const sliderSpeed = document.getElementById('slider-speed');
         const sliderDistortion = document.getElementById('slider-distortion');
         const sliderDamping = document.getElementById('slider-damping');
+        const sliderResonance = document.getElementById('slider-resonance');
         
         const valPop = document.getElementById('val-pop');
         const valRange = document.getElementById('val-range');
         const valSpeed = document.getElementById('val-speed');
         const valDistortion = document.getElementById('val-distortion');
         const valDamping = document.getElementById('val-damping');
+        const valResonance = document.getElementById('val-resonance');
         
         const statCells = document.getElementById('stat-cells');
         const statSync = document.getElementById('stat-sync');
@@ -498,6 +504,7 @@
             speed: parseInt(sliderSpeed.value),
             distortion: parseInt(sliderDistortion.value),
             damping: parseFloat(sliderDamping.value),
+            resonance: parseInt(sliderResonance.value),
             protocol: 'crystal'
         };
 
@@ -516,8 +523,8 @@
         resize();
 
         document.addEventListener('mousemove', (e) => {
-            let xAxis = (window.innerWidth / 2 - e.clientX) / 80;
-            let yAxis = (window.innerHeight / 2 - e.clientY) / 80;
+            let xAxis = (window.innerWidth / 2 - e.clientX) / 70;
+            let yAxis = (window.innerHeight / 2 - e.clientY) / 70;
             container.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
         });
 
@@ -527,10 +534,10 @@
                 this.y = y || Math.random() * height;
                 this.vx = (Math.random() - 0.5) * 2;
                 this.vy = (Math.random() - 0.5) * 2;
-                this.radius = Math.random() * 3 + 1.5;
+                this.radius = Math.random() * 3.5 + 1.2;
                 this.baseColor = this.getRandomColor();
                 this.angle = Math.random() * Math.PI * 2;
-                this.pulseRate = Math.random() * 0.05 + 0.02;
+                this.pulseRate = (Math.random() * 0.05 + 0.02) * (config.resonance / 432);
                 this.age = 0;
             }
 
@@ -542,26 +549,25 @@
             update() {
                 this.age++;
                 let speedFactor = config.speed * 0.5;
-                this.angle += (Math.random() - 0.5) * 0.2 * config.speed;
-                this.vx += Math.cos(this.angle) * 0.15 * speedFactor;
-                this.vy += Math.sin(this.angle) * 0.15 * speedFactor;
+                this.angle += (Math.random() - 0.5) * 0.2 * config.speed * (config.resonance / 432);
+                this.vx += Math.cos(this.angle) * 0.18 * speedFactor;
+                this.vy += Math.sin(this.angle) * 0.18 * speedFactor;
 
                 if (config.distortion === 1) {
                     let dx = width / 2 - this.x;
                     let dy = height / 2 - this.y;
                     let dist = Math.hypot(dx, dy);
                     if (dist > 15) {
-                        this.vx += (dx / dist) * 0.08;
-                        this.vy += (dy / dist) * 0.08;
+                        this.vx += (dx / dist) * 0.1;
+                        this.vy += (dy / dist) * 0.1;
                     }
                 } else if (config.distortion === 2) {
                     let dx = width / 2 - this.x;
                     let dy = height / 2 - this.y;
-                    this.vx += -dy * 0.0008;
-                    this.vy += dx * 0.0008;
+                    this.vx += -dy * 0.001;
+                    this.vy += dx * 0.001;
                 }
 
-                // 使用使用者動態調整的量子阻尼係數
                 this.vx *= config.damping;
                 this.vy *= config.damping;
                 this.x += this.vx;
@@ -575,16 +581,16 @@
                 let dx = mouse.x - this.x;
                 let dy = mouse.y - this.y;
                 let dist = Math.hypot(dx, dy);
-                if (dist < 180 && mouse.active) {
-                    let force = (180 - dist) / 180;
-                    this.vx -= (dx / dist) * force * 0.8;
-                    this.vy -= (dy / dist) * force * 0.8;
+                if (dist < 200 && mouse.active) {
+                    let force = (200 - dist) / 200;
+                    this.vx -= (dx / dist) * force * 1.0;
+                    this.vy -= (dy / dist) * force * 1.0;
                 }
             }
 
             draw() {
                 ctx.beginPath();
-                let currentRadius = this.radius + Math.sin(this.age * this.pulseRate) * 0.8;
+                let currentRadius = this.radius + Math.sin(this.age * this.pulseRate) * 1.0;
                 ctx.arc(this.x, this.y, Math.max(0.5, currentRadius), 0, Math.PI * 2);
                 
                 let color = this.baseColor;
@@ -593,7 +599,7 @@
 
                 ctx.fillStyle = color;
                 ctx.shadowColor = color;
-                ctx.shadowBlur = 16;
+                ctx.shadowBlur = 18;
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
@@ -604,19 +610,19 @@
                 this.x = x;
                 this.y = y;
                 this.r = 10;
-                this.maxR = Math.random() * 150 + 100;
+                this.maxR = Math.random() * 180 + 120;
                 this.alpha = 1.0;
             }
             update() {
-                this.r += 5;
-                this.alpha -= 0.02;
+                this.r += 6;
+                this.alpha -= 0.022;
             }
             draw() {
                 if (this.alpha <= 0) return;
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
                 ctx.strokeStyle = `rgba(0, 255, 204, ${this.alpha})`;
-                ctx.lineWidth = 2.0;
+                ctx.lineWidth = 2.2;
                 ctx.stroke();
             }
         }
@@ -631,15 +637,15 @@
                 this.alpha = 1.0;
             }
             update() {
-                this.alpha -= 0.05;
+                this.alpha -= 0.045;
             }
             draw() {
                 if (this.alpha <= 0) return;
                 ctx.beginPath();
                 ctx.moveTo(this.x1, this.y1);
                 ctx.lineTo(this.x2, this.y2);
-                ctx.strokeStyle = `rgba(157, 0, 255, ${this.alpha * 0.7})`;
-                ctx.lineWidth = 1.5;
+                ctx.strokeStyle = `rgba(157, 0, 255, ${this.alpha * 0.8})`;
+                ctx.lineWidth = 1.8;
                 ctx.stroke();
             }
         }
@@ -680,6 +686,11 @@
             valDamping.innerText = config.damping;
         });
 
+        sliderResonance.addEventListener('input', (e) => {
+            config.resonance = parseInt(e.target.value);
+            valResonance.innerText = config.resonance + ' Hz';
+        });
+
         toggleBtns.forEach(btn => {
             btn.addEventListener('click', () => {
                 toggleBtns.forEach(b => b.classList.remove('active'));
@@ -694,9 +705,9 @@
             mouse.y = e.clientY - rect.top;
             mouse.active = true;
 
-            if (mouse.down && Math.random() < 0.5) {
+            if (mouse.down && Math.random() < 0.6) {
                 spores.push(new Spore(mouse.x, mouse.y));
-                if (spores.length > 350) spores.shift();
+                if (spores.length > 380) spores.shift();
                 valPop.innerText = spores.length;
                 sliderPop.value = spores.length;
             }
@@ -720,10 +731,10 @@
             let y = e.clientY - rect.top;
             shockwaves.push(new Shockwave(x, y));
             shockwaves.push(new Shockwave(x, y));
-            for(let i=0; i<10; i++) {
-                let angle = (Math.PI * 2 / 10) * i;
-                let tx = x + Math.cos(angle) * 75;
-                let ty = y + Math.sin(angle) * 75;
+            for(let i=0; i<12; i++) {
+                let angle = (Math.PI * 2 / 12) * i;
+                let tx = x + Math.cos(angle) * 90;
+                let ty = y + Math.sin(angle) * 90;
                 energyTendrils.push(new EnergyTendril(x, y, tx, ty));
             }
         });
@@ -738,24 +749,24 @@
         pulseBtn.addEventListener('click', () => {
             shockwaves.push(new Shockwave(width / 2, height / 2));
             spores.forEach(s => {
-                s.vx += (Math.random() - 0.5) * 10;
-                s.vy += (Math.random() - 0.5) * 10;
+                s.vx += (Math.random() - 0.5) * 12;
+                s.vy += (Math.random() - 0.5) * 12;
             });
-            statSync.innerText = '106%';
-            setTimeout(() => { statSync.innerText = '99.9%'; }, 1000);
+            statSync.innerText = '107.5%';
+            setTimeout(() => { statSync.innerText = '107.0%'; }, 1000);
         });
 
         mutateBtn.addEventListener('click', () => {
             spores.forEach(s => {
                 s.baseColor = s.getRandomColor();
-                s.radius = Math.random() * 4.5 + 1;
+                s.radius = Math.random() * 5 + 1;
             });
-            statSync.innerText = '106-MUTATED';
-            setTimeout(() => { statSync.innerText = '99.8%'; }, 1200);
+            statSync.innerText = '107-MUTATED';
+            setTimeout(() => { statSync.innerText = '107.2%'; }, 1200);
         });
 
         function animate() {
-            ctx.fillStyle = 'rgba(3, 3, 8, 0.22)';
+            ctx.fillStyle = 'rgba(2, 2, 5, 0.2)';
             ctx.fillRect(0, 0, width, height);
 
             statCells.innerText = spores.length;
@@ -774,12 +785,12 @@
                         ctx.beginPath();
                         ctx.moveTo(s1.x, s1.y);
                         ctx.lineTo(s2.x, s2.y);
-                        let alpha = (1 - (dist / config.range)) * 0.5;
+                        let alpha = (1 - (dist / config.range)) * 0.55;
                         let rgb = '0, 255, 204';
                         if (config.protocol === 'plasma') rgb = '0, 191, 255';
                         if (config.protocol === 'organic') rgb = '255, 0, 122';
                         ctx.strokeStyle = `rgba(${rgb}, ${alpha})`;
-                        ctx.lineWidth = 1.2;
+                        ctx.lineWidth = 1.3;
                         ctx.stroke();
                     }
                 }
