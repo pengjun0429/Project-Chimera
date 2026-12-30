@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bio-Synaptic Quantum Neural Fabric // 110TH GEN</title>
+    <title>Bio-Synaptic Quantum Neural Fabric // 111TH GEN</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -13,7 +13,7 @@
             --bio-gold: #ffaa00;
             --bio-blue: #0088ff;
             --bg-deep: #020205;
-            --glass-panel: rgba(12, 12, 26, 0.7);
+            --glass-panel: rgba(12, 12, 26, 0.75);
             --glass-border: rgba(255, 255, 255, 0.08);
             --text-main: #f8fafc;
             --text-dim: #64748b;
@@ -44,21 +44,21 @@
             inset: -300px;
             z-index: -2;
             filter: blur(160px);
-            opacity: 0.7;
+            opacity: 0.75;
             background: 
-                radial-gradient(circle at 15% 15%, var(--bio-blue) 0%, transparent 50%),
-                radial-gradient(circle at 85% 85%, var(--bio-purple) 0%, transparent 50%),
-                radial-gradient(circle at 50% 30%, var(--bio-teal) 0%, transparent 45%),
-                radial-gradient(circle at 80% 20%, var(--bio-pink) 0%, transparent 40%),
-                radial-gradient(circle at 20% 80%, var(--bio-gold) 0%, transparent 40%);
-            animation: metaMorph 30s ease infinite alternate;
+                radial-gradient(circle at 10% 20%, var(--bio-pink) 0%, transparent 50%),
+                radial-gradient(circle at 90% 80%, var(--bio-teal) 0%, transparent 50%),
+                radial-gradient(circle at 50% 50%, var(--bio-purple) 0%, transparent 45%),
+                radial-gradient(circle at 80% 10%, var(--bio-blue) 0%, transparent 40%),
+                radial-gradient(circle at 20% 90%, var(--bio-gold) 0%, transparent 40%);
+            animation: metaMorph 25s ease infinite alternate;
         }
 
         @keyframes metaMorph {
             0% { transform: scale(1) rotate(0deg) translate(0, 0); filter: hue-rotate(0deg) blur(160px); }
-            33% { transform: scale(1.25) rotate(120deg) translate(5%, -8%); filter: hue-rotate(120deg) blur(180px); }
-            66% { transform: scale(0.9) rotate(240deg) translate(-6%, 5%); filter: hue-rotate(240deg) blur(140px); }
-            100% { transform: scale(1.15) rotate(360deg) translate(8%, 6%); filter: hue-rotate(360deg) blur(160px); }
+            33% { transform: scale(1.3) rotate(100deg) translate(-8%, 5%); filter: hue-rotate(90deg) blur(190px); }
+            66% { transform: scale(0.85) rotate(200deg) translate(6%, -6%); filter: hue-rotate(180deg) blur(130px); }
+            100% { transform: scale(1.2) rotate(360deg) translate(-5%, -5%); filter: hue-rotate(360deg) blur(160px); }
         }
 
         /* Ultra-Fine Holographic Grain */
@@ -66,7 +66,7 @@
             content: '';
             position: fixed;
             inset: 0;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.035'/%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
             z-index: -1;
             pointer-events: none;
         }
@@ -76,19 +76,19 @@
             max-width: 1750px;
             height: 92vh;
             background: var(--glass-panel);
-            backdrop-filter: blur(90px);
-            -webkit-backdrop-filter: blur(90px);
+            backdrop-filter: blur(100px);
+            -webkit-backdrop-filter: blur(100px);
             border: 1px solid var(--glass-border);
             border-radius: 36px;
             box-shadow: 0 50px 140px rgba(0, 0, 0, 0.95),
-                        inset 0 1px 0 rgba(255, 255, 255, 0.18),
-                        0 0 60px rgba(0, 255, 204, 0.05);
+                        inset 0 1px 0 rgba(255, 255, 255, 0.15),
+                        0 0 60px rgba(176, 0, 255, 0.08);
             display: grid;
             grid-template-columns: 460px 1fr;
             overflow: hidden;
             position: relative;
             transform-style: preserve-3d;
-            transition: transform 0.15s cubic-bezier(0.2, 0, 0, 1);
+            transition: transform 0.1s cubic-bezier(0.2, 0, 0, 1);
         }
 
         .control-panel {
@@ -97,7 +97,7 @@
             display: flex;
             flex-direction: column;
             justify-content: space-between;
-            background: rgba(3, 3, 10, 0.7);
+            background: rgba(4, 4, 14, 0.8);
             z-index: 2;
             overflow-y: auto;
         }
@@ -114,14 +114,14 @@
             font-family: 'Space Mono', monospace;
             font-size: 0.65rem;
             letter-spacing: 0.25em;
-            color: var(--bio-teal);
-            background: rgba(0, 255, 204, 0.08);
+            color: var(--bio-pink);
+            background: rgba(255, 0, 85, 0.08);
             padding: 6px 12px;
             border-radius: 20px;
-            border: 1px solid rgba(0, 255, 204, 0.25);
+            border: 1px solid rgba(255, 0, 85, 0.25);
             align-self: flex-start;
             margin-bottom: 14px;
-            box-shadow: 0 0 20px rgba(0, 255, 204, 0.15);
+            box-shadow: 0 0 20px rgba(255, 0, 85, 0.15);
         }
 
         .header-section h1 {
@@ -148,7 +148,7 @@
         }
 
         .control-group {
-            background: rgba(255, 255, 255, 0.018);
+            background: rgba(255, 255, 255, 0.015);
             border: 1px solid rgba(255, 255, 255, 0.05);
             padding: 12px 14px;
             border-radius: 14px;
@@ -166,7 +166,7 @@
         }
 
         .control-group label span {
-            color: var(--bio-teal);
+            color: var(--bio-pink);
             font-weight: 700;
         }
 
@@ -184,16 +184,16 @@
             width: 13px;
             height: 13px;
             border-radius: 50%;
-            background: var(--bio-teal);
+            background: var(--bio-pink);
             cursor: pointer;
-            box-shadow: 0 0 12px var(--bio-teal);
+            box-shadow: 0 0 12px var(--bio-pink);
             transition: transform 0.2s, background 0.2s;
         }
 
         input[type="range"]::-webkit-slider-thumb:hover {
             transform: scale(1.6);
-            background: var(--bio-gold);
-            box-shadow: 0 0 18px var(--bio-gold);
+            background: var(--bio-teal);
+            box-shadow: 0 0 18px var(--bio-teal);
         }
 
         .matrix-options {
@@ -216,11 +216,11 @@
         }
 
         .toggle-btn:hover, .toggle-btn.active {
-            background: var(--bio-teal);
-            color: #010103;
-            border-color: var(--bio-teal);
+            background: var(--bio-pink);
+            color: #fff;
+            border-color: var(--bio-pink);
             font-weight: 700;
-            box-shadow: 0 0 14px rgba(0, 255, 204, 0.35);
+            box-shadow: 0 0 14px rgba(255, 0, 85, 0.4);
         }
 
         .action-triggers {
@@ -231,9 +231,9 @@
         }
 
         .action-trigger {
-            background: linear-gradient(135deg, var(--bio-teal), var(--bio-blue));
+            background: linear-gradient(135deg, var(--bio-pink), var(--bio-purple));
             border: none;
-            color: #010103;
+            color: #fff;
             padding: 10px;
             font-family: 'Space Mono', monospace;
             font-weight: 700;
@@ -241,7 +241,7 @@
             border-radius: 9px;
             cursor: pointer;
             transition: all 0.25s;
-            box-shadow: 0 4px 15px rgba(0, 255, 204, 0.2);
+            box-shadow: 0 4px 15px rgba(255, 0, 85, 0.25);
             text-transform: uppercase;
             letter-spacing: 0.05em;
         }
@@ -256,13 +256,13 @@
         .action-trigger:hover {
             transform: translateY(-2px);
             filter: brightness(1.15);
-            box-shadow: 0 6px 20px rgba(0, 136, 255, 0.35);
+            box-shadow: 0 6px 20px rgba(176, 0, 255, 0.4);
         }
 
         .action-trigger.secondary:hover {
             background: rgba(255, 255, 255, 0.08);
-            border-color: var(--bio-pink);
-            box-shadow: 0 0 15px rgba(255, 0, 85, 0.25);
+            border-color: var(--bio-teal);
+            box-shadow: 0 0 15px rgba(0, 255, 204, 0.25);
         }
 
         .canvas-area {
@@ -271,7 +271,7 @@
             justify-content: center;
             align-items: center;
             overflow: hidden;
-            background: radial-gradient(circle at center, rgba(10, 10, 24, 0.5) 0%, rgba(2, 2, 5, 0.98) 100%);
+            background: radial-gradient(circle at center, rgba(16, 10, 30, 0.5) 0%, rgba(2, 2, 5, 0.98) 100%);
         }
 
         canvas {
@@ -293,7 +293,7 @@
         }
 
         .stat-card {
-            background: rgba(6, 6, 16, 0.85);
+            background: rgba(8, 6, 20, 0.85);
             border: 1px solid var(--glass-border);
             padding: 8px 14px;
             border-radius: 10px;
@@ -313,7 +313,7 @@
         }
 
         .stat-card span:last-child {
-            color: var(--bio-teal);
+            color: var(--bio-pink);
             font-weight: 700;
         }
 
@@ -321,7 +321,7 @@
             position: absolute;
             bottom: 24px;
             left: 24px;
-            background: rgba(6, 6, 16, 0.85);
+            background: rgba(8, 6, 20, 0.85);
             border: 1px solid var(--glass-border);
             padding: 12px 18px;
             border-radius: 12px;
@@ -345,14 +345,14 @@
         .helix-dot {
             width: 3.5px;
             height: 3.5px;
-            background: var(--bio-teal);
+            background: var(--bio-pink);
             border-radius: 50%;
             animation: helixAnim 1.2s ease-in-out infinite alternate;
         }
 
-        .helix-dot:nth-child(2) { animation-delay: 0.25s; background: var(--bio-blue); }
-        .helix-dot:nth-child(3) { animation-delay: 0.5s; background: var(--bio-purple); }
-        .helix-dot:nth-child(4) { animation-delay: 0.75s; background: var(--bio-pink); }
+        .helix-dot:nth-child(2) { animation-delay: 0.25s; background: var(--bio-purple); }
+        .helix-dot:nth-child(3) { animation-delay: 0.5s; background: var(--bio-teal); }
+        .helix-dot:nth-child(4) { animation-delay: 0.75s; background: var(--bio-blue); }
         .helix-dot:nth-child(5) { animation-delay: 1.0s; background: var(--bio-gold); }
 
         @keyframes helixAnim {
@@ -364,7 +364,7 @@
             position: absolute;
             bottom: 24px;
             right: 24px;
-            background: rgba(6, 6, 16, 0.85);
+            background: rgba(8, 6, 20, 0.85);
             border: 1px solid var(--glass-border);
             padding: 8px 14px;
             border-radius: 10px;
@@ -385,50 +385,50 @@
     <div class="matrix-container" id="matrixContainer">
         <div class="control-panel">
             <div>
-                <div class="evolution-tag">110TH GEN // Neural Fabric Evolution</div>
+                <div class="evolution-tag">111TH GEN // Quantum Bio-Resonance</div>
                 <div class="header-section">
-                    <h1>Neural Fabric Core</h1>
-                    <p>Simulating synthetic bio-synaptic nodal networks and quantum entanglement propagation matrices.</p>
+                    <h1>Resonance Matrix Core</h1>
+                    <p>Orchestrating crystalline oscillator arrays, quantum harmonic interference patterns, and energy flux matrices.</p>
                 </div>
             </div>
 
             <div class="panels-stack">
                 <div class="control-group">
-                    <label>Synaptic Nodes <span id="val-nodes">90</span></label>
-                    <input type="range" id="slider-nodes" min="30" max="220" step="10" value="90">
+                    <label>Resonator Nodes <span id="val-nodes">100</span></label>
+                    <input type="range" id="slider-nodes" min="30" max="250" step="10" value="100">
                 </div>
                 <div class="control-group">
-                    <label>Entanglement Range <span id="val-radius">120px</span></label>
-                    <input type="range" id="slider-radius" min="50" max="250" step="10" value="120">
+                    <label>Harmonic Radius <span id="val-radius">140px</span></label>
+                    <input type="range" id="slider-radius" min="50" max="300" step="10" value="140">
                 </div>
                 <div class="control-group">
-                    <label>Propagation Velocity <span id="val-speed">Normal</span></label>
+                    <label>Oscillation Velocity <span id="val-speed">Harmonic</span></label>
                     <input type="range" id="slider-speed" min="1" max="4" step="1" value="2">
                 </div>
                 <div class="control-group">
-                    <label>Quantum Attractor <span id="val-gravity">Balanced</span></label>
-                    <input type="range" id="slider-gravity" min="0" max="2" step="1" value="0">
+                    <label>Field Distortion <span id="val-gravity">Vortex</span></label>
+                    <input type="range" id="slider-gravity" min="0" max="2" step="1" value="2">
                 </div>
                 <div class="control-group">
-                    <label>Synapse Frequency <span id="val-freq">528 Hz</span></label>
-                    <input type="range" id="slider-freq" min="150" max="950" step="15" value="528">
+                    <label>Resonance Frequency <span id="val-freq">432 Hz</span></label>
+                    <input type="range" id="slider-freq" min="100" max="999" step="21" value="432">
                 </div>
                 <div class="control-group">
-                    <label>Fabric Architecture</label>
+                    <label>Matrix Field Type</label>
                     <div class="matrix-options">
-                        <button class="toggle-btn active" data-arch="web">Web</button>
-                        <button class="toggle-btn" data-arch="neural">Neural</button>
-                        <button class="toggle-btn" data-arch="prism">Prism</button>
+                        <button class="toggle-btn active" data-arch="crystal">Crystal</button>
+                        <button class="toggle-btn" data-arch="vortex">Vortex</button>
+                        <button class="toggle-btn" data-arch="matrix">Matrix</button>
                     </div>
                 </div>
                 <div class="action-triggers">
-                    <button class="action-trigger" id="surge-btn">Trigger Synapse Pulse</button>
-                    <button class="action-trigger secondary" id="recode-btn">Mutate Spectrum</button>
+                    <button class="action-trigger" id="surge-btn">Trigger Harmonic Surge</button>
+                    <button class="action-trigger secondary" id="recode-btn">Re-phase Spectrum</button>
                 </div>
             </div>
 
             <div style="font-size: 0.55rem; color: var(--text-dim); font-family: 'Space Mono', monospace; letter-spacing: 0.05em; margin-top: 14px;">
-                STATUS: ENERGIZED // 110TH AUTONOMOUS CYCLE
+                STATUS: SYNCHRONIZED // 111TH EVOLUTIONARY STAGE
             </div>
         </div>
 
@@ -437,12 +437,12 @@
             
             <div class="hud-stats">
                 <div class="stat-card">
-                    <span>ACTIVE SYNAPSES</span>
+                    <span>RESONANCE LINKS</span>
                     <span id="stat-links">0</span>
                 </div>
                 <div class="stat-card">
                     <span>COHERENCE</span>
-                    <span id="stat-coherence">110.8%</span>
+                    <span id="stat-coherence">111.4%</span>
                 </div>
             </div>
 
@@ -454,10 +454,10 @@
                     <div class="helix-dot"></div>
                     <div class="helix-dot"></div>
                 </div>
-                <span id="system-status">NEURAL MESH 110 OPTIMAL</span>
+                <span id="system-status">RESONANCE MATRIX 111 SECURE</span>
             </div>
 
-            <div class="interaction-hint">Click to deploy Neural Node. Double-click to discharge Quantum Pulse.</div>
+            <div class="interaction-hint">Click to deploy Resonator Node. Double-click to ignite Interference Burst.</div>
         </div>
     </div>
 
@@ -467,9 +467,9 @@
         const container = document.getElementById('matrixContainer');
 
         let width, height;
-        let nodes = [];
-        let pulses = [];
-        let neuralSparks = [];
+        let oscillators = [];
+        let ripples = [];
+        let harmonicSparks = [];
         let mouse = { x: -1000, y: -1000, active: false };
 
         const sliderNodes = document.getElementById('slider-nodes');
@@ -496,11 +496,11 @@
             speed: parseInt(sliderSpeed.value),
             gravity: parseInt(sliderGravity.value),
             freq: parseInt(sliderFreq.value),
-            architecture: 'web'
+            architecture: 'crystal'
         };
 
-        const speedLabels = ['', 'Stasis', 'Normal', 'Accelerated', 'Hyper-Flow'];
-        const gravityLabels = ['Balanced', 'Singularity', 'Vortex'];
+        const speedLabels = ['', 'Dampened', 'Harmonic', 'Accelerated', 'Super-Flow'];
+        const gravityLabels = ['Static', 'Singularity', 'Vortex'];
 
         function resize() {
             width = canvas.parentElement.clientWidth;
@@ -514,53 +514,51 @@
         resize();
 
         document.addEventListener('mousemove', (e) => {
-            let xAxis = (window.innerWidth / 2 - e.clientX) / 100;
-            let yAxis = (window.innerHeight / 2 - e.clientY) / 100;
+            let xAxis = (window.innerWidth / 2 - e.clientX) / 120;
+            let yAxis = (window.innerHeight / 2 - e.clientY) / 120;
             container.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
         });
 
-        class NeuralNode {
+        class ResonatorNode {
             constructor(x, y) {
                 this.x = x || Math.random() * width;
                 this.y = y || Math.random() * height;
-                this.vx = (Math.random() - 0.5) * 2.2 * config.speed;
-                this.vy = (Math.random() - 0.5) * 2.2 * config.speed;
-                this.size = Math.random() * 3.8 + 1.2;
+                this.vx = (Math.random() - 0.5) * 2 * config.speed;
+                this.vy = (Math.random() - 0.5) * 2 * config.speed;
+                this.size = Math.random() * 4 + 1.5;
                 this.color = this.getRandomColor();
-                this.pulsePhase = Math.random() * Math.PI * 2;
+                this.angle = Math.random() * Math.PI * 2;
+                this.orbitRadius = Math.random() * 100 + 20;
             }
 
             getRandomColor() {
-                const palette = ['#00ffcc', '#0088ff', '#b000ff', '#ff0055', '#ffaa00'];
+                const palette = ['#ff0055', '#b000ff', '#00ffcc', '#0088ff', '#ffaa00'];
                 return palette[Math.floor(Math.random() * palette.length)];
             }
 
             update() {
-                this.pulsePhase += 0.04 * config.speed;
+                this.angle += 0.03 * config.speed;
 
-                if (config.architecture === 'web') {
-                    this.vx += Math.sin(this.pulsePhase) * 0.08;
-                    this.vy += Math.cos(this.pulsePhase) * 0.08;
-                } else if (config.architecture === 'neural') {
+                if (config.architecture === 'crystal') {
+                    this.vx += Math.cos(this.angle) * 0.05;
+                    this.vy += Math.sin(this.angle) * 0.05;
+                } else if (config.architecture === 'vortex') {
                     let cx = width / 2;
                     let cy = height / 2;
-                    let dist = Math.hypot(cx - this.x, cy - this.y);
-                    if (dist > 300) {
-                        this.vx += (cx - this.x) * 0.0006;
-                        this.vy += (cy - this.y) * 0.0006;
-                    }
-                } else if (config.architecture === 'prism') {
-                    let dx = width / 2 - this.x;
-                    let dy = height / 2 - this.y;
-                    this.vx += dy * 0.0012;
-                    this.vy += -dx * 0.0012;
+                    let dx = cx - this.x;
+                    let dy = cy - this.y;
+                    this.vx += -dy * 0.001 + Math.sin(this.angle) * 0.04;
+                    this.vy += dx * 0.001 + Math.cos(this.angle) * 0.04;
+                } else if (config.architecture === 'matrix') {
+                    this.vx += (Math.random() - 0.5) * 0.3;
+                    this.vy += (Math.random() - 0.5) * 0.3;
                 }
 
-                this.x += this.vx * (config.speed * 0.45);
-                this.y += this.vy * (config.speed * 0.45);
+                this.x += this.vx * (config.speed * 0.5);
+                this.y += this.vy * (config.speed * 0.5);
 
-                this.vx *= 0.97;
-                this.vy *= 0.97;
+                this.vx *= 0.96;
+                this.vy *= 0.96;
 
                 if (this.x < 0) this.x = width;
                 if (this.x > width) this.x = 0;
@@ -572,63 +570,62 @@
                     let dy = height / 2 - this.y;
                     let dist = Math.hypot(dx, dy);
                     if (dist > 5) {
-                        this.vx += (dx / dist) * 0.1;
-                        this.vy += (dy / dist) * 0.1;
+                        this.vx += (dx / dist) * 0.12;
+                        this.vy += (dy / dist) * 0.12;
                     }
                 } else if (config.gravity === 2) {
                     let dx = width / 2 - this.x;
                     let dy = height / 2 - this.y;
-                    this.vx += -dy * 0.001;
-                    this.vy += dx * 0.001;
+                    this.vx += -dy * 0.0015;
+                    this.vy += dx * 0.0015;
                 }
 
                 let mdx = mouse.x - this.x;
                 let mdy = mouse.y - this.y;
                 let mdist = Math.hypot(mdx, mdy);
-                if (mdist < 150 && mouse.active) {
-                    let force = (150 - mdist) / 150;
-                    this.vx += (mdx / mdist) * force * 0.5;
-                    this.vy += (mdy / mdist) * force * 0.5;
+                if (mdist < 160 && mouse.active) {
+                    let force = (160 - mdist) / 160;
+                    this.vx -= (mdx / mdist) * force * 0.8;
+                    this.vy -= (mdy / mdist) * force * 0.8;
                 }
             }
 
             draw() {
                 ctx.beginPath();
-                let currentSize = this.size + Math.sin(this.pulsePhase) * 0.8;
-                ctx.arc(this.x, this.y, Math.max(0.5, currentSize), 0, Math.PI * 2);
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
                 ctx.fillStyle = this.color;
                 ctx.shadowColor = this.color;
-                ctx.shadowBlur = 14;
+                ctx.shadowBlur = 16;
                 ctx.fill();
                 ctx.shadowBlur = 0;
             }
         }
 
-        class QuantumPulse {
+        class HarmonicRipple {
             constructor(x, y) {
                 this.x = x;
                 this.y = y;
-                this.radius = 12;
-                this.maxRadius = 350;
+                this.radius = 10;
+                this.maxRadius = 400;
                 this.alpha = 1.0;
             }
 
             update() {
-                this.radius += 7;
-                this.alpha -= 0.03;
+                this.radius += 8;
+                this.alpha -= 0.025;
             }
 
             draw() {
                 if (this.alpha <= 0) return;
                 ctx.beginPath();
                 ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
-                ctx.strokeStyle = `rgba(0, 255, 204, ${this.alpha})`;
-                ctx.lineWidth = 1.8;
+                ctx.strokeStyle = `rgba(255, 0, 85, ${this.alpha})`;
+                ctx.lineWidth = 1.6;
                 ctx.stroke();
             }
         }
 
-        class NeuralSpark {
+        class HarmonicSpark {
             constructor(x1, y1, x2, y2) {
                 this.x1 = x1;
                 this.y1 = y1;
@@ -638,7 +635,7 @@
             }
 
             update() {
-                this.alpha -= 0.05;
+                this.alpha -= 0.04;
             }
 
             draw() {
@@ -646,26 +643,26 @@
                 ctx.beginPath();
                 ctx.moveTo(this.x1, this.y1);
                 ctx.lineTo(this.x2, this.y2);
-                ctx.strokeStyle = `rgba(176, 0, 255, ${this.alpha})`;
-                ctx.lineWidth = 1.5;
+                ctx.strokeStyle = `rgba(0, 255, 204, ${this.alpha})`;
+                ctx.lineWidth = 1.4;
                 ctx.stroke();
             }
         }
 
-        function initNodes() {
-            nodes = [];
+        function initOscillators() {
+            oscillators = [];
             for (let i = 0; i < config.nodeCount; i++) {
-                nodes.push(new NeuralNode());
+                oscillators.push(new ResonatorNode());
             }
         }
 
-        initNodes();
+        initOscillators();
 
         sliderNodes.addEventListener('input', (e) => {
             config.nodeCount = parseInt(e.target.value);
             valNodes.innerText = config.nodeCount;
-            while(nodes.length < config.nodeCount) nodes.push(new NeuralNode());
-            while(nodes.length > config.nodeCount) nodes.pop();
+            while(oscillators.length < config.nodeCount) oscillators.push(new ResonatorNode());
+            while(oscillators.length > config.nodeCount) oscillators.pop();
         });
 
         sliderRadius.addEventListener('input', (e) => {
@@ -707,22 +704,22 @@
             const rect = canvas.getBoundingClientRect();
             let x = e.clientX - rect.left;
             let y = e.clientY - rect.top;
-            nodes.push(new NeuralNode(x, y));
-            if (nodes.length > 260) nodes.shift();
-            valNodes.innerText = nodes.length;
-            sliderNodes.value = nodes.length;
-            pulses.push(new QuantumPulse(x, y));
+            oscillators.push(new ResonatorNode(x, y));
+            if (oscillators.length > 280) oscillators.shift();
+            valNodes.innerText = oscillators.length;
+            sliderNodes.value = oscillators.length;
+            ripples.push(new HarmonicRipple(x, y));
         });
 
         canvas.addEventListener('dblclick', (e) => {
             const rect = canvas.getBoundingClientRect();
             let x = e.clientX - rect.left;
             let y = e.clientY - rect.top;
-            pulses.push(new QuantumPulse(x, y));
-            pulses.push(new QuantumPulse(x, y));
-            for(let i = 0; i < 8; i++) {
-                let angle = (Math.PI * 2 / 8) * i;
-                neuralSparks.push(new NeuralSpark(x, y, x + Math.cos(angle)*140, y + Math.sin(angle)*140));
+            ripples.push(new HarmonicRipple(x, y));
+            ripples.push(new HarmonicRipple(x, y));
+            for(let i = 0; i < 10; i++) {
+                let angle = (Math.PI * 2 / 10) * i;
+                harmonicSparks.push(new HarmonicSpark(x, y, x + Math.cos(angle)*160, y + Math.sin(angle)*160));
             }
         });
 
@@ -733,37 +730,38 @@
         });
 
         surgeBtn.addEventListener('click', () => {
-            pulses.push(new QuantumPulse(width / 2, height / 2));
-            nodes.forEach(n => {
-                n.vx += (Math.random() - 0.5) * 10;
-                n.vy += (Math.random() - 0.5) * 10;
+            ripples.push(new HarmonicRipple(width / 2, height / 2));
+            oscillators.forEach(n => {
+                n.vx += (Math.random() - 0.5) * 12;
+                n.vy += (Math.random() - 0.5) * 12;
             });
-            statCoherence.innerText = '111.5%';
-            setTimeout(() => { statCoherence.innerText = '110.8%'; }, 1000);
+            statCoherence.innerText = '113.2%';
+            setTimeout(() => { statCoherence.innerText = '111.4%'; }, 1000);
         });
 
         recodeBtn.addEventListener('click', () => {
-            nodes.forEach(n => {
+            oscillators.forEach(n => {
                 n.color = n.getRandomColor();
-                n.size = Math.random() * 4 + 1;
+                n.size = Math.random() * 4.5 + 1;
             });
-            statCoherence.innerText = 'MUTATED';
-            setTimeout(() => { statCoherence.innerText = '111.0%'; }, 1200);
+            statCoherence.innerText = 'RE-PHASED';
+            setTimeout(() => { statCoherence.innerText = '112.0%'; }, 1200);
         });
 
         function animate() {
             ctx.fillStyle = 'rgba(2, 2, 5, 0.35)';
             ctx.fillRect(0, 0, width, height);
 
-            nodes.forEach(n => n.update());
-            pulses.forEach(p => p.update());
-            neuralSparks.forEach(ns => ns.update());
+            oscillators.forEach(n => n.update());
+            ripples.push(...[]); // keep array active
+            ripples.forEach(p => p.update());
+            harmonicSparks.forEach(hs => hs.update());
 
             let activeLinks = 0;
-            for (let i = 0; i < nodes.length; i++) {
-                for (let j = i + 1; j < nodes.length; j++) {
-                    let n1 = nodes[i];
-                    let n2 = nodes[j];
+            for (let i = 0; i < oscillators.length; i++) {
+                for (let j = i + 1; j < oscillators.length; j++) {
+                    let n1 = oscillators[i];
+                    let n2 = oscillators[j];
                     let dist = Math.hypot(n1.x - n2.x, n1.y - n2.y);
 
                     if (dist < config.radius) {
@@ -771,13 +769,13 @@
                         ctx.beginPath();
                         ctx.moveTo(n1.x, n1.y);
                         ctx.lineTo(n2.x, n2.y);
-                        let alpha = (1 - (dist / config.radius)) * 0.55;
-                        let strokeColor = '0, 255, 204';
-                        if (config.architecture === 'neural') strokeColor = '0, 136, 255';
-                        if (config.architecture === 'prism') strokeColor = '176, 0, 255';
+                        let alpha = (1 - (dist / config.radius)) * 0.6;
+                        let strokeColor = '255, 0, 85';
+                        if (config.architecture === 'vortex') strokeColor = '176, 0, 255';
+                        if (config.architecture === 'matrix') strokeColor = '0, 255, 204';
                         
                         ctx.strokeStyle = `rgba(${strokeColor}, ${alpha})`;
-                        ctx.lineWidth = 1.1;
+                        ctx.lineWidth = 1.2;
                         ctx.stroke();
                     }
                 }
@@ -785,16 +783,16 @@
 
             statLinks.innerText = activeLinks;
 
-            neuralSparks.forEach(ns => ns.draw());
-            nodes.forEach(n => n.draw());
+            harmonicSparks.forEach(hs => hs.draw());
+            oscillators.forEach(n => n.draw());
 
-            for (let i = pulses.length - 1; i >= 0; i--) {
-                pulses[i].draw();
-                if (pulses[i].alpha <= 0) pulses.splice(i, 1);
+            for (let i = ripples.length - 1; i >= 0; i--) {
+                ripples[i].draw();
+                if (ripples[i].alpha <= 0) ripples.splice(i, 1);
             }
 
-            for (let i = neuralSparks.length - 1; i >= 0; i--) {
-                if (neuralSparks[i].alpha <= 0) neuralSparks.splice(i, 1);
+            for (let i = harmonicSparks.length - 1; i >= 0; i--) {
+                if (harmonicSparks[i].alpha <= 0) harmonicSparks.splice(i, 1);
             }
 
             requestAnimationFrame(animate);
