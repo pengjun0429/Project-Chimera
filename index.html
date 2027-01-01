@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bio-Synaptic Quantum Neural Fabric // 112TH GEN</title>
+    <title>Bio-Synaptic Quantum Neural Fabric // 113TH GEN</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -13,7 +13,7 @@
             --bio-gold: #ffaa00;
             --bio-blue: #0088ff;
             --bg-deep: #010103;
-            --glass-panel: rgba(10, 10, 22, 0.82);
+            --glass-panel: rgba(10, 10, 22, 0.85);
             --glass-border: rgba(255, 255, 255, 0.12);
             --text-main: #f8fafc;
             --text-dim: #64748b;
@@ -38,7 +38,6 @@
             perspective: 2500px;
         }
 
-        /* 2.5 Generation Biomorphic Liquid Aurora */
         .liquid-bg {
             position: fixed;
             inset: -400px;
@@ -383,7 +382,7 @@
     <div class="matrix-container" id="matrixContainer">
         <div class="control-panel">
             <div>
-                <div class="evolution-tag">112TH GEN // Quantum Bio-Resonance 2.5</div>
+                <div class="evolution-tag">113TH GEN // Quantum Bio-Resonance 2.6</div>
                 <div class="header-section">
                     <h1>Synaptic Fluidics Core</h1>
                     <p>Simulating bionic neural filaments, autonomous bio-luminescent tendrils, and organic wave transmission fields.</p>
@@ -426,7 +425,7 @@
             </div>
 
             <div style="font-size: 0.55rem; color: var(--text-dim); font-family: 'Space Mono', monospace; letter-spacing: 0.05em; margin-top: 14px;">
-                STATUS: AUTONOMOUS // 112TH EVOLUTIONARY STAGE
+                STATUS: AUTONOMOUS // 113TH EVOLUTIONARY STAGE
             </div>
         </div>
 
@@ -440,7 +439,7 @@
                 </div>
                 <div class="stat-card">
                     <span>SYNC PURITY</span>
-                    <span id="stat-coherence">112.8%</span>
+                    <span id="stat-coherence">113.8%</span>
                 </div>
             </div>
 
@@ -452,7 +451,7 @@
                     <div class="helix-dot"></div>
                     <div class="helix-dot"></div>
                 </div>
-                <span id="system-status">SYNAPSE FABRIC 112 SECURE</span>
+                <span id="system-status">SYNAPSE FABRIC 113 SECURE</span>
             </div>
 
             <div class="interaction-hint">Click to spawn Neural Tendril. Double-click to ignite Bio-Pulse Wave.</div>
@@ -468,6 +467,7 @@
         let tendrils = [];
         let bioPulses = [];
         let neuralSparks = [];
+        let quantumOrbs = [];
         let mouse = { x: -1000, y: -1000, active: false };
 
         const sliderNodes = document.getElementById('slider-nodes');
@@ -516,6 +516,37 @@
             let yAxis = (window.innerHeight / 2 - e.clientY) / 140;
             container.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
         });
+
+        class QuantumOrb {
+            constructor(x, y) {
+                this.x = x || Math.random() * width;
+                this.y = y || Math.random() * height;
+                this.vx = (Math.random() - 0.5) * 1.5;
+                this.vy = (Math.random() - 0.5) * 1.5;
+                this.radius = Math.random() * 12 + 6;
+                this.pulse = Math.random() * Math.PI;
+                this.color = ['#00ffcc', '#b000ff', '#ff0055', '#0088ff'][Math.floor(Math.random() * 4)];
+            }
+            update() {
+                this.x += this.vx;
+                this.y += this.vy;
+                if (this.x < 0 || this.x > width) this.vx *= -1;
+                if (this.y < 0 || this.y > height) this.vy *= -1;
+                this.pulse += 0.05;
+            }
+            draw() {
+                ctx.save();
+                ctx.beginPath();
+                let currentRadius = this.radius + Math.sin(this.pulse) * 3;
+                ctx.arc(this.x, this.y, currentRadius, 0, Math.PI * 2);
+                ctx.fillStyle = this.color;
+                ctx.shadowColor = this.color;
+                ctx.shadowBlur = 25;
+                ctx.globalAlpha = 0.6;
+                ctx.fill();
+                ctx.restore();
+            }
+        }
 
         class NeuralTendril {
             constructor(x, y) {
@@ -593,6 +624,16 @@
                     this.vx += (mdx / mdist) * force * 1.2;
                     this.vy += (mdy / mdist) * force * 1.2;
                 }
+
+                quantumOrbs.forEach(orb => {
+                    let odx = orb.x - this.x;
+                    let ody = orb.y - this.y;
+                    let odist = Math.hypot(odx, ody);
+                    if (odist < 100) {
+                        this.vx -= (odx / odist) * 0.2;
+                        this.vy -= (ody / odist) * 0.2;
+                    }
+                });
             }
 
             draw() {
@@ -672,6 +713,10 @@
             for (let i = 0; i < config.nodeCount; i++) {
                 tendrils.push(new NeuralTendril());
             }
+            quantumOrbs = [];
+            for (let i = 0; i < 5; i++) {
+                quantumOrbs.push(new QuantumOrb());
+            }
         }
 
         initTendrils();
@@ -733,7 +778,7 @@
             const rect = canvas.getBoundingClientRect();
             let x = e.clientX - rect.left;
             let y = e.clientY - rect.top;
-            bioPulses.push(new BioPulse(x, y));
+            quantumOrbs.push(new QuantumOrb(x, y));
             bioPulses.push(new BioPulse(x, y));
             for(let i = 0; i < 8; i++) {
                 let angle = (Math.PI * 2 / 8) * i;
@@ -753,8 +798,8 @@
                 t.vx += (Math.random() - 0.5) * 10;
                 t.vy += (Math.random() - 0.5) * 10;
             });
-            statCoherence.innerText = '114.6%';
-            setTimeout(() => { statCoherence.innerText = '112.8%'; }, 1000);
+            statCoherence.innerText = '115.6%';
+            setTimeout(() => { statCoherence.innerText = '113.8%'; }, 1000);
         });
 
         recodeBtn.addEventListener('click', () => {
@@ -762,13 +807,21 @@
                 t.color = t.getRandomColor();
                 t.size = Math.random() * 4 + 1.5;
             });
+            quantumOrbs.forEach(o => {
+                o.color = ['#00ffcc', '#b000ff', '#ff0055', '#0088ff'][Math.floor(Math.random() * 4)];
+            });
             statCoherence.innerText = 'MUTATED';
-            setTimeout(() => { statCoherence.innerText = '113.5%'; }, 1200);
+            setTimeout(() => { statCoherence.innerText = '114.5%'; }, 1200);
         });
 
         function animate() {
             ctx.fillStyle = 'rgba(1, 1, 3, 0.4)';
             ctx.fillRect(0, 0, width, height);
+
+            quantumOrbs.forEach(orb => {
+                orb.update();
+                orb.draw();
+            });
 
             tendrils.forEach(t => t.update());
             bioPulses.forEach(p => p.update());
