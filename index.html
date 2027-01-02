@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bio-Synaptic Quantum Neural Fabric // 113TH GEN</title>
+    <title>Bio-Synaptic Quantum Neural Fabric // 114TH GEN</title>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -382,7 +382,7 @@
     <div class="matrix-container" id="matrixContainer">
         <div class="control-panel">
             <div>
-                <div class="evolution-tag">113TH GEN // Quantum Bio-Resonance 2.6</div>
+                <div class="evolution-tag">114TH GEN // Quantum Bio-Resonance 2.7</div>
                 <div class="header-section">
                     <h1>Synaptic Fluidics Core</h1>
                     <p>Simulating bionic neural filaments, autonomous bio-luminescent tendrils, and organic wave transmission fields.</p>
@@ -425,7 +425,7 @@
             </div>
 
             <div style="font-size: 0.55rem; color: var(--text-dim); font-family: 'Space Mono', monospace; letter-spacing: 0.05em; margin-top: 14px;">
-                STATUS: AUTONOMOUS // 113TH EVOLUTIONARY STAGE
+                STATUS: AUTONOMOUS // 114TH EVOLUTIONARY STAGE
             </div>
         </div>
 
@@ -439,7 +439,7 @@
                 </div>
                 <div class="stat-card">
                     <span>SYNC PURITY</span>
-                    <span id="stat-coherence">113.8%</span>
+                    <span id="stat-coherence">114.8%</span>
                 </div>
             </div>
 
@@ -451,7 +451,7 @@
                     <div class="helix-dot"></div>
                     <div class="helix-dot"></div>
                 </div>
-                <span id="system-status">SYNAPSE FABRIC 113 SECURE</span>
+                <span id="system-status">SYNAPSE FABRIC 114 SECURE</span>
             </div>
 
             <div class="interaction-hint">Click to spawn Neural Tendril. Double-click to ignite Bio-Pulse Wave.</div>
@@ -468,6 +468,7 @@
         let bioPulses = [];
         let neuralSparks = [];
         let quantumOrbs = [];
+        let plasmaRings = []; // New 2.5/2.7 evolution interactive element
         let mouse = { x: -1000, y: -1000, active: false };
 
         const sliderNodes = document.getElementById('slider-nodes');
@@ -516,6 +517,35 @@
             let yAxis = (window.innerHeight / 2 - e.clientY) / 140;
             container.style.transform = `rotateY(${xAxis}deg) rotateX(${yAxis}deg)`;
         });
+
+        // Newly evolved Plasma Ring entity for interactive feedback
+        class PlasmaRing {
+            constructor(x, y) {
+                this.x = x;
+                this.y = y;
+                this.radius = 10;
+                this.maxRadius = 180 + Math.random() * 100;
+                this.life = 1.0;
+                this.color = ['#00ffcc', '#ff0055', '#b000ff', '#0088ff'][Math.floor(Math.random() * 4)];
+            }
+            update() {
+                this.radius += 4;
+                this.life -= 0.025;
+            }
+            draw() {
+                if (this.life <= 0) return;
+                ctx.save();
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.strokeStyle = this.color;
+                ctx.lineWidth = 2 * this.life;
+                ctx.shadowColor = this.color;
+                ctx.shadowBlur = 15;
+                ctx.globalAlpha = this.life;
+                ctx.stroke();
+                ctx.restore();
+            }
+        }
 
         class QuantumOrb {
             constructor(x, y) {
@@ -632,6 +662,17 @@
                     if (odist < 100) {
                         this.vx -= (odx / odist) * 0.2;
                         this.vy -= (ody / odist) * 0.2;
+                    }
+                });
+
+                // Interaction with plasma rings
+                plasmaRings.forEach(ring => {
+                    let pdx = ring.x - this.x;
+                    let pdy = ring.y - this.y;
+                    let pdist = Math.hypot(pdx, pdy);
+                    if (Math.abs(pdist - ring.radius) < 30) {
+                        this.vx += (pdx / pdist) * 0.8;
+                        this.vy += (pdy / pdist) * 0.8;
                     }
                 });
             }
@@ -772,7 +813,33 @@
             valNodes.innerText = tendrils.length;
             sliderNodes.value = tendrils.length;
             bioPulses.push(new BioPulse(x, y));
+            plasmaRings.push(new PlasmaRefWave(x, y)); // New interactive evolution trigger
         });
+
+        // Let's define PlasmaRefWave properly as alternative interactive ring generator
+        class PlasmaRefWave {
+            constructor(x, y) {
+                this.x = x;
+                this.y = y;
+                this.radius = 5;
+                this.life = 1.0;
+            }
+            update() {
+                this.radius += 6;
+                this.life -= 0.03;
+            }
+            draw() {
+                if (this.life <= 0) return;
+                ctx.save();
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.strokeStyle = `rgba(176, 0, 255, ${this.life})`;
+                ctx.lineWidth = 1.5;
+                ctx.setLineDash([4, 4]);
+                ctx.stroke();
+                ctx.restore();
+            }
+        }
 
         canvas.addEventListener('dblclick', (e) => {
             const rect = canvas.getBoundingClientRect();
@@ -780,6 +847,7 @@
             let y = e.clientY - rect.top;
             quantumOrbs.push(new QuantumOrb(x, y));
             bioPulses.push(new BioPulse(x, y));
+            plasmaRings.push(new PlasmaRing(x, y));
             for(let i = 0; i < 8; i++) {
                 let angle = (Math.PI * 2 / 8) * i;
                 neuralSparks.push(new NeuralSpark(x, y, x + Math.cos(angle)*140, y + Math.sin(angle)*140));
@@ -794,12 +862,13 @@
 
         surgeBtn.addEventListener('click', () => {
             bioPulses.push(new BioPulse(width / 2, height / 2));
+            plasmaRings.push(new PlasmaRing(width / 2, height / 2));
             tendrils.forEach(t => {
                 t.vx += (Math.random() - 0.5) * 10;
                 t.vy += (Math.random() - 0.5) * 10;
             });
-            statCoherence.innerText = '115.6%';
-            setTimeout(() => { statCoherence.innerText = '113.8%'; }, 1000);
+            statCoherence.innerText = '116.2%';
+            setTimeout(() => { statCoherence.innerText = '114.8%'; }, 1000);
         });
 
         recodeBtn.addEventListener('click', () => {
@@ -811,7 +880,7 @@
                 o.color = ['#00ffcc', '#b000ff', '#ff0055', '#0088ff'][Math.floor(Math.random() * 4)];
             });
             statCoherence.innerText = 'MUTATED';
-            setTimeout(() => { statCoherence.innerText = '114.5%'; }, 1200);
+            setTimeout(() => { statCoherence.innerText = '115.5%'; }, 1200);
         });
 
         function animate() {
@@ -826,6 +895,12 @@
             tendrils.forEach(t => t.update());
             bioPulses.forEach(p => p.update());
             neuralSparks.forEach(ns => ns.update());
+            
+            plasmaRings.forEach(pr => {
+                pr.update();
+                pr.draw();
+            });
+            plasmaRings = plasmaRings.filter(pr => pr.life > 0);
 
             let activeLinks = 0;
             for (let i = 0; i < tendrils.length; i++) {
